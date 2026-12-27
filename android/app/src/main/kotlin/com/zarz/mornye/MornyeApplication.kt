@@ -27,6 +27,12 @@ class MornyeApplication : Application() {
                 "drawable/ic_widget_next" -> R.drawable.ic_widget_next
                 "drawable/ic_widget_play" -> R.drawable.ic_widget_play
                 "drawable/ic_widget_pause" -> R.drawable.ic_widget_pause
+                "drawable/ic_widget_repeat" -> R.drawable.ic_widget_repeat
+                "drawable/ic_widget_repeat_one" -> R.drawable.ic_widget_repeat_one
+                "drawable/ic_notification_repeat_off" -> R.drawable.ic_notification_repeat_off
+                "drawable/ic_notification_rewind" -> R.drawable.ic_notification_rewind
+                "drawable/ic_notification_fast_forward" -> R.drawable.ic_notification_fast_forward
+                "drawable/ic_notification_stop" -> R.drawable.ic_notification_stop
                 else -> 0
             }
         }

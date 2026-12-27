@@ -21,7 +21,7 @@ internal class AppIconSwitcher(private val context: Context) {
 
     /** Adaptive icons (Android 8) on a phone, tablet or computer; never a TV. */
     val supported: Boolean
-        get() = Build.VERSION.SDK_INT >= Build.VERSION_CODES.O && !isTelevision()
+        get() = false
 
     /** The chosen icon; the brand icon where the choice is not offered. */
     fun desired(): String =
