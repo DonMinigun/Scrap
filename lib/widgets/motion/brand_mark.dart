@@ -1,31 +1,59 @@
 import 'package:material_ui/material_ui.dart';
 
-/// The app's mark: an arrow between two short bars, drawn from the strokes
-/// of `assets/brand/logo/svg/mornye-mark-white.svg`.
-///
-/// Drawn rather than decoded, so it is sharp at any size and on screen in
-/// the first frame that asks for it.
+/// Scrap's monochrome mark: a pixel-art spawn egg silhouette used where a
+/// single-color vector mark is needed on frame 1 (e.g., header transitions).
 abstract final class BrandMark {
-  /// Width over height of the mark's box, as in the supplied artwork.
   static const double aspectRatio = _width / _height;
 
-  // The artwork's box and strokes, in its own units.
-  static const double _left = 31;
-  static const double _top = 23;
-  static const double _width = 38;
-  static const double _height = 50;
-  static const double _stroke = 7;
+  static const double _width = 12;
+  static const double _height = 14;
 
-  static final Path _strokes = Path()
-    ..moveTo(50, 27)
-    ..lineTo(50, 68)
-    ..moveTo(38, 57)
-    ..lineTo(50, 69)
-    ..lineTo(62, 57)
-    ..moveTo(35, 36)
-    ..lineTo(35, 46)
-    ..moveTo(65, 36)
-    ..lineTo(65, 46);
+  static final Path _silhouette = _buildPath();
+
+  static Path _buildPath() {
+    final path = Path()..fillType = PathFillType.evenOdd;
+    path
+      ..moveTo(4, 0)
+      ..lineTo(8, 0)
+      ..lineTo(8, 1)
+      ..lineTo(9, 1)
+      ..lineTo(9, 2)
+      ..lineTo(10, 2)
+      ..lineTo(10, 4)
+      ..lineTo(11, 4)
+      ..lineTo(11, 6)
+      ..lineTo(12, 6)
+      ..lineTo(12, 10)
+      ..lineTo(11, 10)
+      ..lineTo(11, 12)
+      ..lineTo(10, 12)
+      ..lineTo(10, 13)
+      ..lineTo(8, 13)
+      ..lineTo(8, 14)
+      ..lineTo(4, 14)
+      ..lineTo(4, 13)
+      ..lineTo(2, 13)
+      ..lineTo(2, 12)
+      ..lineTo(1, 12)
+      ..lineTo(1, 10)
+      ..lineTo(0, 10)
+      ..lineTo(0, 6)
+      ..lineTo(1, 6)
+      ..lineTo(1, 4)
+      ..lineTo(2, 4)
+      ..lineTo(2, 2)
+      ..lineTo(3, 2)
+      ..lineTo(3, 1)
+      ..lineTo(4, 1)
+      ..close();
+    path
+      ..addRect(const Rect.fromLTWH(3, 3, 2, 2))
+      ..addRect(const Rect.fromLTWH(7, 4, 2, 2))
+      ..addRect(const Rect.fromLTWH(5, 7, 2, 2))
+      ..addRect(const Rect.fromLTWH(3, 9, 2, 2))
+      ..addRect(const Rect.fromLTWH(8, 9, 2, 2));
+    return path;
+  }
 
   /// Paints the mark [height] tall with its box's top left at [topLeft].
   /// A [blurSigma] above zero softens it, in logical pixels.
@@ -40,20 +68,15 @@ abstract final class BrandMark {
     final scale = height / _height;
     final paint = Paint()
       ..color = color
-      ..style = PaintingStyle.stroke
-      ..strokeWidth = _stroke
-      ..strokeCap = StrokeCap.round
-      ..strokeJoin = StrokeJoin.round;
+      ..style = PaintingStyle.fill;
     if (blurSigma > 0.05) {
-      // In the artwork's units, so the blur keeps its size as it scales.
       paint.maskFilter = MaskFilter.blur(BlurStyle.normal, blurSigma / scale);
     }
     canvas
       ..save()
       ..translate(topLeft.dx, topLeft.dy)
       ..scale(scale)
-      ..translate(-_left, -_top)
-      ..drawPath(_strokes, paint)
+      ..drawPath(_silhouette, paint)
       ..restore();
   }
 }

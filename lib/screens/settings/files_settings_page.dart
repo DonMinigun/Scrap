@@ -217,7 +217,7 @@ class _FilesSettingsPageState extends ConsumerState<FilesSettingsPage> {
               ? context.l10n.setupAppDocumentsFolder
               : isDesktopPlatform
               ? 'Music/$desktopOutputFolderName'
-              : 'Download/Mornye')
+              : 'Download/Scrap')
         : settings.downloadDirectory,
     onTap: () => _pickDirectory(context, ref),
   );
@@ -829,7 +829,7 @@ class _FilesSettingsPageState extends ConsumerState<FilesSettingsPage> {
     final parts = settings.downloadDirectory
         .split(RegExp(r'[/\\:]'))
         .where((part) => part.trim().isNotEmpty);
-    return parts.isEmpty ? 'Mornye' : parts.last;
+    return parts.isEmpty ? 'Scrap' : parts.last;
   }
 
   /// The samples where the current rules save them, cover files beside an
@@ -1412,31 +1412,31 @@ class _FilesSettingsPageState extends ConsumerState<FilesSettingsPage> {
                     'none',
                     context.l10n.folderOrganizationNone,
                     context.l10n.folderOrganizationNoneSubtitle,
-                    'Mornye/$track',
+                    'Scrap/$track',
                   ),
                   (
                     'playlist',
                     context.l10n.folderOrganizationByPlaylist,
                     context.l10n.folderOrganizationByPlaylistSubtitle,
-                    'Mornye/${l10n.folderExamplePlaylistName}/$track',
+                    'Scrap/${l10n.folderExamplePlaylistName}/$track',
                   ),
                   (
                     'artist',
                     context.l10n.folderOrganizationByArtist,
                     context.l10n.folderOrganizationByArtistSubtitle,
-                    'Mornye/${l10n.folderExampleArtistName}/$track',
+                    'Scrap/${l10n.folderExampleArtistName}/$track',
                   ),
                   (
                     'album',
                     context.l10n.folderOrganizationByAlbum,
                     context.l10n.folderOrganizationByAlbumSubtitle,
-                    'Mornye/${l10n.folderExampleAlbumName}/$track',
+                    'Scrap/${l10n.folderExampleAlbumName}/$track',
                   ),
                   (
                     'artist_album',
                     context.l10n.folderOrganizationByArtistAlbum,
                     context.l10n.folderOrganizationByArtistAlbumSubtitle,
-                    'Mornye/${l10n.trackArtist}/${l10n.trackAlbum}/$track',
+                    'Scrap/${l10n.trackArtist}/${l10n.trackAlbum}/$track',
                   ),
                   (
                     'custom',

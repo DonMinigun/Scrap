@@ -174,7 +174,7 @@
   "audioInfoBitPerfectUnverified": "Не підтверджено",
   "audioInfoBitPerfectProcessed": "Ні, обробка звуку активна",
   "audioInfoBluetoothUnavailable": "Недоступно для цього додатка",
-  "audioInfoBluetoothUnavailableHint": "Android може показувати активний кодек у налаштуваннях Bluetooth, але не передавати ці дані в Mornye. Цей параметр не залежить від формату файлу самої пісні.",
+  "audioInfoBluetoothUnavailableHint": "Android може показувати активний кодек у налаштуваннях Bluetooth, але не передавати ці дані в Scrap. Цей параметр не залежить від формату файлу самої пісні.",
   "audioAnalysisFileBitrate": "Середній Бітрейт файлу",
   "audioAnalysisFileBitrateHint": "Враховує теги та службові дані контейнера. Може відрізнятися від швидкості потоку самого аудіо й не є швидкістю потоку Bluetooth.",
   "desktopShortcutForward": "Вперед",
@@ -192,7 +192,7 @@
   "lastfmDisconnect": "Від’єднати Last.fm",
   "lastfmConnectionError": "Не вдалося зв’язатися з Last.fm. Збережені прослуховування будуть надіслані повторно автоматично.",
   "lastfmStorageError": "Не вдалося зберегти налаштування Last.fm. Перевірте доступ до захищеного сховища цього пристрою та спробуйте ще раз.",
-  "lastfmAuthorizationPending": "Доступ іще не підтверджено. Завершіть авторизацію Mornye у браузері.",
+  "lastfmAuthorizationPending": "Доступ іще не підтверджено. Завершіть авторизацію Scrap у браузері.",
   "lastfmAuthorizationExpired": "Термін дії цього запиту на під’єднання минув. Під’єднайтеся знову, щоб продовжити.",
   "lastfmReauthenticate": "Термін дії вашого під’єднання до Last.fm минув. Під’єднайтеся знову, щоб відновити відстеження прослуховувань.",
   "lastfmUnavailable": "Сервіс Last.fm недоступний у цій збірці.",
@@ -366,7 +366,7 @@
   "@linkFileJobsView": {
     "description": "Snackbar action that opens the file changes list to see which songs failed"
   },
-  "linkFileJobsUnsupported": "Оновіть Mornye на комп’ютері, щоб керувати його музичними файлами з цього телефона.",
+  "linkFileJobsUnsupported": "Оновіть Scrap на комп’ютері, щоб керувати його музичними файлами з цього телефона.",
   "linkFileSelectionOneDevice": "Вибирайте пісні лише з одного підключеного комп’ютера за раз (до 100 пісень).",
   "linkFileJobProgress": "{finished} з {total} {total, plural, =1{пісні} one{пісні} few{пісень} many{пісень} other{пісень}}",
   "@linkFileJobProgress": {
@@ -481,7 +481,7 @@
   "@networkErrorPermission": {
     "description": "Network access error when the server denies account permissions for a shared folder; distinct from the device's local network permission"
   },
-  "networkErrorLocalPermission": "Доступ до локальної мережі заборонено. Дозвольте доступ до пристроїв поблизу для Mornye в налаштуваннях додатка Android, а потім спробуйте знову.",
+  "networkErrorLocalPermission": "Доступ до локальної мережі заборонено. Дозвольте доступ до пристроїв поблизу для Scrap в налаштуваннях додатка Android, а потім спробуйте знову.",
   "@networkErrorLocalPermission": {
     "description": "Network access error when Android denies local network permission; Nearby devices is the Android app permission setting"
   },
@@ -590,7 +590,7 @@
   "usbBitPerfectDescription": "Зберігає точність джерела на сумісних виходах. Виберіть нижче прямий USB або ексклюзивний AAudio; в іншому випадку для виходу Android USB потрібен Android 14 або пізніша версія. Застосовується з наступного треку, без автомікшування або нормалізації. Системна гучність може не керувати прямим USB.",
   "usbHardwareVolume": "Апаратна гучність ЦАП",
   "usbVolumeWarningTitle": "Перевірте гучність прослуховування",
-  "usbVolumeWarning": "Пряме відтворення аудіо через USB може бути набагато гучнішим за звичайне, і кнопки гучності телефону можуть не керувати ним. Зменште гучність ЦАП або підсилювача перед початком роботи. Якщо підтримується, Mornye встановлює ЦАП максимум на −40 дБ під час підключення; це не гарантує безпечного рівня прослуховування на кожному підсилювачі чи навушниках.",
+  "usbVolumeWarning": "Пряме відтворення аудіо через USB може бути набагато гучнішим за звичайне, і кнопки гучності телефону можуть не керувати ним. Зменште гучність ЦАП або підсилювача перед початком роботи. Якщо підтримується, Scrap встановлює ЦАП максимум на −40 дБ під час підключення; це не гарантує безпечного рівня прослуховування на кожному підсилювачі чи навушниках.",
   "usbVolumeAccept": "Я розумію",
   "usbVolumeUnavailable": "Відтворення призупинено, оскільки цей ЦАП не має перевіреного апаратного керування гучністю. Зменште гучність ЦАП або підсилювача, потім за потреби увімкніть вихід з фіксованою гучністю та виберіть доріжку ще раз.",
   "usbFixedVolume": "Дозволити вихід USB з фіксованою гучністю",
@@ -602,8 +602,8 @@
   "exclusiveOutputWindows": "Ексклюзивний режим WASAPI",
   "exclusiveOutputMacos": "Ексклюзивний доступ (режим захоплення)",
   "exclusiveOutputLinux": "Прямий вивід ALSA",
-  "exclusiveOutputDescriptionWindows": "Обхід системного мікшера Windows для виведення звуку з оригінальною частотою дискретизації та розрядністю кожного треку. Інші додатки не зможуть відтворювати звуки, поки Mornye утримує пристрій. У цьому режимі вимкнено AutoMix та попереднє прослуховування. Для точного відтворення bit-perfect установіть гучність на 100%, а також вимкніть еквалайзер і нормалізацію.",
-  "exclusiveOutputDescriptionMacos": "Захоплює аудіопристрій лише для Mornye та перемикає його на частоту дискретизації й розрядність кожного треку без передискретизації в Core Audio. Інші програми не відтворюватимуть звук, поки Mornye займає пристрій. Функції AutoMix та перегляд вимкнені. Для виводу bit-perfect залиште гучність на 100% і вимкніть еквалайзер та нормалізацію.",
+  "exclusiveOutputDescriptionWindows": "Обхід системного мікшера Windows для виведення звуку з оригінальною частотою дискретизації та розрядністю кожного треку. Інші додатки не зможуть відтворювати звуки, поки Scrap утримує пристрій. У цьому режимі вимкнено AutoMix та попереднє прослуховування. Для точного відтворення bit-perfect установіть гучність на 100%, а також вимкніть еквалайзер і нормалізацію.",
+  "exclusiveOutputDescriptionMacos": "Захоплює аудіопристрій лише для Scrap та перемикає його на частоту дискретизації й розрядність кожного треку без передискретизації в Core Audio. Інші програми не відтворюватимуть звук, поки Scrap займає пристрій. Функції AutoMix та перегляд вимкнені. Для виводу bit-perfect залиште гучність на 100% і вимкніть еквалайзер та нормалізацію.",
   "exclusiveOutputDescriptionLinux": "Пряме відтворення на апаратний пристрій ALSA в обхід PipeWire або PulseAudio, завдяки чому звук виводиться з оригінальною частотою дискретизації та розрядністю кожного треку. Пристрій має бути вільним: звуковий сервер звільняє неактивну карту за кілька секунд, або ж можна перевести її профіль у стан «Вимкнено». У цьому режимі вимкнено AutoMix та попереднє прослуховування.",
   "exclusiveOutputPending": "Займає пристрій, коли відтворюється трек.",
   "exclusiveOutputActive": "Відтворення в ексклюзивному режимі.",
@@ -640,8 +640,8 @@
   "appearanceAccentPink": "Рожевий",
   "appearanceGlassClarity": "Прозорість скла",
   "appearanceGlassOutlines": "Скляні обводи",
-  "appearanceGlassOutlinesSubtitle": "Показувати декоративні краї навколо скла Mornye. Вимкнення цієї функції зберігає розмиття та заломлення.",
-  "appearanceGlassClaritySubtitle": "Налаштуйте прозорість меню та навігації Mornye. Контрастність тексту зберігається.",
+  "appearanceGlassOutlinesSubtitle": "Показувати декоративні краї навколо скла Scrap. Вимкнення цієї функції зберігає розмиття та заломлення.",
+  "appearanceGlassClaritySubtitle": "Налаштуйте прозорість меню та навігації Scrap. Контрастність тексту зберігається.",
   "appearanceGlassTinted": "Тонований",
   "appearanceGlassClear": "Очистити",
   "appearanceGlassClearPerformance": "Ефект прозорого скла може споживати більше енергії та уповільнювати старіші пристрої. Зменште прозорість, якщо необхідно.",
@@ -670,7 +670,7 @@
   },
   "@@locale": "uk",
   "@@last_modified": "2026-04-28",
-  "appName": "Mornye",
+  "appName": "Scrap",
   "@appName": {
     "description": "App name - DO NOT TRANSLATE"
   },
@@ -699,7 +699,7 @@
   "settingsPodcastRemovePlayed": "Видаляти завантаження після прослуховування",
   "settingsPodcastRemovePlayedSubtitle": "Видаляти завантажений епізод після того, як ви його прослухаєте",
   "settingsPodcastFolder": "Папка для епізодів",
-  "settingsPodcastFolderApp": "У застосунку, де їх може відтворювати лише Mornye",
+  "settingsPodcastFolderApp": "У застосунку, де їх може відтворювати лише Scrap",
   "settingsPodcastFolderUseApp": "Зберігати нові епізоди в застосунку",
   "settingsPodcastFolderInLibrary": "Ця папка входить до бібліотеки, тому епізоди відображатимуться як пісні. Виберіть папку поза бібліотекою.",
   "settingsPodcastDownloads": "Завантажені епізоди",
@@ -1417,7 +1417,7 @@
   "@setupStorageRequired": {
     "description": "Title when storage permission needed"
   },
-  "setupStorageDescription": "Mornye потребує дозволу на збереження, щоб зберегти завантажені музичні файли.",
+  "setupStorageDescription": "Scrap потребує дозволу на збереження, щоб зберегти завантажені музичні файли.",
   "@setupStorageDescription": {
     "description": "Explanation for storage permission"
   },
@@ -1457,7 +1457,7 @@
   "@setupNearbyEnable": {
     "description": "Setup step title and button for the Android Nearby devices permission; Nearby devices is the Android permission name"
   },
-  "setupNearbyDescription": "Mornye Link використовує це для пошуку вашого комп’ютера в тій самій мережі, а мережевому сховищу це необхідно для з’єднання з домашнім сервером.",
+  "setupNearbyDescription": "Scrap Link використовує це для пошуку вашого комп’ютера в тій самій мережі, а мережевому сховищу це необхідно для з’єднання з домашнім сервером.",
   "@setupNearbyDescription": {
     "description": "Setup step explaining why Android's Nearby devices permission is needed"
   },
@@ -1481,7 +1481,7 @@
   "@whatsNewNearbyTitle": {
     "description": "Title of the What's New page that asks for Android's Nearby devices permission; use Android's name for this permission"
   },
-  "whatsNewNearbyDesc": "Тепер Android запитує дозвіл перед тим, як додаток зможе отримати доступ до інших пристроїв у вашій мережі. Програмі Mornye це потрібно для:",
+  "whatsNewNearbyDesc": "Тепер Android запитує дозвіл перед тим, як додаток зможе отримати доступ до інших пристроїв у вашій мережі. Програмі Scrap це потрібно для:",
   "@whatsNewNearbyDesc": {
     "description": "Description on the Nearby devices page of the What's New tour, followed by a list of uses"
   },
@@ -1489,7 +1489,7 @@
   "@whatsNewNearbyLinkTitle": {
     "description": "Use of the Nearby devices permission: Mornye Link finds the computer"
   },
-  "whatsNewNearbyLinkBody": "Mornye Link шукає ваш комп’ютер у тій самій мережі Wi-Fi та підтримує постійний зв’язок із ним.",
+  "whatsNewNearbyLinkBody": "Scrap Link шукає ваш комп’ютер у тій самій мережі Wi-Fi та підтримує постійний зв’язок із ним.",
   "@whatsNewNearbyLinkBody": {
     "description": "Explains how Mornye Link uses the Nearby devices permission"
   },
@@ -1505,11 +1505,11 @@
   "@whatsNewNearbyPrivateTitle": {
     "description": "Reassurance on the Nearby devices page of the What's New tour"
   },
-  "whatsNewNearbyPrivateBody": "Mornye використовує цей дозвіл лише для зв’язку з пристроями у вашій мережі й ніколи не визначає ваше місцеположення.",
+  "whatsNewNearbyPrivateBody": "Scrap використовує цей дозвіл лише для зв’язку з пристроями у вашій мережі й ніколи не визначає ваше місцеположення.",
   "@whatsNewNearbyPrivateBody": {
     "description": "Explains that the Nearby devices permission is not used for location"
   },
-  "whatsNewNearbyRefused": "Доступ заборонено. Mornye Link та мережеве сховище залишатимуться вимкненими, доки ви не дозволите доступ до пристроїв поблизу для Mornye в налаштуваннях Android.",
+  "whatsNewNearbyRefused": "Доступ заборонено. Scrap Link та мережеве сховище залишатимуться вимкненими, доки ви не дозволите доступ до пристроїв поблизу для Scrap в налаштуваннях Android.",
   "@whatsNewNearbyRefused": {
     "description": "Shown on the Nearby devices page of the What's New tour after the permission is refused"
   },
@@ -2161,15 +2161,15 @@
   "@updateStartingInstaller": {
     "description": "Update status on Windows - the downloaded installer is starting and the app will close"
   },
-  "updateMacInstallHint": "Образ диска відкрито у Finder. Закрийте Mornye, а потім перетягніть Mornye з образу диска теки «Програми» та замініть стару копію.",
+  "updateMacInstallHint": "Образ диска відкрито у Finder. Закрийте Scrap, а потім перетягніть Scrap з образу диска теки «Програми» та замініть стару копію.",
   "@updateMacInstallHint": {
     "description": "Update instructions on macOS after the downloaded disk image opens"
   },
-  "updateQuitApp": "Вийти з Mornye",
+  "updateQuitApp": "Вийти з Scrap",
   "@updateQuitApp": {
     "description": "Update button on macOS - quit the app so the new version can replace it"
   },
-  "updateReadyToRestart": "Оновлення встановлено. Перезапустіть Mornye, щоб застосувати його.",
+  "updateReadyToRestart": "Оновлення встановлено. Перезапустіть Scrap, щоб застосувати його.",
   "@updateReadyToRestart": {
     "description": "Update status on Linux after the AppImage was replaced"
   },
@@ -3464,7 +3464,7 @@
   "@libraryRemoveFolder": {
     "description": "Action to remove one indexed library source"
   },
-  "libraryRemoveFolderMessage": "Видалити цю теку та її індексовані треки зі Mornye? Аудіофайли на сховищі не будуть видалені.",
+  "libraryRemoveFolderMessage": "Видалити цю теку та її індексовані треки зі Scrap? Аудіофайли на сховищі не будуть видалені.",
   "@libraryRemoveFolderMessage": {
     "description": "Confirmation shown before removing a library source"
   },
@@ -3654,7 +3654,7 @@
   "@libraryStorageAccessRequired": {
     "description": "Dialog title for storage permission"
   },
-  "libraryStorageAccessMessage": "Mornye потрібен доступ до сховища для сканування вашої музичної бібліотеки. Надайте дозвіл у налаштуваннях.",
+  "libraryStorageAccessMessage": "Scrap потрібен доступ до сховища для сканування вашої музичної бібліотеки. Надайте дозвіл у налаштуваннях.",
   "@libraryStorageAccessMessage": {
     "description": "Dialog message for storage permission"
   },
@@ -3812,11 +3812,11 @@
       }
     }
   },
-  "tutorialWelcomeTitle": "Ласкаво просимо до Mornye!",
+  "tutorialWelcomeTitle": "Ласкаво просимо до Scrap!",
   "@tutorialWelcomeTitle": {
     "description": "Tutorial welcome page title"
   },
-  "tutorialWelcomeDesc": "Дізнайтеся, як знаходити музику за допомогою розширень, вибирати потрібну якість і керувати завантаженнями у Mornye.",
+  "tutorialWelcomeDesc": "Дізнайтеся, як знаходити музику за допомогою розширень, вибирати потрібну якість і керувати завантаженнями у Scrap.",
   "@tutorialWelcomeDesc": {
     "description": "Tutorial welcome page description"
   },
@@ -3912,7 +3912,7 @@
   "@tutorialReadyMessage": {
     "description": "Tutorial completion message"
   },
-  "whatsNewIntroTitle": "Mornye {version} вже тут",
+  "whatsNewIntroTitle": "Scrap {version} вже тут",
   "@whatsNewIntroTitle": {
     "description": "First page of the tour shown once after updating; version is like 5.3",
     "placeholders": {
@@ -3922,8 +3922,8 @@
     }
   },
   "whatsNewIntroDesc": "Наше найбільше оновлення! Ось короткий огляд того, що нового.",
-  "whatsNewLinkTitle": "Mornye Link",
-  "whatsNewLinkDesc": "Під'єднайте телефон і комп'ютер до однієї мережі. Mornye Link перебуває на стадії бета-тестування.",
+  "whatsNewLinkTitle": "Scrap Link",
+  "whatsNewLinkDesc": "Під'єднайте телефон і комп'ютер до однієї мережі. Scrap Link перебуває на стадії бета-тестування.",
   "whatsNewLinkPlayTitle": "Слухайте на різних пристроях",
   "whatsNewLinkPlayBody": "Переглядайте бібліотеку комп'ютера з телефона, керуйте відтворенням та переходьте з пристрою на пристрій без втрати поточної позиції.",
   "whatsNewLinkTransferTitle": "Двостороннє перенесення пісень",
@@ -3937,7 +3937,7 @@
   "whatsNewHomeAutoplayTitle": "Розумніше автовідтворення",
   "whatsNewHomeAutoplayBody": "Автовідтворення підлаштовується під вашу поточну сесію та вчиться на основі улюблених треків, списків відтворення і повторів.",
   "whatsNewHomeAnalysisTitle": "Аналіз пісні",
-  "whatsNewHomeAnalysisBody": "Mornye може аналізувати звучання ваших пісень для точнішого підбору схожої музики. Функція вимкнена, поки ви не увімкнете її в Налаштуваннях.",
+  "whatsNewHomeAnalysisBody": "Scrap може аналізувати звучання ваших пісень для точнішого підбору схожої музики. Функція вимкнена, поки ви не увімкнете її в Налаштуваннях.",
   "whatsNewPlayerTitle": "Програвач і тексти пісень",
   "whatsNewPlayerDesc": "Плавне відтворення, та тексти пісень усіма мовами.",
   "whatsNewPlayerGaplessTitle": "Відтворення без пауз",
@@ -5007,7 +5007,7 @@
   "@safMigrationTitle": {
     "description": "Title of SAF migration dialog"
   },
-  "safMigrationMessage1": "Mornye тепер використовує Android Storage Access Framework (SAF) для завантажень. Це виправляє помилки «відмовлено в доступі» на Android 10+.",
+  "safMigrationMessage1": "Scrap тепер використовує Android Storage Access Framework (SAF) для завантажень. Це виправляє помилки «відмовлено в доступі» на Android 10+.",
   "@safMigrationMessage1": {
     "description": "First paragraph of SAF migration dialog"
   },
@@ -5087,7 +5087,7 @@
   "@backupRestoreFailed": {
     "description": "Snackbar when restore fails"
   },
-  "backupInvalidFile": "Цей файл не є дійсною резервною копією Mornye",
+  "backupInvalidFile": "Цей файл не є дійсною резервною копією Scrap",
   "@backupInvalidFile": {
     "description": "Snackbar when the chosen file is not a valid backup"
   },
@@ -5271,9 +5271,9 @@
     "description": "Subtitle shown in the download location picker sheet"
   },
   "storageAutomaticFolder": "Автоматична тека",
-  "storageAutomaticDownloadFolder": "Використовує теку Завантаженн/Mornye, якщо вона доступна для запису; в іншому разі: сховище застосунку",
+  "storageAutomaticDownloadFolder": "Використовує теку Завантаженн/Scrap, якщо вона доступна для запису; в іншому разі: сховище застосунку",
   "storageSafRecommended": "Виберіть теку (рекомендовано)",
-  "storageDownloadFolderHint": "У засобі вибору тек Android відкрийте теку Завантаження і виберіть Mornye. Якщо її немає, створіть її за допомогою опції «Нова тека», а потім натисніть «Використовувати цю теку», щоб надати доступ.",
+  "storageDownloadFolderHint": "У засобі вибору тек Android відкрийте теку Завантаження і виберіть Scrap. Якщо її немає, створіть її за допомогою опції «Нова тека», а потім натисніть «Використовувати цю теку», щоб надати доступ.",
   "downloadFolderAccessLostTitle": "Втрачено доступ до теки завантажень",
   "@downloadFolderAccessLostTitle": {
     "description": "Title of the warning banner shown in Files settings when the saved SAF folder grant is no longer valid"
@@ -6287,7 +6287,7 @@
       }
     }
   },
-  "notifDownloadingUpdate": "Завантаження Mornye v{version}",
+  "notifDownloadingUpdate": "Завантаження Scrap v{version}",
   "@notifDownloadingUpdate": {
     "description": "Notification title while downloading an app update",
     "placeholders": {
@@ -6315,7 +6315,7 @@
   "@notifUpdateReady": {
     "description": "Notification title when app update download is complete"
   },
-  "notifUpdateReadyBody": "Mornye v{version} завантажена. Натисніть щоб установити.",
+  "notifUpdateReadyBody": "Scrap v{version} завантажена. Натисніть щоб установити.",
   "@notifUpdateReadyBody": {
     "description": "Notification body when app update is ready to install",
     "placeholders": {
@@ -7083,7 +7083,7 @@
   "@extensionCustomUrlHandlingSubtitle": {
     "description": "Extension detail subtitle for custom URL handling"
   },
-  "extensionCustomUrlHandlingShareHint": "Поділіться посиланнями з цих сайтів із Mornye, і це розширення їх обробить.",
+  "extensionCustomUrlHandlingShareHint": "Поділіться посиланнями з цих сайтів із Scrap, і це розширення їх обробить.",
   "@extensionCustomUrlHandlingShareHint": {
     "description": "Extension detail hint explaining share-to-app URL handling"
   },
@@ -7293,7 +7293,7 @@
   "@libraryBuiltInPreviewPlayer": {
     "description": "Setting option to use the built-in preview player"
   },
-  "libraryBuiltInPreviewPlayerSubtitle": "Відтворюйте свою музику прямо в Mornye",
+  "libraryBuiltInPreviewPlayerSubtitle": "Відтворюйте свою музику прямо в Scrap",
   "@libraryBuiltInPreviewPlayerSubtitle": {
     "description": "Subtitle for built-in preview player option"
   },
@@ -8330,11 +8330,11 @@
   "@extensionVerificationHelpTitleWaiting": {
     "description": "Dialog title when verification is taking longer than expected"
   },
-  "extensionVerificationHelpMessageManual": "Mornye не вдалося автоматично відкрити браузер. Відкрийте це посилання в браузері або скопіюйте його вручну.",
+  "extensionVerificationHelpMessageManual": "Scrap не вдалося автоматично відкрити браузер. Відкрийте це посилання в браузері або скопіюйте його вручну.",
   "@extensionVerificationHelpMessageManual": {
     "description": "Dialog message when automatic browser launch for verification fails"
   },
-  "extensionVerificationHelpMessageWaiting": "Якщо браузер не відкрився або процес перевірки завершився, але не повернув вас до Mornye, відкрийте це посилання знову або скопіюйте його вручну.",
+  "extensionVerificationHelpMessageWaiting": "Якщо браузер не відкрився або процес перевірки завершився, але не повернув вас до Scrap, відкрийте це посилання знову або скопіюйте його вручну.",
   "@extensionVerificationHelpMessageWaiting": {
     "description": "Dialog message when verification may need manual browser help"
   },
@@ -8494,7 +8494,7 @@
   "@playerCoverStyleFullScreen": {
     "description": "Cover art style: artwork fills the top of the player"
   },
-  "playerCoverStyleFullScreenDescription": "Обкладинка заповнює верх програвача та розмивається. Анімована обкладинка у Mornye завжди на весь екран",
+  "playerCoverStyleFullScreenDescription": "Обкладинка заповнює верх програвача та розмивається. Анімована обкладинка у Scrap завжди на весь екран",
   "@playerCoverStyleFullScreenDescription": {
     "description": "Subtitle of the full screen cover art style"
   },
@@ -9151,7 +9151,7 @@
   "equalizerPresetName": "Назва шаблону",
   "equalizerImport": "Імпортувати шаблон",
   "equalizerExport": "Поділитися шаблоном",
-  "equalizerImportInvalid": "Виберіть коректний файл шаблона еквалайзера Mornye (JSON, до 64 KB).",
+  "equalizerImportInvalid": "Виберіть коректний файл шаблона еквалайзера Scrap (JSON, до 64 KB).",
   "equalizerSaved": "Шаблон збережено",
   "equalizerResetTitle": "Скинути еквалайзер?",
   "equalizerResetDescription": "Повернення до плоскої кривої, стандартного тембру та динаміки. Збережені шаблони залишаться.",
@@ -9231,7 +9231,7 @@
   "audioInfoLocationLocal": "Пам’ять пристрою",
   "audioInfoLocationShared": "Загальна тека",
   "audioInfoLocationNetwork": "Мережеве сховище",
-  "audioInfoLocationLink": "{device} Через Mornye Link",
+  "audioInfoLocationLink": "{device} Через Scrap Link",
   "@audioInfoLocationLink": {
     "description": "Audio info location of a song played from a paired computer or phone over Mornye Link; device is that device's name",
     "placeholders": {
@@ -9268,7 +9268,7 @@
   "audioInfoOff": "Вимкнути",
   "audioInfoBypassed": "В обхід через прямий вивід",
   "audioInfoPlayer": "Програвач",
-  "audioInfoPlayerValue": "Вбудований програвач Mornye",
+  "audioInfoPlayerValue": "Вбудований програвач Scrap",
   "audioInfoSignalPath": "Шлях сигналу",
   "audioInfoPathSystem": "Системний мікшер",
   "audioInfoPathDirect": "Direct USB, в обхід системного мікшера",
@@ -9501,7 +9501,7 @@
   "@desktopDownloadsCancel": {
     "description": "Tooltip of the button that cancels one download in the desktop downloads popover"
   },
-  "linkDesktopSettingsTitle": "Mornye на вашому телефоні",
+  "linkDesktopSettingsTitle": "Scrap на вашому телефоні",
   "@linkDesktopSettingsTitle": {
     "description": "Desktop Settings page that shares this computer's library with the Mornye phone app over the local network"
   },
@@ -9509,7 +9509,7 @@
   "@linkDesktopSettingsSubtitle": {
     "description": "Subtitle of the Mornye on your phone entry in desktop Settings"
   },
-  "linkDesktopEnableTitle": "Надати доступ Mornye на телефоні",
+  "linkDesktopEnableTitle": "Надати доступ Scrap на телефоні",
   "@linkDesktopEnableTitle": {
     "description": "Switch that turns on the local server phones connect to"
   },
@@ -9539,7 +9539,7 @@
       }
     }
   },
-  "linkDesktopFirewallHint": "Якщо комп’ютер запитає, чи може Mornye приймати вхідні мережеві з’єднання, надайте дозвіл, щоб телефон міг підключитися.",
+  "linkDesktopFirewallHint": "Якщо комп’ютер запитає, чи може Scrap приймати вхідні мережеві з’єднання, надайте дозвіл, щоб телефон міг підключитися.",
   "@linkDesktopFirewallHint": {
     "description": "Hint shown while the phone link server is on, about the operating system firewall prompt"
   },
@@ -9694,7 +9694,7 @@
       }
     }
   },
-  "linkDesktopPairInstructions": "Відкрийте Mornye на телефоні, виберіть цей комп’ютер і введіть цей код.",
+  "linkDesktopPairInstructions": "Відкрийте Scrap на телефоні, виберіть цей комп’ютер і введіть цей код.",
   "@linkDesktopPairInstructions": {
     "description": "Instructions in the pairing dialog above the code"
   },
@@ -9888,7 +9888,7 @@
   "@desktopShortcutToggleSidebar": {
     "description": "Keyboard Shortcuts row for the shortcut that collapses or expands the desktop sidebar"
   },
-  "linkSettingsTitle": "Mornye on other devices",
+  "linkSettingsTitle": "Scrap on other devices",
   "@linkSettingsTitle": {
     "description": "Phone Settings entry that pairs the phone with the Mornye desktop app on the local network"
   },
@@ -9900,7 +9900,7 @@
   "@linkPageTitle": {
     "description": "Title of the page listing computers running Mornye that the phone can pair with; kept short for the large title"
   },
-  "linkPageDescription": "Pair with Mornye on a computer or another phone to play its library on this phone and control what it plays. Both devices need to be on the same network.",
+  "linkPageDescription": "Pair with Scrap on a computer or another phone to play its library on this phone and control what it plays. Both devices need to be on the same network.",
   "@linkPageDescription": {
     "description": "Introduction at the top of the computers page"
   },
@@ -9946,7 +9946,7 @@
   "@linkNoneFoundTitle": {
     "description": "Row shown when the phone is not searching and found no computer"
   },
-  "linkNoneFound": "У налаштуваннях Mornye на комп’ютері ввімкніть «Надати доступ Mornye на телефоні» або на іншому телефоні ввімкніть «Надати доступ іншим телефонам».",
+  "linkNoneFound": "У налаштуваннях Scrap на комп’ютері ввімкніть «Надати доступ Scrap на телефоні» або на іншому телефоні ввімкніть «Надати доступ іншим телефонам».",
   "@linkNoneFound": {
     "description": "Hint under the search row when no computer was found yet; Share with Mornye on your phone is the name of the desktop setting"
   },
@@ -9962,7 +9962,7 @@
   "@linkManualPort": {
     "description": "Field label for the network port of the Mornye desktop server"
   },
-  "linkManualMessage": "Mornye on the other device shows its address and port where you turn on sharing.",
+  "linkManualMessage": "Scrap on the other device shows its address and port where you turn on sharing.",
   "@linkManualMessage": {
     "description": "Explains where to find the address and port to type"
   },
@@ -10029,7 +10029,7 @@
       }
     }
   },
-  "linkPinNotOpen": "Pairing is not open yet. Start pairing in Mornye on the other device to show a PIN.",
+  "linkPinNotOpen": "Pairing is not open yet. Start pairing in Scrap on the other device to show a PIN.",
   "@linkPinNotOpen": {
     "description": "Note in the PIN dialog when the computer reports that no pairing window is open"
   },
@@ -10321,11 +10321,11 @@
   "@linkErrorCertificate": {
     "description": "Warning shown when the certificate seen during the connection differs from the computer's reported fingerprint"
   },
-  "linkErrorIncompatible": "That device runs a Mornye version that cannot pair with this phone. Update Mornye on both devices.",
+  "linkErrorIncompatible": "That device runs a Scrap version that cannot pair with this phone. Update Scrap on both devices.",
   "@linkErrorIncompatible": {
     "description": "Pairing error when the computer is not a compatible Mornye desktop"
   },
-  "linkErrorUnreachable": "The device could not be reached. Check that Mornye is open on it and that both devices are on the same network.",
+  "linkErrorUnreachable": "The device could not be reached. Check that Scrap is open on it and that both devices are on the same network.",
   "@linkErrorUnreachable": {
     "description": "Pairing error when the computer cannot be reached"
   },
@@ -10345,7 +10345,7 @@
   "@linkLocalNetworkTitle": {
     "description": "Title of the notice shown when the phone is not allowed to use the local network"
   },
-  "linkLocalNetworkMessage": "Mornye needs local network access to find your other devices and connect to them.",
+  "linkLocalNetworkMessage": "Scrap needs local network access to find your other devices and connect to them.",
   "@linkLocalNetworkMessage": {
     "description": "Explains why local network access is needed"
   },
@@ -10370,7 +10370,7 @@
       }
     }
   },
-  "linkIssueCertificate": "{name} presented a different security certificate. Pair again only if you reinstalled or reset Mornye on that device.",
+  "linkIssueCertificate": "{name} presented a different security certificate. Pair again only if you reinstalled or reset Scrap on that device.",
   "@linkIssueCertificate": {
     "description": "Warning when a paired computer's certificate changed",
     "placeholders": {
@@ -10379,7 +10379,7 @@
       }
     }
   },
-  "linkIssueIncompatible": "• Оновіть Mornye на цьому телефоні та на {name}, щоб під’єднатися.",
+  "linkIssueIncompatible": "• Оновіть Scrap на цьому телефоні та на {name}, щоб під’єднатися.",
   "@linkIssueIncompatible": {
     "description": "Notice when the paired computer speaks another protocol version",
     "placeholders": {
@@ -10566,7 +10566,7 @@
   "@recognizePermissionTitle": {
     "description": "Title when microphone permission was denied"
   },
-  "recognizePermissionMessage": "Mornye використовує мікрофон лише тоді, коли ви розпізнаєте пісню.",
+  "recognizePermissionMessage": "Scrap використовує мікрофон лише тоді, коли ви розпізнаєте пісню.",
   "@recognizePermissionMessage": {
     "description": "Explanation when microphone permission was denied"
   },
@@ -10574,11 +10574,11 @@
   "@recognizePermissionAllow": {
     "description": "Button that asks for microphone permission again"
   },
-  "recognizePlay": "Відтворити в Mornye",
+  "recognizePlay": "Відтворити в Scrap",
   "@recognizePlay": {
     "description": "Button that plays the identified song from the downloads or library"
   },
-  "recognizeSearch": "Пошук у Mornye",
+  "recognizeSearch": "Пошук у Scrap",
   "@recognizeSearch": {
     "description": "Button that searches for the identified song when it is not in the library"
   },
@@ -10646,7 +10646,7 @@
   "@reorganizeLibraryNothingTitle": {
     "description": "Dialog title when every downloaded file already follows the rules"
   },
-  "reorganizeLibraryNothingMessage": "{count, plural, =0{У вашій теці завантажень немає треків для впорядкування. Файли, які Mornye не завантажував, враховуються після додавання та сканування цієї теки в локальній Бібліотеці.} =1{Трек у вашій теці завантажень уже відповідає поточним правилам.} other{Усі треки у вашій теці завантажень {count} уже відповідають поточним правилам.}}",
+  "reorganizeLibraryNothingMessage": "{count, plural, =0{У вашій теці завантажень немає треків для впорядкування. Файли, які Scrap не завантажував, враховуються після додавання та сканування цієї теки в локальній Бібліотеці.} =1{Трек у вашій теці завантажень уже відповідає поточним правилам.} other{Усі треки у вашій теці завантажень {count} уже відповідають поточним правилам.}}",
   "@reorganizeLibraryNothingMessage": {
     "description": "Dialog message when there is nothing to move",
     "placeholders": {
@@ -10717,15 +10717,15 @@
       }
     }
   },
-  "reorganizeLibraryScanHint": "Файли, які Mornye не завантажував, враховуються лише після додавання та сканування їхньої теки в локальній Бібліотеці.",
+  "reorganizeLibraryScanHint": "Файли, які Scrap не завантажував, враховуються лише після додавання та сканування їхньої теки в локальній Бібліотеці.",
   "@reorganizeLibraryScanHint": {
     "description": "Hint in the reorganize confirmation dialog about which files are covered"
   },
-  "reorganizeLibraryKeepsPlaylistFolders": "У вашому правилі для тек використовується назва списку відтворення, яку Mornye не зберігає для минулих завантажень, тому файли залишаться у своїй поточній теці та будуть лише перейменовані.",
+  "reorganizeLibraryKeepsPlaylistFolders": "У вашому правилі для тек використовується назва списку відтворення, яку Scrap не зберігає для минулих завантажень, тому файли залишаться у своїй поточній теці та будуть лише перейменовані.",
   "@reorganizeLibraryKeepsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when the folder rule depends on the playlist"
   },
-  "reorganizeLibraryDropsPlaylistFolders": "Mornye не зберігає дані про те, з якого списку відтворення походить минуле завантаження, тому треки в теках списків відтворення буде переміщено з них.",
+  "reorganizeLibraryDropsPlaylistFolders": "Scrap не зберігає дані про те, з якого списку відтворення походить минуле завантаження, тому треки в теках списків відтворення буде переміщено з них.",
   "@reorganizeLibraryDropsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when playlist folders are enabled"
   },

@@ -237,7 +237,6 @@ class DesktopAlertAppMark extends StatelessWidget {
     'assets/images/logo-transparent.png',
     width: 44,
     height: 44,
-    color: Theme.of(context).colorScheme.primary,
     fit: BoxFit.contain,
   );
 }

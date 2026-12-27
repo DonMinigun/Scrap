@@ -321,36 +321,17 @@ class _AppHeaderCard extends StatelessWidget {
           padding: EdgeInsets.all(contentPadding),
           child: Column(
             children: [
-              Container(
-                width: logoSize,
-                height: logoSize,
-                decoration: BoxDecoration(
-                  color: colorScheme.primary,
-                  shape: BoxShape.circle,
-                ),
-                // The asset is the bare mark, so inset it within the disc.
-                padding: EdgeInsets.all(logoSize * 0.24),
+              ClipRRect(
+                borderRadius: BorderRadius.circular(logoSize * 0.24),
                 child: Image.asset(
-                  'assets/images/logo-transparent.png',
+                  'assets/images/logo.png',
+                  width: logoSize,
+                  height: logoSize,
                   cacheWidth:
                       (logoSize * MediaQuery.devicePixelRatioOf(context))
                           .ceil()
                           .clamp(64, 512),
-                  color: colorScheme.onPrimary,
-                  fit: BoxFit.contain,
-                  errorBuilder: (_, _, _) => ClipRRect(
-                    borderRadius: BorderRadius.circular(24),
-                    child: Image.asset(
-                      'assets/images/logo.png',
-                      width: logoSize,
-                      height: logoSize,
-                      cacheWidth:
-                          (logoSize * MediaQuery.devicePixelRatioOf(context))
-                              .ceil()
-                              .clamp(64, 512),
-                      fit: BoxFit.cover,
-                    ),
-                  ),
+                  fit: BoxFit.cover,
                 ),
               ),
               SizedBox(height: titleGap),

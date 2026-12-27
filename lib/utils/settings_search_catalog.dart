@@ -113,7 +113,7 @@ class SettingsSearchCatalog {
            SettingsSearchEntry(
              icon: Icons.palette_outlined,
              title: l10n.appearanceStyle,
-             subtitle: 'Material, Mornye',
+             subtitle: 'Material, Scrap',
              keywords: const ['style', 'look', 'design'],
            ),
            if (mornye != false)

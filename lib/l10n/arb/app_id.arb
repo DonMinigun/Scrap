@@ -12,7 +12,7 @@
   "deviceTransferFormat": "Format audio",
   "deviceTransferOriginal": "File asli",
   "deviceTransferPlaylist": "Simpan playlist {format}",
-  "deviceTransferRefresh": "Memperbarui playlist yang dibuat Mornye di sini. Lagu tidak akan dihapus.",
+  "deviceTransferRefresh": "Memperbarui playlist yang dibuat Scrap di sini. Lagu tidak akan dihapus.",
   "deviceTransferSpace": "{space} tersedia",
   "deviceTransferSpaceUnknown": "Ruang tersedia tidak diketahui",
   "deviceTransferUnavailable": "{count} tidak tersedia atau hanya online",
@@ -37,7 +37,13 @@
   "audioInfoUnityGain": "Tanpa penyesuaian gain (0 dB)",
   "libraryLyricsSearchDescription": "Cari lirik yang tersimpan di lagu. Pencarian pertama bisa memerlukan waktu; ganti filter untuk menghentikannya.",
   "libraryLyricsIndexing": "Menyiapkan pencarian lirik: {count} lagu diperiksa",
-  "@libraryLyricsIndexing": {"placeholders": {"count": {"type": "int"}}},
+  "@libraryLyricsIndexing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "libraryLyricsSearchIncomplete": "Beberapa lagu tidak dapat dibaca. Hasil mungkin belum lengkap.",
   "libraryLyricsRefresh": "Perbarui pencarian lirik",
   "networkErrorListing": "Server merespons, tetapi daftar foldernya tidak dapat dibaca. Untuk WebDAV, gunakan endpoint WebDAV. Untuk HTTP, gunakan daftar direktori atau URL audio langsung.",
@@ -50,7 +56,7 @@
   "extensionsStorageStartOver": "Mulai ulang",
   "extensionsStorageRecoveredTitle": "Login ekstensi direset",
   "extensionsStorageRecoveredMessage": "Perangkat ini kehilangan kunci yang melindungi pengaturan dan login ekstensi, sehingga keduanya tidak bisa dibaca. Ekstensi kamu tetap terpasang. Atur dan login lagi.",
-  "extensionsStorageKeyConflict":"Kunci lokal dan keyring sistem berbeda. Penyimpanan tidak diubah dan kedua kunci tetap tersimpan.",
+  "extensionsStorageKeyConflict": "Kunci lokal dan keyring sistem berbeda. Penyimpanan tidak diubah dan kedua kunci tetap tersimpan.",
   "extensionsStorageKeyringUnavailable": "Keyring sistem tidak tersedia atau terkunci. Jalankan atau buka keyring sebelum beralih ke penyimpanan aman. Kunci lokal kamu tetap tersimpan.",
   "linkFileActionOn": "{action} di {name}",
   "linkFileActionsDescription": "Perubahan diterapkan pada file musik di {name}. Pekerjaan yang diterima tetap berjalan jika HP ini terputus.",
@@ -71,7 +77,7 @@
   "linkFileDeleting": "Menghapus...",
   "linkFileReading": "Membaca tag...",
   "linkFileSavingCover": "Menyimpan cover art...",
-  "linkFileJobsUnsupported": "Perbarui Mornye di komputer agar file musiknya bisa dikelola dari HP ini.",
+  "linkFileJobsUnsupported": "Perbarui Scrap di komputer agar file musiknya bisa dikelola dari HP ini.",
   "linkFileSelectionOneDevice": "Pilih lagu dari satu komputer yang terhubung (maksimal 100 lagu).",
   "linkFileChangesUnavailable": "Lagu di {name} tidak dapat diubah dari ponsel ini.",
   "linkFileCancelHint": "Hentikan setelah lagu yang sedang diproses",
@@ -199,7 +205,7 @@
   "@networkErrorPermission": {
     "description": "Network access error when the server denies account permissions for a shared folder; distinct from the device's local network permission"
   },
-  "networkErrorLocalPermission": "Akses jaringan lokal tak diizinkan. Izinkan Perangkat di sekitar untuk Mornye di Setelan Android, lalu coba lagi.",
+  "networkErrorLocalPermission": "Akses jaringan lokal tak diizinkan. Izinkan Perangkat di sekitar untuk Scrap di Setelan Android, lalu coba lagi.",
   "@networkErrorLocalPermission": {
     "description": "Network access error when Android denies local network permission; Nearby devices is the Android app permission setting"
   },
@@ -368,7 +374,7 @@
   "usbBitPerfectDescription": "Pertahankan kualitas audio di perangkat output yang didukung. Pilih Direct USB atau AAudio Exclusive di bawah; juga, output USB Android butuh Android 14+. Berlaku di lagu selanjutnya, tanpa AutoMix & normalisasi. Mungkin Anda tidak dapat mengatur volume.",
   "usbHardwareVolume": "Volume hardware DAC",
   "usbVolumeWarningTitle": "Periksa volume Anda",
-  "usbVolumeWarning": "Memutar dengan Direct USB akan membuat suara lebih keras dari biasanya, dan tombol volume mungkin tidak akan berfungsi. Pelankan volume DAC atau amplifier Anda sebelum mendengar. Bila mendukung, Mornye mengatur volume DAC pada -40dB saat terhubung; tapi ini tidak menjamin suara akan berada di batas aman.",
+  "usbVolumeWarning": "Memutar dengan Direct USB akan membuat suara lebih keras dari biasanya, dan tombol volume mungkin tidak akan berfungsi. Pelankan volume DAC atau amplifier Anda sebelum mendengar. Bila mendukung, Scrap mengatur volume DAC pada -40dB saat terhubung; tapi ini tidak menjamin suara akan berada di batas aman.",
   "usbVolumeAccept": "Saya paham",
   "usbVolumeUnavailable": "Pemutaran dijeda karena kontrol volume pada hardware DAC tidak dapat diverifikasi. Turunkan volume DAC atau Amplifier, lalu hidupkan volume output tetap bila dibutuhkan lalu putar lagi.",
   "usbFixedVolume": "Izinkan volume tetap output USB",
@@ -380,8 +386,8 @@
   "exclusiveOutputWindows": "Mode eksklusif WASAPI",
   "exclusiveOutputMacos": "Akses eksklusif (hog mode)",
   "exclusiveOutputLinux": "Output ALSA langsung",
-  "exclusiveOutputDescriptionWindows": "Lewati mixer Windows agar output mengikuti sample rate dan bit depth tiap lagu. Aplikasi lain tidak bisa memutar suara selama Mornye memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
-  "exclusiveOutputDescriptionMacos": "Pegang perangkat output khusus untuk Mornye dan ubah ke sample rate dan bit depth tiap lagu, agar Core Audio tidak melakukan resampling. Aplikasi lain tidak bisa memutar suara selama Mornye memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
+  "exclusiveOutputDescriptionWindows": "Lewati mixer Windows agar output mengikuti sample rate dan bit depth tiap lagu. Aplikasi lain tidak bisa memutar suara selama Scrap memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
+  "exclusiveOutputDescriptionMacos": "Pegang perangkat output khusus untuk Scrap dan ubah ke sample rate dan bit depth tiap lagu, agar Core Audio tidak melakukan resampling. Aplikasi lain tidak bisa memutar suara selama Scrap memegang perangkat. AutoMix dan preview mati di mode ini. Untuk output bit-perfect, biarkan volume di 100% dengan equalizer dan normalisasi mati.",
   "exclusiveOutputDescriptionLinux": "Putar langsung ke perangkat hardware ALSA, melewati PipeWire atau PulseAudio, agar output mengikuti sample rate dan bit depth tiap lagu. Perangkat harus bebas: sound server melepas kartu yang menganggur setelah beberapa detik, atau ubah profilnya ke Off. AutoMix dan preview mati di mode ini.",
   "exclusiveOutputPending": "Perangkat diambil saat lagu diputar.",
   "exclusiveOutputActive": "Diputar dalam mode eksklusif.",
@@ -401,7 +407,7 @@
   "usbDitherType": "Jenis dither",
   "usbDitherPlainDescription": "Dipakai saat sample rate lagu dikonversi untuk keluaran 16-bit. TPDF biasa menyebarkan derau tambahan merata di semua frekuensi. Berlaku di lagu selanjutnya.",
   "usbDitherHighPassDescription": "Dipakai saat sample rate lagu dikonversi untuk keluaran 16-bit. TPDF high-pass memindahkan derau tambahan ke frekuensi tinggi sehingga lebih sulit terdengar. Berlaku di lagu selanjutnya.",
-  "usbDsdUnsupported":"Format DSD/DAC terhubung tidak didukung. Pemutaran berhenti.",
+  "usbDsdUnsupported": "Format DSD/DAC terhubung tidak didukung. Pemutaran berhenti.",
   "usbPermissionDenied": "Izin USB tidak diberikan. Menggunakan pemutaran normal.",
   "usbPermissionDeclined": "Akses USB ditolak. Matikan lalu nyalakan lagi Driver Direct USB, atau colok ulang DAC, agar diminta lagi. Menggunakan pemutaran normal.",
   "usbBitPerfectPending": "Menunggu lagu selanjutnya dan output USB yang didukung.",
@@ -448,8 +454,8 @@
   "appearanceFullLiquidGlass": "Liquid Glass penuh",
   "appearanceFullLiquidGlassSubtitle": "Biaskan latar navbar dan mini-player jika renderer perangkat mendukungnya.",
   "appearanceGlassOutlines": "Garis tepi kaca",
-  "appearanceGlassOutlinesSubtitle": "Tampilkan garis dekoratif di tepi kaca Mornye. Mematikannya tetap mempertahankan blur dan pembiasan.",
-  "appearanceGlassClaritySubtitle": "Atur kebeningan kaca menu dan navigasi Mornye. Kontras teks tetap terjaga.",
+  "appearanceGlassOutlinesSubtitle": "Tampilkan garis dekoratif di tepi kaca Scrap. Mematikannya tetap mempertahankan blur dan pembiasan.",
+  "appearanceGlassClaritySubtitle": "Atur kebeningan kaca menu dan navigasi Scrap. Kontras teks tetap terjaga.",
   "appearanceGlassTinted": "Berwarna",
   "appearanceGlassClear": "Bening",
   "appearanceGlassClearPerformance": "Kaca yang terlalu bening dapat memperlambat performa perangkat lama. Kurangi kebeningan jika perlu.",
@@ -478,7 +484,7 @@
   },
   "@@locale": "id",
   "@@last_modified": "2026-04-28",
-  "appName": "Mornye",
+  "appName": "Scrap",
   "@appName": {
     "description": "App name - DO NOT TRANSLATE"
   },
@@ -850,7 +856,7 @@
     "description": "Subtitle for the primary-artist tag mode. Applies when downloading and re-enriching; manual edits keep what the user typed."
   },
   "optionsStartupTab": "Tab awal",
-  "optionsStartupTabSubtitle": "Pilih tab yang terbuka saat memulai Mornye.",
+  "optionsStartupTabSubtitle": "Pilih tab yang terbuka saat memulai Scrap.",
   "optionsExtensionStore": "Repo",
   "@optionsExtensionStore": {
     "description": "Show/hide repo tab"
@@ -1363,7 +1369,7 @@
   "@setupStorageRequired": {
     "description": "Title when storage permission needed"
   },
-  "setupStorageDescription": "Mornye butuh akses penyimpanan untuk menyimpan hasil download.",
+  "setupStorageDescription": "Scrap butuh akses penyimpanan untuk menyimpan hasil download.",
   "@setupStorageDescription": {
     "description": "Explanation for storage permission"
   },
@@ -1407,7 +1413,7 @@
     "description": "Skip button text"
   },
   "setupNearbyEnable": "Izinkan Perangkat di Sekitar",
-  "setupNearbyDescription": "Mornye Link memakainya untuk menemukan perangkatmu yang lain di jaringan yang sama, dan penyimpanan jaringan memerlukannya untuk menjangkau server di rumah.",
+  "setupNearbyDescription": "Scrap Link memakainya untuk menemukan perangkatmu yang lain di jaringan yang sama, dan penyimpanan jaringan memerlukannya untuk menjangkau server di rumah.",
   "setupNearbyGranted": "Perangkat di Sekitar Diizinkan!",
   "permissionNearbyDevices": "Perangkat di sekitar",
   "setupNext": "Lanjut",
@@ -1633,8 +1639,8 @@
     }
   },
   "duplicatesKeep": "Simpan",
-  "duplicatesVerificationNote": "File akan dihapus secara permanen. Mornye melewati salinan jika tidak dapat memastikan kedua file berisi lagu yang sama dan audio yang disimpan bisa diputar.",
-  "duplicatesVerificationFailed": "Sebagian file tetap disimpan karena Mornye tidak bisa memastikan kecocokan lagu atau membaca audio yang akan disimpan. Periksa akses folder dan coba fitur Cari Download yang Dipindah.",
+  "duplicatesVerificationNote": "File akan dihapus secara permanen. Scrap melewati salinan jika tidak dapat memastikan kedua file berisi lagu yang sama dan audio yang disimpan bisa diputar.",
+  "duplicatesVerificationFailed": "Sebagian file tetap disimpan karena Scrap tidak bisa memastikan kecocokan lagu atau membaca audio yang akan disimpan. Periksa akses folder dan coba fitur Cari Download yang Dipindah.",
   "duplicatesChecking": "Memeriksa audio lagu {current} dari {total}…",
   "duplicatesEmpty": "Tidak menemukan lagu duplikat.",
   "@duplicatesEmpty": {
@@ -2239,15 +2245,15 @@
   "@updateStartingInstaller": {
     "description": "Update status on Windows - the downloaded installer is starting and the app will close"
   },
-  "updateMacInstallHint": "Image disk terbuka di Finder. Keluar dari Mornye, lalu tarik Mornye dari image disk ke Aplikasi dan ganti versi lamanya.",
+  "updateMacInstallHint": "Image disk terbuka di Finder. Keluar dari Scrap, lalu tarik Scrap dari image disk ke Aplikasi dan ganti versi lamanya.",
   "@updateMacInstallHint": {
     "description": "Update instructions on macOS after the downloaded disk image opens"
   },
-  "updateQuitApp": "Keluar Mornye",
+  "updateQuitApp": "Keluar Scrap",
   "@updateQuitApp": {
     "description": "Update button on macOS - quit the app so the new version can replace it"
   },
-  "updateReadyToRestart": "Pembaruan telah dipasang. Mulai ulang Mornye untuk menggunakannya.",
+  "updateReadyToRestart": "Pembaruan telah dipasang. Mulai ulang Scrap untuk menggunakannya.",
   "@updateReadyToRestart": {
     "description": "Update status on Linux after the AppImage was replaced"
   },
@@ -3761,7 +3767,7 @@
   "@libraryRemoveFolder": {
     "description": "Action to remove one indexed library source"
   },
-  "libraryRemoveFolderMessage": "Hapus folder ini dan lagu di dalamnya dari Mornye? File audio di perangkat tidak akan dihapus.",
+  "libraryRemoveFolderMessage": "Hapus folder ini dan lagu di dalamnya dari Scrap? File audio di perangkat tidak akan dihapus.",
   "@libraryRemoveFolderMessage": {
     "description": "Confirmation shown before removing a library source"
   },
@@ -3999,7 +4005,7 @@
   "@libraryStorageAccessRequired": {
     "description": "Dialog title for storage permission"
   },
-  "libraryStorageAccessMessage": "Mornye butuh akses penyimpanan untuk memindai Koleksi musik Anda. Mohon berikan perizinan di Setelan.",
+  "libraryStorageAccessMessage": "Scrap butuh akses penyimpanan untuk memindai Koleksi musik Anda. Mohon berikan perizinan di Setelan.",
   "@libraryStorageAccessMessage": {
     "description": "Dialog message for storage permission"
   },
@@ -4154,7 +4160,7 @@
       }
     }
   },
-  "tutorialWelcomeTitle": "Selamat datang di Mornye!",
+  "tutorialWelcomeTitle": "Selamat datang di Scrap!",
   "@tutorialWelcomeTitle": {
     "description": "Tutorial welcome page title"
   },
@@ -4553,7 +4559,7 @@
   "@playbackOffWhileExclusiveOutput": {
     "description": "Playback setting subtitle line: why AutoMix is greyed out while desktop exclusive output is on"
   },
-  "playbackNotUsedByMornyeStyle": "Tidak dipakai di gaya Mornye.",
+  "playbackNotUsedByMornyeStyle": "Tidak dipakai di gaya Scrap.",
   "@playbackNotUsedByMornyeStyle": {
     "description": "Playback setting subtitle line: why a Material-only player option is greyed out in the Mornye style"
   },
@@ -5624,7 +5630,7 @@
   "@safMigrationTitle": {
     "description": "Title of SAF migration dialog"
   },
-  "safMigrationMessage1": "Mornye kini menggunakan Android Storage Access (SAF) untuk mendownload. Ini memperbaiki eror \"izin ditolak\" di Android 10+.",
+  "safMigrationMessage1": "Scrap kini menggunakan Android Storage Access (SAF) untuk mendownload. Ini memperbaiki eror \"izin ditolak\" di Android 10+.",
   "@safMigrationMessage1": {
     "description": "First paragraph of SAF migration dialog"
   },
@@ -5704,7 +5710,7 @@
   "@backupRestoreFailed": {
     "description": "Snackbar when restore fails"
   },
-  "backupInvalidFile": "File ini bukan cadangan Mornye yang valid",
+  "backupInvalidFile": "File ini bukan cadangan Scrap yang valid",
   "@backupInvalidFile": {
     "description": "Snackbar when the chosen file is not a valid backup"
   },
@@ -5889,9 +5895,9 @@
     "description": "Subtitle shown in the download location picker sheet"
   },
   "storageAutomaticFolder": "Folder bawaan",
-  "storageAutomaticDownloadFolder": "Menyimpan di folder Download/Mornye, atau di data aplikasi",
+  "storageAutomaticDownloadFolder": "Menyimpan di folder Download/Scrap, atau di data aplikasi",
   "storageSafRecommended": "Pilih folder (Disarankan)",
-  "storageDownloadFolderHint": "Begitu pemilih folder Android terbuka, buka folder Download dan pilih Mornye. Jika belum ada, buat folder baru, lalu ketuk Gunakan folder ini untuk memberi akses.",
+  "storageDownloadFolderHint": "Begitu pemilih folder Android terbuka, buka folder Download dan pilih Scrap. Jika belum ada, buat folder baru, lalu ketuk Gunakan folder ini untuk memberi akses.",
   "downloadFolderAccessLostTitle": "Akses folder download hilang",
   "@downloadFolderAccessLostTitle": {
     "description": "Title of the warning banner shown in Files settings when the saved SAF folder grant is no longer valid"
@@ -7265,7 +7271,7 @@
       }
     }
   },
-  "notifDownloadingUpdate": "Mendownload Mornye v{version}",
+  "notifDownloadingUpdate": "Mendownload Scrap v{version}",
   "@notifDownloadingUpdate": {
     "description": "Notification title while downloading an app update",
     "placeholders": {
@@ -7293,7 +7299,7 @@
   "@notifUpdateReady": {
     "description": "Notification title when app update download is complete"
   },
-  "notifUpdateReadyBody": "Mornye v{version} telah diunduh. Ketuk untuk memasang.",
+  "notifUpdateReadyBody": "Scrap v{version} telah diunduh. Ketuk untuk memasang.",
   "@notifUpdateReadyBody": {
     "description": "Notification body when app update is ready to install",
     "placeholders": {
@@ -7850,8 +7856,8 @@
     "description": "Why a feed could not be read: it is larger than the app reads"
   },
   "podcastFeedErrorNotAFeed": "Tautan ini tidak mengarah ke feed podcast.",
-  "podcastNoPublicFeed": "Mornye belum menemukan feed RSS publik untuk podcast ini. Kamu bisa mendengarkannya di situs podcast.",
-  "podcastEpisodeNotFound": "Mornye belum bisa memastikan episode mana yang cocok di feed RSS publik. Kamu bisa mendengarkannya di halaman episode.",
+  "podcastNoPublicFeed": "Scrap belum menemukan feed RSS publik untuk podcast ini. Kamu bisa mendengarkannya di situs podcast.",
+  "podcastEpisodeNotFound": "Scrap belum bisa memastikan episode mana yang cocok di feed RSS publik. Kamu bisa mendengarkannya di halaman episode.",
   "@podcastFeedErrorNotAFeed": {
     "description": "Why a feed could not be read: the page is not a feed"
   },
@@ -8674,7 +8680,7 @@
   "@extensionCustomUrlHandlingSubtitle": {
     "description": "Extension detail subtitle for custom URL handling"
   },
-  "extensionCustomUrlHandlingShareHint": "Bagikan link dari situs ini ke Mornye dan ekstensi ini akan menanganinya.",
+  "extensionCustomUrlHandlingShareHint": "Bagikan link dari situs ini ke Scrap dan ekstensi ini akan menanganinya.",
   "@extensionCustomUrlHandlingShareHint": {
     "description": "Extension detail hint explaining share-to-app URL handling"
   },
@@ -8901,7 +8907,7 @@
   "@libraryBuiltInPreviewPlayer": {
     "description": "Setting option to use the built-in preview player"
   },
-  "libraryBuiltInPreviewPlayerSubtitle": "Putar musik langsung di Mornye",
+  "libraryBuiltInPreviewPlayerSubtitle": "Putar musik langsung di Scrap",
   "@libraryBuiltInPreviewPlayerSubtitle": {
     "description": "Subtitle for built-in preview player option"
   },
@@ -9359,8 +9365,8 @@
   "linkDeviceWhyTogether": "Sedang memutar bersama",
   "linkDeviceMoveWaiting": "Menunggu mulai diputar",
   "linkDeviceMoveNoAnswer": "{name} tidak menjawab, jadi pemutaran tetap di tempat semula.",
-  "linkDeviceMoveRefused": "{name} tidak mengizinkan ini. Izin ini bisa diaktifkan di Mornye Link pada {name}.",
-  "linkDeviceMoveSourceRefused": "{name} tidak mengizinkan musiknya dipindahkan. Izin ini bisa diaktifkan di Mornye Link pada {name}.",
+  "linkDeviceMoveRefused": "{name} tidak mengizinkan ini. Izin ini bisa diaktifkan di Scrap Link pada {name}.",
+  "linkDeviceMoveSourceRefused": "{name} tidak mengizinkan musiknya dipindahkan. Izin ini bisa diaktifkan di Scrap Link pada {name}.",
   "linkDeviceMoveLocked": "Antrean {name} dikunci, jadi tidak ada yang dipindahkan.",
   "linkDeviceMoveAway": "{name} sedang tidak terhubung.",
   "linkDeviceTakesOver": "Mengambil alih dari {name}",
@@ -9376,7 +9382,7 @@
   "linkPlayTogetherLater": "Lebih lambat",
   "linkPlayTogetherTimingHint": "Geser lebih awal jika ponsel ini terdengar terlambat, seperti dengan Bluetooth",
   "linkPlayTogetherFailed": "Tidak dapat memutar bersama {name}",
-  "linkPlayTogetherNeedsUpdate": "Perbarui Mornye di {name} untuk memutar bersama",
+  "linkPlayTogetherNeedsUpdate": "Perbarui Scrap di {name} untuk memutar bersama",
   "linkDesktopDownloads": "Download di {name}",
   "linkHandoffStarted": "Diputar di {name}",
   "linkHandoffSending": "Mengirim lagu ini ke {name}...",
@@ -9386,16 +9392,16 @@
   "linkContinueSkipped": "Tidak ada di ponsel ini: {titles}",
   "linkContinueNotFound": "Tidak ada satu pun lagu ini di ponsel ini",
   "linkRequestFailed": "Tidak dapat menghubungi {name}",
-  "linkRefusedPlayer": "{name} tidak mengizinkan perangkat ini mengontrol pemutarnya. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedCatalog": "{name} tidak mengizinkan perangkat ini menjelajahi Koleksinya. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedStream": "{name} tidak mengizinkan perangkat ini memutar lagunya. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedTransfers": "{name} tidak mengizinkan perangkat ini menyalin lagu. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedCollections": "{name} tidak mengizinkan perangkat ini menyinkronkan playlist, lagu Disukai, dan riwayat. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedSettings": "{name} tidak mengizinkan perangkat ini menyinkronkan pengaturan. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedFiles": "{name} tidak mengizinkan perangkat ini mengubah atau menghapus filenya. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedOther": "{name} tidak mengizinkan perangkat ini melakukan itu. Anda bisa mengizinkannya di Mornye Link pada {name}.",
-  "linkRefusedHereTransfers": "Perangkat ini tidak mengizinkan {name} menyalin lagu ke sini. Anda bisa mengizinkannya di Mornye Link, pada halaman {name}.",
-  "linkRefusedHereOther": "Perangkat ini tidak mengizinkan {name} melakukan itu. Anda bisa mengizinkannya di Mornye Link, pada halaman {name}.",
+  "linkRefusedPlayer": "{name} tidak mengizinkan perangkat ini mengontrol pemutarnya. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedCatalog": "{name} tidak mengizinkan perangkat ini menjelajahi Koleksinya. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedStream": "{name} tidak mengizinkan perangkat ini memutar lagunya. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedTransfers": "{name} tidak mengizinkan perangkat ini menyalin lagu. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedCollections": "{name} tidak mengizinkan perangkat ini menyinkronkan playlist, lagu Disukai, dan riwayat. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedSettings": "{name} tidak mengizinkan perangkat ini menyinkronkan pengaturan. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedFiles": "{name} tidak mengizinkan perangkat ini mengubah atau menghapus filenya. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedOther": "{name} tidak mengizinkan perangkat ini melakukan itu. Anda bisa mengizinkannya di Scrap Link pada {name}.",
+  "linkRefusedHereTransfers": "Perangkat ini tidak mengizinkan {name} menyalin lagu ke sini. Anda bisa mengizinkannya di Scrap Link, pada halaman {name}.",
+  "linkRefusedHereOther": "Perangkat ini tidak mengizinkan {name} melakukan itu. Anda bisa mengizinkannya di Scrap Link, pada halaman {name}.",
   "linkDownloadOnDesktop": "Download di {name}",
   "linkDownloadQueuedOnDesktop": "{count, plural, other{{count} lagu masuk antrean di {name}}}",
   "linkOpenOnDesktop": "Buka di {name}",
@@ -9858,11 +9864,11 @@
   "@extensionVerificationHelpTitleWaiting": {
     "description": "Dialog title when verification is taking longer than expected"
   },
-  "extensionVerificationHelpMessageManual": "Mornye tidak dapat membuka browser secara otomatis. Buka link ini di browser Anda, atau salin manual.",
+  "extensionVerificationHelpMessageManual": "Scrap tidak dapat membuka browser secara otomatis. Buka link ini di browser Anda, atau salin manual.",
   "@extensionVerificationHelpMessageManual": {
     "description": "Dialog message when automatic browser launch for verification fails"
   },
-  "extensionVerificationHelpMessageWaiting": "Jika browser tidak terbuka, atau verifikasi berhasil tapi tidak langsung kembali ke Mornye, buka link ini lagu atau salin manual.",
+  "extensionVerificationHelpMessageWaiting": "Jika browser tidak terbuka, atau verifikasi berhasil tapi tidak langsung kembali ke Scrap, buka link ini lagu atau salin manual.",
   "@extensionVerificationHelpMessageWaiting": {
     "description": "Dialog message when verification may need manual browser help"
   },
@@ -10051,7 +10057,7 @@
   "@playerCoverStyleFullScreen": {
     "description": "Cover art style: artwork fills the top of the player"
   },
-  "playerCoverStyleFullScreenDescription": "Artwork memenuhi bagian atas player lalu memudar menjadi blur. Artwork bergerak di Mornye selalu layar penuh",
+  "playerCoverStyleFullScreenDescription": "Artwork memenuhi bagian atas player lalu memudar menjadi blur. Artwork bergerak di Scrap selalu layar penuh",
   "@playerCoverStyleFullScreenDescription": {
     "description": "Subtitle of the full screen cover art style"
   },
@@ -10595,12 +10601,20 @@
   "homeFromSource": "Dari {source}",
   "@homeFromSource": {
     "description": "Top Picks page: header of the shelf of playlists and albums from the Home feed extension, named by its display name",
-    "placeholders": {"source": {"type": "String"}}
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
   },
   "homeMixRadioTitle": "{artist} & Artis Serupa",
   "@homeMixRadioTitle": {
     "description": "Title of a daily radio station from the user's Library: songs by one artist they play often, taking turns with songs by artists like them",
-    "placeholders": {"artist": {"type": "String"}}
+    "placeholders": {
+      "artist": {
+        "type": "String"
+      }
+    }
   },
   "homeMixRadioSubtitle": "Stasiun Radio",
   "@homeMixRadioSubtitle": {
@@ -10642,7 +10656,11 @@
   "radioPopularIn": "Populer di {country}",
   "@radioPopularIn": {
     "description": "Heading of the most played stations in a country the listener picked",
-    "placeholders": {"country": {"type": "String"}}
+    "placeholders": {
+      "country": {
+        "type": "String"
+      }
+    }
   },
   "radioPopularWorldwide": "Populer di seluruh dunia",
   "@radioPopularWorldwide": {
@@ -10695,12 +10713,20 @@
   "radioStationCount": "{count} stasiun",
   "@radioStationCount": {
     "description": "How many stations a genre or a country has",
-    "placeholders": {"count": {"type": "int"}}
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "radioBitrate": "{kbps} kbps",
   "@radioBitrate": {
     "description": "The bitrate of a station's stream in kilobits per second",
-    "placeholders": {"kbps": {"type": "int"}}
+    "placeholders": {
+      "kbps": {
+        "type": "int"
+      }
+    }
   },
   "radioAddFavorite": "Simpan ke stasiunmu",
   "@radioAddFavorite": {
@@ -10713,7 +10739,11 @@
   "radioRemoved": "{name} dihapus",
   "@radioRemoved": {
     "description": "Message after a station was taken out of the listener's stations",
-    "placeholders": {"name": {"type": "String"}}
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   },
   "radioUndo": "Urungkan",
   "@radioUndo": {
@@ -10790,7 +10820,11 @@
   "radioFoundStreamNamed": "Ditemukan: {name}",
   "@radioFoundStreamNamed": {
     "description": "Result of checking a station link that leads to a stream, with the name the stream gives",
-    "placeholders": {"name": {"type": "String"}}
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   },
   "radioFoundPlaylist": "Tautan ini berupa playlist. Pilih siaran yang ingin ditambahkan.",
   "@radioFoundPlaylist": {
@@ -10811,7 +10845,11 @@
   "radioProbeUnavailableCode": "Server tidak mengirim siaran untuk tautan ini (galat {code}).",
   "@radioProbeUnavailableCode": {
     "description": "Error when the server of a station link answered with an error, with the error number",
-    "placeholders": {"code": {"type": "int"}}
+    "placeholders": {
+      "code": {
+        "type": "int"
+      }
+    }
   },
   "radioProbeNotAudio": "Tautan ini tidak mengarah ke audio. Tempel tautan siarannya, bukan halaman web stasiun.",
   "@radioProbeNotAudio": {
@@ -10828,7 +10866,11 @@
   "radioStationAdded": "{name} ditambahkan ke stasiunmu",
   "@radioStationAdded": {
     "description": "Message after a station was saved by its link",
-    "placeholders": {"name": {"type": "String"}}
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
   },
   "radioImport": "Impor stasiun",
   "@radioImport": {
@@ -10841,7 +10883,11 @@
   "radioImported": "{count, plural, =0{Tidak ada stasiun baru di file ini} other{{count} stasiun ditambahkan}}",
   "@radioImported": {
     "description": "Message after a station list file was imported, with how many stations were added",
-    "placeholders": {"count": {"type": "int"}}
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
   },
   "radioImportNoStations": "File ini tidak berisi tautan stasiun.",
   "@radioImportNoStations": {
@@ -11314,7 +11360,7 @@
   "playbackShuffleWhenEmpty": "Acak Koleksi saat antrean kosong",
   "playbackShuffleWhenEmptyDescription": "Saat mobil, earphone, atau sistem meminta putar dan tidak ada antrean untuk dilanjutkan, putar Koleksi secara acak. Jika mati, tidak ada yang diputar. Permintaan suara tetap memutar. Hanya untuk pemutar bawaan.",
   "playbackStopWhenCleared": "Berhenti saat dihapus dari aplikasi terbaru",
-  "playbackStopWhenClearedDescription": "Menghapus Mornye dari aplikasi terbaru menghentikan pemutaran dan menghilangkan notifikasi pemutar, baik lagu sedang diputar maupun dijeda. Jika mati, musik tetap diputar. Hanya untuk pemutar bawaan.",
+  "playbackStopWhenClearedDescription": "Menghapus Scrap dari aplikasi terbaru menghentikan pemutaran dan menghilangkan notifikasi pemutar, baik lagu sedang diputar maupun dijeda. Jika mati, musik tetap diputar. Hanya untuk pemutar bawaan.",
   "appearanceCustomFont": "Font kustom",
   "appearanceCustomFontSubtitle": "Impor file TTF atau OTF (maksimal 10 MB). Menggantikan font tema dan sistem.",
   "appearanceCustomFontInvalid": "Font tidak dapat dimuat. Pilih file TTF atau OTF yang valid, maksimal 10 MB.",
@@ -11379,7 +11425,7 @@
   "equalizerPresetName": "Nama preset",
   "equalizerImport": "Impor preset",
   "equalizerExport": "Bagikan preset",
-  "equalizerImportInvalid": "Pilih preset equalizer Mornye (JSON) atau daftar filter (teks), maksimal 64 KB.",
+  "equalizerImportInvalid": "Pilih preset equalizer Scrap (JSON) atau daftar filter (teks), maksimal 64 KB.",
   "equalizerSaved": "Preset disimpan",
   "equalizerResetTitle": "Atur ulang equalizer?",
   "equalizerResetDescription": "Kembalikan kurva datar serta pengaturan nada dan dinamika bawaan. Preset tersimpan tetap disimpan.",
@@ -11537,7 +11583,7 @@
   "audioInfoOff": "Nonaktif",
   "audioInfoBypassed": "Dilewati oleh output langsung",
   "audioInfoPlayer": "Pemutar",
-  "audioInfoPlayerValue": "Pemutar bawaan Mornye",
+  "audioInfoPlayerValue": "Pemutar bawaan Scrap",
   "audioInfoSignalPath": "Jalur sinyal",
   "audioInfoPathSystem": "Mixer sistem",
   "audioInfoPathDirect": "USB langsung, melewati mixer sistem",
@@ -11579,7 +11625,7 @@
   "audioInfoBluetoothFormat": "Format codec Bluetooth",
   "audioInfoAndroidNotReported": "Tidak dilaporkan oleh Android",
   "audioInfoBluetoothUnavailable": "Tidak tersedia untuk aplikasi ini",
-  "audioInfoBluetoothUnavailableHint": "Android dapat menampilkan codec aktif di pengaturan Bluetooth tanpa menyediakan informasinya ke Mornye. Codec ini terpisah dari format file lagu.",
+  "audioInfoBluetoothUnavailableHint": "Android dapat menampilkan codec aktif di pengaturan Bluetooth tanpa menyediakan informasinya ke Scrap. Codec ini terpisah dari format file lagu.",
   "audioAnalysisFileBitrate": "Bitrate file rata-rata",
   "audioAnalysisFileBitrateHint": "Termasuk tag dan overhead container. Nilainya dapat berbeda dari bitrate stream audio dan bukan bitrate Bluetooth.",
   "audioCompareAction": "Bandingkan dengan file lain",
@@ -11680,7 +11726,7 @@
   "lyricsPlayerPreviewShort": "Di bawah judul; ketuk untuk lirik lengkap",
   "lyricsPlayerPreviewTranslationShort": "Menggantikan baris asli, kalau lagunya punya",
   "lyricsLockScreenShort": "Menggantikan judul lagu, juga di mobil dan jam tangan",
-  "lyricsLockScreenShortIos": "Menggantikan judul lagu saat Mornye di latar belakang",
+  "lyricsLockScreenShortIos": "Menggantikan judul lagu saat Scrap di latar belakang",
   "lyricsPreferBestTimingEnabledShort": "Waktu terbaik dari provider mana pun; bisa cek lebih banyak",
   "lyricsPreferBestTimingDisabledShort": "Provider pertama yang punya lirik yang dipakai",
   "lyricsAiAutoTranslateShort": "Lirik berjalan saat dibuka; memakai kuotamu",
@@ -11799,10 +11845,10 @@
   "desktopMenuView": "Tampilan",
   "desktopWindowMode": "Mode jendela",
   "desktopCloseBehavior": "Saat jendela ditutup",
-  "desktopCloseHint": "Gunakan ikon di tray atau bilah menu untuk membuka kembali atau menutup Mornye.",
+  "desktopCloseHint": "Gunakan ikon di tray atau bilah menu untuk membuka kembali atau menutup Scrap.",
   "desktopCloseWhileActive": "Lanjutkan pemutaran atau unduhan",
   "desktopCloseAlways": "Selalu berjalan di latar belakang",
-  "desktopShowMornye": "Tampilkan Mornye",
+  "desktopShowMornye": "Tampilkan Scrap",
   "desktopWindowed": "Berjendela",
   "desktopWindowFullscreen": "Layar penuh",
   "desktopWindowBorderless": "Tanpa bingkai",
@@ -11861,13 +11907,13 @@
   },
   "settingsKeyboardShortcutsSubtitle": "Pintasan keyboard, pintasan global dan Stream Deck",
   "desktopRepeat": "Ganti mode pengulangan",
-  "desktopLocalKeys": "Di Mornye",
+  "desktopLocalKeys": "Di Scrap",
   "desktopGlobalKeys": "Pintasan global",
-  "desktopGlobalHint": "Kontrol pemutaran meski jendela Mornye diminimalkan. Pilih kombinasi yang belum dipakai atau tombol fungsi.",
+  "desktopGlobalHint": "Kontrol pemutaran meski jendela Scrap diminimalkan. Pilih kombinasi yang belum dipakai atau tombol fungsi.",
   "desktopRecordKey": "Tekan pintasan baru. Tekan Esc untuk batal.",
   "desktopUnassigned": "Belum diatur",
   "desktopKeyReserved": "Pilih pintasan lain. Untuk pintasan global, sertakan Ctrl, Alt atau Command, atau gunakan tombol fungsi.",
-  "desktopKeyConflict": "Pintasan ini sudah dipakai Mornye. Hapus dulu atau pilih kombinasi lain.",
+  "desktopKeyConflict": "Pintasan ini sudah dipakai Scrap. Hapus dulu atau pilih kombinasi lain.",
   "desktopKeyUnavailable": "Sistem gagal mendaftarkan pintasan ini. Periksa pengaturan sistem atau coba kombinasi lain.",
   "desktopPlayerApi": "API pemutar lokal",
   "desktopPlayerApiHint": "Izinkan alat di komputer ini membaca lagu saat ini dan mengontrol pemutaran dengan token.",
@@ -12031,7 +12077,7 @@
   "@settingsPodcastFolder": {
     "description": "Settings row that picks the folder downloaded podcast episodes are saved to"
   },
-  "settingsPodcastFolderApp": "Di dalam aplikasi, hanya bisa diputar di Mornye",
+  "settingsPodcastFolderApp": "Di dalam aplikasi, hanya bisa diputar di Scrap",
   "@settingsPodcastFolderApp": {
     "description": "Episode folder row when no folder is chosen and downloads stay in the app's private storage"
   },
@@ -12139,14 +12185,14 @@
   "libraryFoldersLoadFailed": "Tidak dapat membaca folder",
   "libraryGenres": "Genre",
   "libraryGenresEmpty": "Genre muncul di sini setelah lagu yang kamu unduh atau pindai memiliki tag genre.",
-  "linkDesktopSettingsTitle": "Mornye di ponsel",
+  "linkDesktopSettingsTitle": "Scrap di ponsel",
   "linkDesktopSettingsSubtitle": "Putar Koleksi dan kendalikan pemutaran dari ponsel",
-  "linkDesktopEnableTitle": "Bagikan ke Mornye di ponsel",
+  "linkDesktopEnableTitle": "Bagikan ke Scrap di ponsel",
   "linkDesktopEnableSubtitle": "Ponsel dapat menjelajah, memutar, dan download melalui komputer ini di jaringan lokal",
   "linkDesktopStatusStarting": "Memulai",
   "linkDesktopStatusRunning": "Aktif, {count, plural, =0{tidak ada ponsel terhubung} other{{count} ponsel terhubung}}",
   "linkDesktopStatusFailed": "Tidak dapat dimulai: {error}",
-  "linkDesktopFirewallHint": "Komputer mungkin bertanya apakah Mornye boleh menerima koneksi jaringan masuk. Izinkan agar ponsel dapat terhubung.",
+  "linkDesktopFirewallHint": "Komputer mungkin bertanya apakah Scrap boleh menerima koneksi jaringan masuk. Izinkan agar ponsel dapat terhubung.",
   "linkDesktopSectionComputer": "Komputer ini",
   "linkDesktopDeviceName": "Nama",
   "linkDesktopDeviceNameHint": "Ponsel menampilkan nama ini saat menemukan komputer ini",
@@ -12167,7 +12213,7 @@
   "linkDesktopRevokeMessage": "Perangkat ini harus dipasangkan lagi sebelum dapat terhubung ke komputer ini.",
   "linkPermissionsIntro": "Apa yang boleh dilakukan {name} di sini. Perubahan langsung berlaku, juga saat perangkat itu terhubung.",
   "linkPermissionsLimited": "Akses terbatas",
-  "linkPermissionsSubsonicOnly": "Aplikasi Subsonic hanya menjangkau musik di sini. Mengontrol pemutar, menyalin lagu, dan sinkronisasi tetap untuk aplikasi Mornye.",
+  "linkPermissionsSubsonicOnly": "Aplikasi Subsonic hanya menjangkau musik di sini. Mengontrol pemutar, menyalin lagu, dan sinkronisasi tetap untuk aplikasi Scrap.",
   "linkPermissionsSectionPlayback": "Pemutaran",
   "linkPermissionsSectionLibrary": "Koleksi",
   "linkPermissionsSectionSync": "Sinkronisasi",
@@ -12195,7 +12241,7 @@
   "linkPermissionNeeds": "Aktifkan {name} dulu",
   "linkComputerPermissionsTitle": "Apa yang boleh dilakukan {name}",
   "linkComputerPermissionsSubtitle": "Pilih apa yang boleh dilakukannya di ponsel ini",
-  "linkComputerPermissionsIntro": "Apa yang boleh dilakukan {name} di ponsel ini. Perubahan langsung berlaku, juga saat komputer itu terhubung. Sakelar di halaman Mornye Link tetap berlaku.",
+  "linkComputerPermissionsIntro": "Apa yang boleh dilakukan {name} di ponsel ini. Perubahan langsung berlaku, juga saat komputer itu terhubung. Sakelar di halaman Scrap Link tetap berlaku.",
   "linkComputerPermissionsSectionSongs": "Lagu di ponsel ini",
   "linkComputerPermissionsUnreadable": "Pilihan untuk {name} tidak dapat dibaca, jadi komputer itu tidak boleh melakukan apa pun di ponsel ini. Atur lagi di bawah.",
   "linkComputerPermissionsNotSaved": "Perubahan tidak tersimpan. {name} tetap boleh melakukan apa yang boleh dilakukannya sebelumnya.",
@@ -12226,9 +12272,9 @@
   "linkDesktopUsername": "Nama pengguna",
   "linkDesktopApiKey": "Kata sandi atau kunci API",
   "linkDesktopCopy": "Salin {label}",
-  "linkDesktopPairInstructions": "Buka Mornye di ponsel, pilih komputer ini, lalu masukkan kode ini.",
+  "linkDesktopPairInstructions": "Buka Scrap di ponsel, pilih komputer ini, lalu masukkan kode ini.",
   "linkDesktopPairCheckCode": "Pastikan ponsel menampilkan kode keamanan {code}.",
-  "linkDesktopPairScan": "Atau ketuk \"Pindai kode\" di Mornye Link pada ponsel yang ingin dipasangkan.",
+  "linkDesktopPairScan": "Atau ketuk \"Pindai kode\" di Scrap Link pada ponsel yang ingin dipasangkan.",
   "linkDesktopPairQrLabel": "Kode pemasangan untuk dipindai",
   "linkDesktopPairExpires": "Kode berakhir dalam {time}",
   "linkDesktopPaired": "Terpasang dengan {name}",
@@ -12266,10 +12312,10 @@
   "linkTransferDesktopView": "Lihat",
   "linkTransferDesktopNothingToSend": "Lagu-lagu ini tidak bisa dikirim sekarang",
   "linkTransferDesktopNothingToSave": "Lagu-lagu ini tidak bisa disimpan sekarang",
-  "linkSettingsTitle": "Mornye di perangkat lain",
+  "linkSettingsTitle": "Scrap di perangkat lain",
   "linkSettingsSubtitle": "Putar dan kendalikan koleksi di komputer atau ponsel lain",
   "linkPageTitle": "Perangkat",
-  "linkPageDescription": "Pasangkan dengan Mornye di komputer atau ponsel lain untuk memutar koleksinya di ponsel ini dan mengendalikan yang diputarnya. Kedua perangkat harus berada di jaringan yang sama.",
+  "linkPageDescription": "Pasangkan dengan Scrap di komputer atau ponsel lain untuk memutar koleksinya di ponsel ini dan mengendalikan yang diputarnya. Kedua perangkat harus berada di jaringan yang sama.",
   "linkPairedSection": "Perangkat terpasang",
   "linkPhoneSection": "Ponsel ini",
   "linkShareSongsTitle": "Tampilkan lagu di perangkat lain",
@@ -12277,7 +12323,7 @@
   "linkCompressUploadsTitle": "Kirim salinan lebih kecil untuk lagu lossless",
   "linkCompressUploadsSubtitle": "Lagu FLAC, ALAC, WAV, dan AIFF dikirim ke komputer sebagai salinan AAC 256 kbps: file lebih kecil dan hemat data, dengan sedikit penurunan kualitas suara. Lagu bisa lebih lama mulai diputar selama ponsel ini mengonversinya",
   "linkShowComputerSongsTitle": "Tampilkan lagu dari perangkat terpasang",
-  "linkShowComputerSongsSubtitle": "Sembunyikan lagu dari perangkat terpasang tanpa memutus Mornye Link. Lagu yang disimpan di ponsel ini tetap ada di Koleksi.",
+  "linkShowComputerSongsSubtitle": "Sembunyikan lagu dari perangkat terpasang tanpa memutus Scrap Link. Lagu yang disimpan di ponsel ini tetap ada di Koleksi.",
   "linkFollowDesktopTitle": "Ikuti pemutaran perangkat lain",
   "linkFollowDesktopSubtitle": "Tampilkan dan kendalikan yang mulai diputar di perangkat lain",
   "linkHideDisconnectedTitle": "Sembunyikan lagu saat tidak terhubung",
@@ -12293,11 +12339,11 @@
   "linkNearbySection": "Di jaringan ini",
   "linkSearching": "Mencari perangkat...",
   "linkNoneFoundTitle": "Tidak ada perangkat ditemukan",
-  "linkNoneFound": "Buka Mornye di komputer Anda dan aktifkan Bagikan dengan Mornye di ponsel Anda di pengaturannya, atau aktifkan Bagikan ke ponsel lain di ponsel lain.",
+  "linkNoneFound": "Buka Scrap di komputer Anda dan aktifkan Bagikan dengan Scrap di ponsel Anda di pengaturannya, atau aktifkan Bagikan ke ponsel lain di ponsel lain.",
   "linkAddManually": "Tambah lewat alamat",
   "linkManualHost": "Alamat perangkat",
   "linkManualPort": "Port",
-  "linkManualMessage": "Mornye di perangkat lain menampilkan alamat dan port di tempat Anda mengaktifkan berbagi.",
+  "linkManualMessage": "Scrap di perangkat lain menampilkan alamat dan port di tempat Anda mengaktifkan berbagi.",
   "linkContinue": "Lanjutkan",
   "linkStateConnected": "Terhubung",
   "linkStateConnecting": "Menghubungkan...",
@@ -12310,7 +12356,7 @@
   "linkPinMessage": "Masukkan PIN 6 digit yang tampil di perangkat lain.",
   "linkPinField": "PIN",
   "linkPinCode": "Perangkat lain menampilkan kode {code} di samping PIN. Pasangkan hanya jika kodenya sama.",
-  "linkPinNotOpen": "Pemasangan belum dibuka. Mulai pemasangan di Mornye pada perangkat lain untuk menampilkan PIN.",
+  "linkPinNotOpen": "Pemasangan belum dibuka. Mulai pemasangan di Scrap pada perangkat lain untuk menampilkan PIN.",
   "linkPair": "Pasangkan",
   "linkPaired": "Terpasang dengan {name}. Musiknya sedang ditambahkan ke Koleksi.",
   "linkPairedWithoutLibrary": "Terpasang dengan {name}. Lagunya tetap disembunyikan dari Koleksi.",
@@ -12364,43 +12410,43 @@
   "linkErrorTooManyAttempts": "Terlalu banyak percobaan. Tunggu sebentar, lalu coba lagi.",
   "linkErrorCertificateTitle": "Perangkat tidak terverifikasi",
   "linkErrorCertificate": "Sertifikat keamanan perangkat tidak cocok dengan yang dilaporkannya. Seseorang di jaringan ini mungkin menyadap koneksi, jadi pemasangan dihentikan.",
-  "linkErrorIncompatible": "Perangkat itu menjalankan versi Mornye yang tidak dapat dipasangkan dengan ponsel ini. Perbarui Mornye di kedua perangkat.",
-  "linkErrorHostOutdated": "Perangkat lain perlu Mornye versi terbaru agar bisa dipasangkan. Perbarui di sana, lalu coba lagi.",
+  "linkErrorIncompatible": "Perangkat itu menjalankan versi Scrap yang tidak dapat dipasangkan dengan ponsel ini. Perbarui Scrap di kedua perangkat.",
+  "linkErrorHostOutdated": "Perangkat lain perlu Scrap versi terbaru agar bisa dipasangkan. Perbarui di sana, lalu coba lagi.",
   "linkErrorCodeExpired": "Kode ini sudah tidak berlaku. Tampilkan kode baru di perangkat lain, lalu pindai.",
   "linkScanCode": "Pindai kode",
   "linkScanCodeSubtitle": "Pasangkan dengan kode yang tampil di perangkat lain",
-  "linkScanHint": "Arahkan kamera ke kode yang ditampilkan Mornye di perangkat lain",
-  "linkScanUnknown": "Ini bukan kode pemasangan, atau berasal dari versi Mornye yang lain.",
-  "linkScanPermission": "Mornye tidak boleh memakai kamera. Izinkan di pengaturan sistem, atau pasangkan dengan PIN.",
+  "linkScanHint": "Arahkan kamera ke kode yang ditampilkan Scrap di perangkat lain",
+  "linkScanUnknown": "Ini bukan kode pemasangan, atau berasal dari versi Scrap yang lain.",
+  "linkScanPermission": "Scrap tidak boleh memakai kamera. Izinkan di pengaturan sistem, atau pasangkan dengan PIN.",
   "linkScanFailed": "Pemindai tidak terbuka. Coba lagi, atau pasangkan dengan PIN.",
-  "linkErrorUnreachable": "Perangkat tidak dapat dijangkau. Pastikan Mornye terbuka di sana dan kedua perangkat berada di jaringan yang sama.",
+  "linkErrorUnreachable": "Perangkat tidak dapat dijangkau. Pastikan Scrap terbuka di sana dan kedua perangkat berada di jaringan yang sama.",
   "linkErrorTimeout": "Perangkat tidak menjawab tepat waktu. Coba lagi.",
   "linkErrorInvalidAddress": "Masukkan alamat dan port yang valid, misalnya 192.168.1.20 dan 47710.",
   "linkErrorFailed": "Pemasangan gagal. Coba lagi.",
   "linkLocalNetworkTitle": "Perlu akses jaringan lokal",
-  "linkLocalNetworkMessage": "Mornye memerlukan akses jaringan lokal untuk menemukan perangkat Anda yang lain dan terhubung ke sana.",
+  "linkLocalNetworkMessage": "Scrap memerlukan akses jaringan lokal untuk menemukan perangkat Anda yang lain dan terhubung ke sana.",
   "linkLocalNetworkAllow": "Izinkan akses",
   "linkWifiOffTitle": "Tidak terhubung ke Wi-Fi",
   "linkWifiOffMessage": "Hubungkan ponsel ini ke jaringan Wi-Fi yang sama dengan perangkat lain.",
   "linkIssueUnauthorized": "{name} tidak lagi menerima ponsel ini. Pasangkan lagi untuk terhubung kembali.",
-  "linkIssueCertificate": "{name} menampilkan sertifikat keamanan yang berbeda. Pasangkan lagi hanya jika Anda memasang ulang atau mengatur ulang Mornye di perangkat tersebut.",
-  "linkIssueIncompatible": "Perbarui Mornye di ponsel ini dan di {name} untuk terhubung.",
+  "linkIssueCertificate": "{name} menampilkan sertifikat keamanan yang berbeda. Pasangkan lagi hanya jika Anda memasang ulang atau mengatur ulang Scrap di perangkat tersebut.",
+  "linkIssueIncompatible": "Perbarui Scrap di ponsel ini dan di {name} untuk terhubung.",
   "dlnaLinkSubtitle": "Hubungkan ke komputer atau ponsel, atau bagikan lagu unduhan ke TV",
   "dlnaSection": "TV dan speaker",
   "dlnaTitle": "Server media DLNA / UPnP",
   "dlnaPrivacy": "Saat fitur ini aktif, siapa pun di Wi-Fi ini bisa melihat dan menyalin lagu unduhan tanpa kata sandi. Gunakan jaringan tepercaya.",
-  "dlnaActive": "Buka Jaringan lokal di VLC pada TV lalu pilih Mornye. Berbagi berhenti saat ponsel keluar dari Wi-Fi ini.",
+  "dlnaActive": "Buka Jaringan lokal di VLC pada TV lalu pilih Scrap. Berbagi berhenti saat ponsel keluar dari Wi-Fi ini.",
   "dlnaNotification": "Membagikan lagu unduhan melalui Wi-Fi ini",
   "dlnaWifi": "Hubungkan ke Wi-Fi dengan alamat IPv4 lalu coba lagi.",
   "dlnaFailed": "Lagu unduhan tidak bisa dibagikan. Periksa koneksi Wi-Fi lalu coba lagi.",
   "dlnaEmpty": "Unduh lagu untuk membagikannya ke TV.",
   "linkPhoneHostSection": "Bagikan ponsel ini",
   "linkPhoneHostTitle": "Bagikan ke ponsel lain",
-  "linkPhoneHostSubtitle": "Ponsel lain dapat menjelajah dan memutar lagu Anda selama Mornye terbuka atau memutar musik",
+  "linkPhoneHostSubtitle": "Ponsel lain dapat menjelajah dan memutar lagu Anda selama Scrap terbuka atau memutar musik",
   "linkPhoneHostNameHint": "Ponsel lain menampilkan nama ini saat menemukan ponsel ini",
   "linkPhoneHostSecurityCodeHint": "Ponsel lain menampilkan kode yang sama saat dipasangkan",
   "linkPhoneHostPairSubtitle": "Tampilkan kode untuk dimasukkan di ponsel lain",
-  "linkPhoneHostPairInstructions": "Buka Mornye di ponsel lain, pilih ponsel ini, lalu masukkan kode ini.",
+  "linkPhoneHostPairInstructions": "Buka Scrap di ponsel lain, pilih ponsel ini, lalu masukkan kode ini.",
   "linkPhoneHostPairCheckCode": "Pastikan ponsel lain menampilkan kode keamanan {code}.",
   "linkPhoneHostRevokeMessage": "Perangkat ini harus dipasangkan lagi sebelum dapat terhubung ke ponsel ini.",
   "playlistEditOrder": "Ubah urutan",
@@ -12491,7 +12537,7 @@
   "lastfmConnect": "Hubungkan Last.fm",
   "lastfmConnecting": "Menghubungkan ke Last.fm...",
   "lastfmFinishConnection": "Selesaikan koneksi",
-  "lastfmAuthorizeHelp": "Izinkan akses di browser, lalu kembali ke Mornye. Jika belum tersambung sendiri, pilih Selesaikan koneksi.",
+  "lastfmAuthorizeHelp": "Izinkan akses di browser, lalu kembali ke Scrap. Jika belum tersambung sendiri, pilih Selesaikan koneksi.",
   "lastfmScrobbling": "Scrobbling",
   "lastfmScrobblingDescription": "Kirim lagu yang Anda dengarkan lewat pemutar bawaan ke Last.fm.",
   "lastfmNowPlaying": "Tampilkan lagu yang diputar",
@@ -12499,7 +12545,7 @@
   "lastfmDisconnect": "Putuskan Last.fm",
   "lastfmConnectionError": "Last.fm tidak dapat dihubungi. Scrobble yang tersimpan akan dikirim ulang secara otomatis.",
   "lastfmStorageError": "Pengaturan Last.fm tidak dapat disimpan. Periksa akses penyimpanan aman perangkat ini lalu coba lagi.",
-  "lastfmAuthorizationPending": "Akses belum disetujui. Selesaikan izin Mornye di browser.",
+  "lastfmAuthorizationPending": "Akses belum disetujui. Selesaikan izin Scrap di browser.",
   "lastfmAuthorizationExpired": "Permintaan koneksi ini kedaluwarsa. Hubungkan kembali untuk melanjutkan.",
   "lastfmReauthenticate": "Koneksi Last.fm Anda kedaluwarsa. Hubungkan kembali untuk melanjutkan scrobbling.",
   "lastfmUnavailable": "Last.fm tidak tersedia pada build ini.",
@@ -12514,7 +12560,7 @@
   "scrobbleServiceConnectionError": "{service} tidak dapat dihubungi. Scrobble yang tersimpan akan dikirim ulang secara otomatis.",
   "scrobbleServiceStorageError": "Pengaturan {service} tidak dapat disimpan. Periksa akses penyimpanan aman perangkat ini lalu coba lagi.",
   "scrobbleServiceReauthenticate": "Koneksi {service} Anda kedaluwarsa. Hubungkan kembali untuk melanjutkan scrobbling.",
-  "scrobbleServiceUnavailable": "{service} sedang tidak menerima scrobble dari Mornye.",
+  "scrobbleServiceUnavailable": "{service} sedang tidak menerima scrobble dari Scrap.",
   "scrobbleServiceRejected": "{service} menolak scrobble. Periksa tag judul dan artis lagu tersebut.",
   "listenBrainzConnectHelp": "Tempel token pengguna dari halaman pengaturan ListenBrainz Anda.",
   "listenBrainzToken": "Token pengguna",
@@ -12587,31 +12633,57 @@
   "linkMetadataUpdateEmpty": "Kosong",
   "linkMetadataFieldYear": "Tahun",
   "audiobookTitle": "Buku audio",
-  "@audiobookTitle": {"description": "Title of the audiobooks page and its Library section"},
+  "@audiobookTitle": {
+    "description": "Title of the audiobooks page and its Library section"
+  },
   "audiobookEmptyTitle": "Tambahkan buku audiomu",
-  "@audiobookEmptyTitle": {"description": "Title of the audiobooks page before any audiobook folder was added"},
+  "@audiobookEmptyTitle": {
+    "description": "Title of the audiobooks page before any audiobook folder was added"
+  },
   "audiobookEmptyMessage": "Pilih folder yang tiap subfoldernya, atau tiap file tunggalnya, adalah satu buku. Buku audio disimpan terpisah dari Koleksi musikmu.",
-  "@audiobookEmptyMessage": {"description": "Explains what an audiobook folder is, on the audiobooks page before any folder was added"},
+  "@audiobookEmptyMessage": {
+    "description": "Explains what an audiobook folder is, on the audiobooks page before any folder was added"
+  },
   "audiobookAddFolder": "Tambah folder",
-  "@audiobookAddFolder": {"description": "Button and sheet title: add a folder that holds audiobooks"},
+  "@audiobookAddFolder": {
+    "description": "Button and sheet title: add a folder that holds audiobooks"
+  },
   "audiobookAddFolderOnDevice": "Di perangkat ini",
-  "@audiobookAddFolderOnDevice": {"description": "Choice when adding an audiobook folder: a folder in the device's own storage"},
+  "@audiobookAddFolderOnDevice": {
+    "description": "Choice when adding an audiobook folder: a folder in the device's own storage"
+  },
   "audiobookAddFolderOnDeviceSubtitle": "Folder di penyimpanan perangkat ini",
-  "@audiobookAddFolderOnDeviceSubtitle": {"description": "Explains the On this device choice when adding an audiobook folder"},
+  "@audiobookAddFolderOnDeviceSubtitle": {
+    "description": "Explains the On this device choice when adding an audiobook folder"
+  },
   "audiobookAddFolderOnNetwork": "Di penyimpanan jaringan",
-  "@audiobookAddFolderOnNetwork": {"description": "Choice when adding an audiobook folder: a folder on a saved network storage server"},
+  "@audiobookAddFolderOnNetwork": {
+    "description": "Choice when adding an audiobook folder: a folder on a saved network storage server"
+  },
   "audiobookAddFolderOnNetworkSubtitle": "Folder di server yang disimpan di Penyimpanan jaringan",
-  "@audiobookAddFolderOnNetworkSubtitle": {"description": "Explains the On network storage choice when adding an audiobook folder"},
+  "@audiobookAddFolderOnNetworkSubtitle": {
+    "description": "Explains the On network storage choice when adding an audiobook folder"
+  },
   "audiobookAddFolderFailed": "Folder ini tidak bisa ditambahkan",
-  "@audiobookAddFolderFailed": {"description": "Message when adding an audiobook folder failed"},
+  "@audiobookAddFolderFailed": {
+    "description": "Message when adding an audiobook folder failed"
+  },
   "audiobookNoBooksTitle": "Belum ada buku",
-  "@audiobookNoBooksTitle": {"description": "Title when the audiobook folders hold no books"},
+  "@audiobookNoBooksTitle": {
+    "description": "Title when the audiobook folders hold no books"
+  },
   "audiobookNoBooksMessage": "Tiap subfolder atau file audio tunggal di folder buku audiomu menjadi satu buku. Periksa foldernya, lalu pindai ulang.",
-  "@audiobookNoBooksMessage": {"description": "Explains why no audiobooks were found and what to do"},
+  "@audiobookNoBooksMessage": {
+    "description": "Explains why no audiobooks were found and what to do"
+  },
   "audiobookContinueShelf": "Lanjutkan",
-  "@audiobookContinueShelf": {"description": "Section title: audiobooks started and not finished"},
+  "@audiobookContinueShelf": {
+    "description": "Section title: audiobooks started and not finished"
+  },
   "audiobookAllBooks": "Semua buku",
-  "@audiobookAllBooks": {"description": "Section title: every audiobook"},
+  "@audiobookAllBooks": {
+    "description": "Section title: every audiobook"
+  },
   "audiobookTimeLeft": "Sisa {time}",
   "@audiobookTimeLeft": {
     "description": "Listening time left in an audiobook or one of its files; time is an already formatted length such as 3 h 12 min",
@@ -12622,7 +12694,9 @@
     }
   },
   "audiobookFinished": "Selesai",
-  "@audiobookFinished": {"description": "Marks an audiobook that was heard to the end"},
+  "@audiobookFinished": {
+    "description": "Marks an audiobook that was heard to the end"
+  },
   "audiobookListened": "{percent}% didengar",
   "@audiobookListened": {
     "description": "Screen reader label of an audiobook's progress line",
@@ -12633,19 +12707,33 @@
     }
   },
   "audiobookSearchHint": "Cari buku audio",
-  "@audiobookSearchHint": {"description": "Placeholder of the search field that filters audiobooks by title and author"},
+  "@audiobookSearchHint": {
+    "description": "Placeholder of the search field that filters audiobooks by title and author"
+  },
   "audiobookSearchEmpty": "Tidak ada buku yang cocok",
-  "@audiobookSearchEmpty": {"description": "Shown when no audiobook matches the search text"},
+  "@audiobookSearchEmpty": {
+    "description": "Shown when no audiobook matches the search text"
+  },
   "audiobookSort": "Urutkan",
-  "@audiobookSort": {"description": "Menu row that opens the audiobook sort choices"},
+  "@audiobookSort": {
+    "description": "Menu row that opens the audiobook sort choices"
+  },
   "audiobookSortRecent": "Baru ditambahkan",
-  "@audiobookSortRecent": {"description": "Sort choice: audiobooks added last first"},
+  "@audiobookSortRecent": {
+    "description": "Sort choice: audiobooks added last first"
+  },
   "audiobookSortTitle": "Judul",
-  "@audiobookSortTitle": {"description": "Sort choice: audiobooks by title"},
+  "@audiobookSortTitle": {
+    "description": "Sort choice: audiobooks by title"
+  },
   "audiobookSortAuthor": "Penulis",
-  "@audiobookSortAuthor": {"description": "Sort choice: audiobooks by author"},
+  "@audiobookSortAuthor": {
+    "description": "Sort choice: audiobooks by author"
+  },
   "audiobookScanLooking": "Mencari buku",
-  "@audiobookScanLooking": {"description": "Shown while the audiobook folders are being searched for books"},
+  "@audiobookScanLooking": {
+    "description": "Shown while the audiobook folders are being searched for books"
+  },
   "audiobookScanReading": "Membaca {read} dari {total}",
   "@audiobookScanReading": {
     "description": "Shown while the audiobook files are being read for their length and tags",
@@ -12668,9 +12756,13 @@
     }
   },
   "audiobookRescan": "Pindai ulang",
-  "@audiobookRescan": {"description": "Action: look through the audiobook folders again"},
+  "@audiobookRescan": {
+    "description": "Action: look through the audiobook folders again"
+  },
   "audiobookFolders": "Folder buku audio",
-  "@audiobookFolders": {"description": "Title of the page that lists the audiobook folders, and the menu row that opens it"},
+  "@audiobookFolders": {
+    "description": "Title of the page that lists the audiobook folders, and the menu row that opens it"
+  },
   "audiobookBookCount": "{count, plural, =0{Belum ada buku} =1{1 buku} other{{count} buku}}",
   "@audiobookBookCount": {
     "description": "Number of audiobooks in an audiobook folder",
@@ -12681,37 +12773,69 @@
     }
   },
   "audiobookFolderRemoveTitle": "Hapus folder ini?",
-  "@audiobookFolderRemoveTitle": {"description": "Title of the confirmation before an audiobook folder is removed"},
+  "@audiobookFolderRemoveTitle": {
+    "description": "Title of the confirmation before an audiobook folder is removed"
+  },
   "audiobookFolderRemoveMessage": "Bukunya keluar dari Buku audio, bersama penanda dan progresnya. File-filenya sendiri tidak dihapus.",
-  "@audiobookFolderRemoveMessage": {"description": "Confirmation before an audiobook folder is removed; says the files stay"},
+  "@audiobookFolderRemoveMessage": {
+    "description": "Confirmation before an audiobook folder is removed; says the files stay"
+  },
   "audiobookFolderUnavailable": "Tidak bisa dibaca sekarang. Pastikan penyimpanannya terhubung dan masih dibagikan ke aplikasi.",
-  "@audiobookFolderUnavailable": {"description": "Shown under an audiobook folder that could not be read: unplugged, offline or access lost"},
+  "@audiobookFolderUnavailable": {
+    "description": "Shown under an audiobook folder that could not be read: unplugged, offline or access lost"
+  },
   "audiobookFolderFailed": "Pemindaian terakhir folder ini berhenti karena galat.",
-  "@audiobookFolderFailed": {"description": "Shown under an audiobook folder whose last scan failed for another reason"},
+  "@audiobookFolderFailed": {
+    "description": "Shown under an audiobook folder whose last scan failed for another reason"
+  },
   "audiobookFolderChooseAgain": "Pilih lagi",
-  "@audiobookFolderChooseAgain": {"description": "Action under an unreadable audiobook folder: pick the folder again to give the app access"},
+  "@audiobookFolderChooseAgain": {
+    "description": "Action under an unreadable audiobook folder: pick the folder again to give the app access"
+  },
   "audiobookFolderAddAnother": "Tambah folder lain",
-  "@audiobookFolderAddAnother": {"description": "Row on the audiobook folders page that adds one more folder"},
+  "@audiobookFolderAddAnother": {
+    "description": "Row on the audiobook folders page that adds one more folder"
+  },
   "audiobookNetworkNoConnectionsTitle": "Belum ada penyimpanan jaringan",
-  "@audiobookNetworkNoConnectionsTitle": {"description": "Title when no network storage server is saved, while choosing an audiobook folder"},
+  "@audiobookNetworkNoConnectionsTitle": {
+    "description": "Title when no network storage server is saved, while choosing an audiobook folder"
+  },
   "audiobookNetworkNoConnectionsMessage": "Tambahkan server di Penyimpanan jaringan, lalu kembali ke sini untuk memilih foldernya.",
-  "@audiobookNetworkNoConnectionsMessage": {"description": "Explains how to choose an audiobook folder on a server when none is saved"},
+  "@audiobookNetworkNoConnectionsMessage": {
+    "description": "Explains how to choose an audiobook folder on a server when none is saved"
+  },
   "audiobookNetworkOpen": "Buka Penyimpanan jaringan",
-  "@audiobookNetworkOpen": {"description": "Button that opens the network storage page to add a server"},
+  "@audiobookNetworkOpen": {
+    "description": "Button that opens the network storage page to add a server"
+  },
   "audiobookNetworkUseFolder": "Pakai folder ini",
-  "@audiobookNetworkUseFolder": {"description": "Button that picks the open network folder as an audiobook folder"},
+  "@audiobookNetworkUseFolder": {
+    "description": "Button that picks the open network folder as an audiobook folder"
+  },
   "audiobookNetworkNoFolders": "Tidak ada folder di dalamnya",
-  "@audiobookNetworkNoFolders": {"description": "Shown when a network folder holds no folders, while choosing an audiobook folder"},
+  "@audiobookNetworkNoFolders": {
+    "description": "Shown when a network folder holds no folders, while choosing an audiobook folder"
+  },
   "audiobookNetworkLoadFailed": "Folder ini tidak bisa dibuka",
-  "@audiobookNetworkLoadFailed": {"description": "Shown when a network folder could not be listed, while choosing an audiobook folder"},
+  "@audiobookNetworkLoadFailed": {
+    "description": "Shown when a network folder could not be listed, while choosing an audiobook folder"
+  },
   "audiobookNetworkServersFailed": "Server yang tersimpan tidak bisa dibaca",
-  "@audiobookNetworkServersFailed": {"description": "Shown with a Retry button when the saved network storage servers could not be read, while choosing an audiobook folder"},
+  "@audiobookNetworkServersFailed": {
+    "description": "Shown with a Retry button when the saved network storage servers could not be read, while choosing an audiobook folder"
+  },
   "audiobookStart": "Mulai",
-  "@audiobookStart": {"description": "Button that starts an audiobook not heard yet"},
+  "@audiobookStart": {
+    "description": "Button that starts an audiobook not heard yet"
+  },
   "audiobookResume": "Lanjutkan",
-  "@audiobookResume": {"description": "Button that goes on with an audiobook from where listening stopped"},
+  "@audiobookResume": {
+    "description": "Button that goes on with an audiobook from where listening stopped"
+  },
   "audiobookListenAgain": "Dengarkan lagi",
-  "@audiobookListenAgain": {"description": "Button that plays a finished audiobook again"},
+  "@audiobookListenAgain": {
+    "description": "Button that plays a finished audiobook again"
+  },
   "audiobookReadBy": "Dibacakan oleh {name}",
   "@audiobookReadBy": {
     "description": "The narrator of an audiobook",
@@ -12722,7 +12846,9 @@
     }
   },
   "audiobookChapters": "Bab",
-  "@audiobookChapters": {"description": "Section title: the chapters of an audiobook"},
+  "@audiobookChapters": {
+    "description": "Section title: the chapters of an audiobook"
+  },
   "audiobookChapterNumber": "Bab {number}",
   "@audiobookChapterNumber": {
     "description": "Name of an audiobook chapter that has no title of its own",
@@ -12733,45 +12859,85 @@
     }
   },
   "audiobookPlayed": "Sudah didengar",
-  "@audiobookPlayed": {"description": "Marks an audiobook chapter that was heard to the end"},
+  "@audiobookPlayed": {
+    "description": "Marks an audiobook chapter that was heard to the end"
+  },
   "audiobookStoppedHere": "Terakhir berhenti di sini",
-  "@audiobookStoppedHere": {"description": "Marks the audiobook chapter where listening goes on"},
+  "@audiobookStoppedHere": {
+    "description": "Marks the audiobook chapter where listening goes on"
+  },
   "audiobookFileMissing": "File tidak ada",
-  "@audiobookFileMissing": {"description": "Shown on an audiobook chapter whose file can no longer be found"},
+  "@audiobookFileMissing": {
+    "description": "Shown on an audiobook chapter whose file can no longer be found"
+  },
   "audiobookFilesMissing": "Beberapa file buku ini tidak ditemukan. Pindai ulang agar bukunya diperbarui.",
-  "@audiobookFilesMissing": {"description": "Notice on an audiobook page when some of its files are gone"},
+  "@audiobookFilesMissing": {
+    "description": "Notice on an audiobook page when some of its files are gone"
+  },
   "audiobookBookmarks": "Penanda",
-  "@audiobookBookmarks": {"description": "Section title: the places in an audiobook the listener marked"},
+  "@audiobookBookmarks": {
+    "description": "Section title: the places in an audiobook the listener marked"
+  },
   "audiobookBookmarksEmpty": "Belum ada penanda. Saat buku ini diputar, tambahkan penanda untuk kembali ke suatu bagian.",
-  "@audiobookBookmarksEmpty": {"description": "Shown when an audiobook has no bookmarks"},
+  "@audiobookBookmarksEmpty": {
+    "description": "Shown when an audiobook has no bookmarks"
+  },
   "audiobookAddBookmark": "Tambah penanda",
-  "@audiobookAddBookmark": {"description": "Action: mark the place playing now in the audiobook"},
+  "@audiobookAddBookmark": {
+    "description": "Action: mark the place playing now in the audiobook"
+  },
   "audiobookBookmarkAdded": "Penanda ditambahkan",
-  "@audiobookBookmarkAdded": {"description": "Confirms that a bookmark was added to an audiobook"},
+  "@audiobookBookmarkAdded": {
+    "description": "Confirms that a bookmark was added to an audiobook"
+  },
   "audiobookEditNote": "Ubah catatan",
-  "@audiobookEditNote": {"description": "Action and dialog title: change the note of an audiobook bookmark"},
+  "@audiobookEditNote": {
+    "description": "Action and dialog title: change the note of an audiobook bookmark"
+  },
   "audiobookNote": "Catatan",
-  "@audiobookNote": {"description": "Label of the note field of an audiobook bookmark"},
+  "@audiobookNote": {
+    "description": "Label of the note field of an audiobook bookmark"
+  },
   "audiobookNoteHint": "Apa yang terjadi di sini",
-  "@audiobookNoteHint": {"description": "Hint in the note field of an audiobook bookmark"},
+  "@audiobookNoteHint": {
+    "description": "Hint in the note field of an audiobook bookmark"
+  },
   "audiobookDeleteBookmark": "Hapus penanda",
-  "@audiobookDeleteBookmark": {"description": "Action: delete an audiobook bookmark"},
+  "@audiobookDeleteBookmark": {
+    "description": "Action: delete an audiobook bookmark"
+  },
   "audiobookBookmarkDeleted": "Penanda dihapus",
-  "@audiobookBookmarkDeleted": {"description": "Confirms that an audiobook bookmark was deleted"},
+  "@audiobookBookmarkDeleted": {
+    "description": "Confirms that an audiobook bookmark was deleted"
+  },
   "audiobookMarkFinished": "Tandai selesai",
-  "@audiobookMarkFinished": {"description": "Action: mark a whole audiobook as heard"},
+  "@audiobookMarkFinished": {
+    "description": "Action: mark a whole audiobook as heard"
+  },
   "audiobookMarkNotFinished": "Tandai belum selesai",
-  "@audiobookMarkNotFinished": {"description": "Action: mark a whole audiobook as not heard"},
+  "@audiobookMarkNotFinished": {
+    "description": "Action: mark a whole audiobook as not heard"
+  },
   "audiobookStartOver": "Mulai dari awal",
-  "@audiobookStartOver": {"description": "Action and confirm button: forget where listening stopped and play an audiobook from the beginning"},
+  "@audiobookStartOver": {
+    "description": "Action and confirm button: forget where listening stopped and play an audiobook from the beginning"
+  },
   "audiobookStartOverTitle": "Mulai buku ini dari awal?",
-  "@audiobookStartOverTitle": {"description": "Title of the confirmation before an audiobook starts over"},
+  "@audiobookStartOverTitle": {
+    "description": "Title of the confirmation before an audiobook starts over"
+  },
   "audiobookStartOverMessage": "Posisi terakhir dan tanda sudah didengar akan dihapus. Penanda tetap ada.",
-  "@audiobookStartOverMessage": {"description": "Confirmation before an audiobook starts over"},
+  "@audiobookStartOverMessage": {
+    "description": "Confirmation before an audiobook starts over"
+  },
   "audiobookBookGone": "Buku ini sudah tidak ada di folder buku audiomu",
-  "@audiobookBookGone": {"description": "Shown when an audiobook page opens for a book that was removed"},
+  "@audiobookBookGone": {
+    "description": "Shown when an audiobook page opens for a book that was removed"
+  },
   "audiobookOpenBook": "Buka buku",
-  "@audiobookOpenBook": {"description": "Menu action: open an audiobook's page"},
+  "@audiobookOpenBook": {
+    "description": "Menu action: open an audiobook's page"
+  },
   "audiobookHoursMinutes": "{hours} j {minutes} mnt",
   "@audiobookHoursMinutes": {
     "description": "A length of hours and minutes, such as 3 h 12 min",
@@ -12814,7 +12980,7 @@
   "networkUploadNoSongs": "Tidak ada lagu yang tersimpan di perangkat ini dalam pilihan ini.",
   "windowsDolbyEngine": "Dolby Atmos lewat Windows",
   "windowsDolbyEngineDescription": "Putar lagu Dolby (E-AC-3 dan AC-4) lewat dekoder Dolby milik Windows, yang mempertahankan Dolby Atmos untuk format suara spasial yang dipilih di setelan suara Windows. Windows menyertakan dekoder E-AC-3; dekoder AC-4 hanya ada di PC yang dipasangi oleh pembuatnya. Equalizer, kecepatan, dan nada tidak berlaku untuk lagu tersebut. Berlaku mulai lagu berikutnya.",
-  "windowsDolbyEngineExclusive": "Output eksklusif sedang hidup: lagu lain diputar dalam mode eksklusif, dan Mornye melepas perangkat selama lagu Dolby diputar lewat Windows dengan Atmos.",
+  "windowsDolbyEngineExclusive": "Output eksklusif sedang hidup: lagu lain diputar dalam mode eksklusif, dan Scrap melepas perangkat selama lagu Dolby diputar lewat Windows dengan Atmos.",
   "windowsDolbyEac3Supported": "E-AC-3: didukung di PC ini.",
   "windowsDolbyEac3Missing": "E-AC-3: tidak ada dekoder di PC ini. Windows edisi N membutuhkan Media Feature Pack.",
   "windowsDolbyAc4Supported": "AC-4: didukung di PC ini.",
@@ -12826,7 +12992,7 @@
   "windowsDolbyLoudnessHomeTheater": "Home theater",
   "windowsDolbyLoudnessMatchDescription": "Lagu Dolby diputar kira-kira sekeras kebanyakan musik. Dekoder menaikkan kenyaringannya, terutama AC-4, yang tanpa itu jauh lebih pelan.",
   "windowsDolbyLoudnessHomeTheaterDescription": "Lagu Dolby diputar di level home theater milik Dolby: jauh lebih pelan dari kebanyakan musik, dengan rentang dinamis penuh. Naikkan volume untuk menyamakan.",
-  "windowsDolbyLoudnessNormalized": "Dengan normalisasi kenyaringan hidup, Mornye mengukur tiap lagu Dolby sekali saat Windows memutarnya, lalu memelankannya ke target normalisasi, seperti lagu dengan tag ReplayGain.",
+  "windowsDolbyLoudnessNormalized": "Dengan normalisasi kenyaringan hidup, Scrap mengukur tiap lagu Dolby sekali saat Windows memutarnya, lalu memelankannya ke target normalisasi, seperti lagu dengan tag ReplayGain.",
   "windowsDolbyLoudnessNormalizedHomeTheater": "Normalisasi kenyaringan tidak bisa menaikkan lagu Dolby, jadi di level ini lagu tersebut tetap di bawah targetnya.",
   "downloadSaveFolderCover": "Simpan Cover Album",
   "downloadSaveFolderCoverSubtitle": "Menambahkan cover album ke foldernya sebagai folder.jpg, untuk album yang punya folder sendiri",
@@ -12838,7 +13004,7 @@
   "artistTopSongs": "Lagu Teratas",
   "lyricsLockScreen": "Lirik di layar kunci",
   "lyricsLockScreenSubtitle": "Tampilkan baris yang sedang dinyanyikan di tempat judul lagu saat ponsel terkunci. Mobil dan jam tangan juga menampilkannya.",
-  "lyricsLockScreenSubtitleIos": "Tampilkan baris yang sedang dinyanyikan di tempat judul lagu saat Mornye berjalan di latar belakang. Mobil dan jam tangan juga menampilkannya.",
+  "lyricsLockScreenSubtitleIos": "Tampilkan baris yang sedang dinyanyikan di tempat judul lagu saat Scrap berjalan di latar belakang. Mobil dan jam tangan juga menampilkannya.",
   "lyricsLockScreenPreference": "Lirik pilihan",
   "lyricsLockScreenPreferenceDescription": "Memakai lirik yang tersimpan di lagu atau file liriknya. Baris asli tampil saat versi pilihan tidak ada.",
   "lyricsOriginal": "Asli",
@@ -13109,7 +13275,7 @@
   "lyricsShareAlignCenter": "Tengah",
   "lyricsShareSave": "Simpan",
   "lyricsShareSaved": "Kartu lirik disimpan",
-  "audioInfoLocationLink": "{device} lewat Mornye Link",
+  "audioInfoLocationLink": "{device} lewat Scrap Link",
   "audioInfoBitPerfectUnverified": "Tidak terverifikasi",
   "audioInfoBitPerfectProcessed": "Tidak, pemrosesan audio sedang aktif",
   "recognizeTitle": "Kenali Lagu",
@@ -13135,10 +13301,10 @@
   "recognizeMicrophoneTitle": "Mikrofon tidak tersedia",
   "recognizeMicrophoneMessage": "Tidak ada mikrofon yang tersedia, atau aplikasi lain sedang memakainya.",
   "recognizePermissionTitle": "Akses mikrofon mati",
-  "recognizePermissionMessage": "Mornye memakai mikrofon hanya saat kamu mengenali lagu.",
+  "recognizePermissionMessage": "Scrap memakai mikrofon hanya saat kamu mengenali lagu.",
   "recognizePermissionAllow": "Izinkan Mikrofon",
-  "recognizePlay": "Putar di Mornye",
-  "recognizeSearch": "Telusuri di Mornye",
+  "recognizePlay": "Putar di Scrap",
+  "recognizeSearch": "Telusuri di Scrap",
   "recognizeOpenInShazam": "Buka di Shazam",
   "recognizeListenAgain": "Dengarkan Lagi",
   "recognizeHistory": "Baru Dikenali",
@@ -13154,7 +13320,7 @@
   "reorganizeLibraryScanning": "Memeriksa file kamu…",
   "reorganizeLibraryBusy": "Tunggu download yang sedang berjalan selesai sebelum menata ulang file",
   "reorganizeLibraryNothingTitle": "Sudah Tertata",
-  "reorganizeLibraryNothingMessage": "{count, plural, =0{Tidak ada lagu di folder download kamu untuk ditata ulang. File yang bukan hasil download Mornye ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.} =1{Lagu di folder download kamu sudah mengikuti aturan sekarang.} other{Semua {count} lagu di folder download kamu sudah mengikuti aturan sekarang.}}",
+  "reorganizeLibraryNothingMessage": "{count, plural, =0{Tidak ada lagu di folder download kamu untuk ditata ulang. File yang bukan hasil download Scrap ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.} =1{Lagu di folder download kamu sudah mengikuti aturan sekarang.} other{Semua {count} lagu di folder download kamu sudah mengikuti aturan sekarang.}}",
   "reorganizeLibraryConfirmTitle": "Tata ulang {count} file?",
   "reorganizeLibraryConfirmMessage": "Lagu ini akan dipindahkan atau diubah namanya supaya cocok dengan setelan File kamu sekarang, berdasarkan tag-nya. File lirik (.lrc) di sampingnya ikut pindah, dan folder yang jadi kosong dihapus.",
   "reorganizeLibraryExamples": "Contoh:",
@@ -13163,9 +13329,9 @@
   "reorganizeLibraryOutsideFolder": "{count} lagu tersimpan di luar folder download sekarang dan tidak akan diubah.",
   "reorganizeLibraryMissing": "{count} file tidak ditemukan dan akan dilewati.",
   "reorganizeLibraryUntagged": "{count} file tidak punya tag artis dan tidak akan diubah.",
-  "reorganizeLibraryScanHint": "File yang bukan hasil download Mornye baru ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.",
-  "reorganizeLibraryKeepsPlaylistFolders": "Aturan foldermu memakai nama playlist, yang tidak disimpan Mornye untuk download lama, jadi file tetap di foldernya sekarang dan hanya diubah namanya.",
-  "reorganizeLibraryDropsPlaylistFolders": "Mornye tidak menyimpan asal playlist download lama, jadi lagu di dalam folder playlist akan dipindahkan keluar dari sana.",
+  "reorganizeLibraryScanHint": "File yang bukan hasil download Scrap baru ikut dihitung setelah foldernya ditambahkan dan dipindai di Koleksi Lokal.",
+  "reorganizeLibraryKeepsPlaylistFolders": "Aturan foldermu memakai nama playlist, yang tidak disimpan Scrap untuk download lama, jadi file tetap di foldernya sekarang dan hanya diubah namanya.",
+  "reorganizeLibraryDropsPlaylistFolders": "Scrap tidak menyimpan asal playlist download lama, jadi lagu di dalam folder playlist akan dipindahkan keluar dari sana.",
   "reorganizeLibrarySafNote": "Folder download kamu dipilih lewat pemilih folder Android, jadi setiap file disalin ke tempat barunya lalu dihapus. Untuk koleksi besar, ini bisa memakan waktu.",
   "reorganizeLibraryConfirmAction": "Pindahkan File",
   "reorganizeLibraryMoving": "Memindahkan file",
@@ -13182,7 +13348,7 @@
   "linkPublicUrlError": "Masukkan alamat yang diawali https://, tanpa apa pun setelah namanya.",
   "linkStateConnectedInternet": "Terhubung lewat internet",
   "linkPublicIdentityTitle": "Alamat publik mengarah ke tempat lain",
-  "linkPublicIdentityMessage": "Alamat publik {name} kini menjawab sebagai perangkat lain, jadi Mornye memakai jaringan rumah kamu. Ubah atau hapus alamatnya.",
+  "linkPublicIdentityMessage": "Alamat publik {name} kini menjawab sebagai perangkat lain, jadi Scrap memakai jaringan rumah kamu. Ubah atau hapus alamatnya.",
   "linkPublicUrlChange": "Ubah alamat",
   "linkPairUsePin": "Pakai PIN saja",
   "linkPairCompareAsking": "Meminta izin ke {name}...",
@@ -13254,10 +13420,10 @@
   "appIconPink": "Merah muda",
   "appIconBlack": "Hitam",
   "appearanceHolidayIcon": "Ikon aplikasi Natal",
-  "appearanceHolidayIconSubtitle": "Topi Santa di ikon selama Mornye terbuka, 15 sampai 31 Desember",
+  "appearanceHolidayIconSubtitle": "Topi Santa di ikon selama Scrap terbuka, 15 sampai 31 Desember",
   "appIconHoliday": "Natal",
   "appIconHolidayNote": "Ikon Natal dipakai sampai 31 Desember.",
   "appActionLoved": "Putar Disukai",
   "appActionRecognize": "Kenali lagu",
-  "liveActivityWaiting": "Buka Mornye untuk melanjutkan"
+  "liveActivityWaiting": "Buka Scrap untuk melanjutkan"
 }

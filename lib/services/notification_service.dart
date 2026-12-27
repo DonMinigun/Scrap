@@ -65,7 +65,7 @@ class NotificationService {
     'resume': _l10n?.actionResume ?? 'Resume',
     'cancel': _l10n?.dialogCancel ?? 'Cancel',
     'paused': _l10n?.homeDownloadsPaused ?? 'Downloads paused',
-    'waiting': _l10n?.liveActivityWaiting ?? 'Open Mornye to go on',
+    'waiting': _l10n?.liveActivityWaiting ?? 'Open Scrap to go on',
   };
 
   /// What the app's own Live Activity shows of a run of downloads, in place

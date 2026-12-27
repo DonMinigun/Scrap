@@ -1,9 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:mornye/models/app_icon_variant.dart';
-import 'package:mornye/widgets/motion/brand_mark.dart';
 
-/// The app's icon as a small picture: [icon]'s background as a rounded tile
-/// with the brand mark drawn on it, so it is sharp at any size.
+/// The app's icon as a small rounded tile showing Scrap's logo image.
 class AppIconMark extends StatelessWidget {
   const AppIconMark({super.key, required this.icon, this.size = 32});
 
@@ -15,43 +13,15 @@ class AppIconMark extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
-    child: CustomPaint(
-      size: Size.square(size),
-      painter: _AppIconMarkPainter(icon),
+    child: ClipRRect(
+      borderRadius: BorderRadius.circular(cornerRadius(size)),
+      child: Image.asset(
+        'assets/images/logo.png',
+        width: size,
+        height: size,
+        fit: BoxFit.cover,
+        filterQuality: FilterQuality.medium,
+      ),
     ),
   );
-}
-
-class _AppIconMarkPainter extends CustomPainter {
-  const _AppIconMarkPainter(this.icon);
-
-  final AppIconVariant icon;
-
-  // The mark's height as a part of the icon's side, as the launcher icon
-  // has it.
-  static const double _markHeight = 0.55;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final side = size.shortestSide;
-    canvas.drawRRect(
-      RRect.fromRectAndRadius(
-        Offset.zero & Size.square(side),
-        Radius.circular(AppIconMark.cornerRadius(side)),
-      ),
-      Paint()..color = icon.background,
-    );
-    final height = side * _markHeight;
-    final width = height * BrandMark.aspectRatio;
-    BrandMark.paint(
-      canvas,
-      Offset((side - width) / 2, (side - height) / 2),
-      height,
-      icon.mark,
-    );
-  }
-
-  @override
-  bool shouldRepaint(_AppIconMarkPainter oldDelegate) =>
-      icon != oldDelegate.icon;
 }

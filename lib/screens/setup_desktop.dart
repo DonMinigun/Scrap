@@ -51,7 +51,6 @@ extension _SetupScreenDesktop on _SetupScreenState {
         cacheWidth: (logoSize * MediaQuery.devicePixelRatioOf(context))
             .ceil()
             .clamp(64, 512),
-        color: colorScheme.primary,
         fit: BoxFit.contain,
       ),
       title: context.l10n.appName,

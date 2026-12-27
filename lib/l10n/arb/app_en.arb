@@ -1,56 +1,142 @@
 {
   "deviceTransfer": "Transfer to device",
-  "@deviceTransfer": {"description": "Library action to copy local songs to a portable player or storage card"},
+  "@deviceTransfer": {
+    "description": "Library action to copy local songs to a portable player or storage card"
+  },
   "deviceTransferPick": "Choose a folder on the player or SD card",
-  "@deviceTransferPick": {"description": "Destination folder picker for a one-way transfer"},
+  "@deviceTransferPick": {
+    "description": "Destination folder picker for a one-way transfer"
+  },
   "deviceTransferFirmware": "Choose a folder outside .rockbox. That folder contains the player firmware.",
-  "@deviceTransferFirmware": {"description": "The selected folder is reserved for Rockbox system files"},
+  "@deviceTransferFirmware": {
+    "description": "The selected folder is reserved for Rockbox system files"
+  },
   "deviceTransferLayout": "Songs go in Music, grouped by artist and album. Identical files are skipped. Your originals stay here.",
-  "@deviceTransferLayout": {"description": "How portable player transfers organize files"},
+  "@deviceTransferLayout": {
+    "description": "How portable player transfers organize files"
+  },
   "deviceTransferPreset": "Player",
-  "@deviceTransferPreset": {"description": "Choose a portable player preset"},
+  "@deviceTransferPreset": {
+    "description": "Choose a portable player preset"
+  },
   "deviceTransferOther": "Other player",
-  "@deviceTransferOther": {"description": "General portable player preset"},
+  "@deviceTransferOther": {
+    "description": "General portable player preset"
+  },
   "deviceTransferRockbox": "Shorter paths and a 500 px cover.jpg when artwork is available",
-  "@deviceTransferRockbox": {"description": "What the Rockbox preset changes"},
+  "@deviceTransferRockbox": {
+    "description": "What the Rockbox preset changes"
+  },
   "deviceTransferWalkman": "M3U playlists in Music and a JPEG named after each album folder",
-  "@deviceTransferWalkman": {"description": "Sony Walkman NW-A306 playlist and cover conventions"},
+  "@deviceTransferWalkman": {
+    "description": "Sony Walkman NW-A306 playlist and cover conventions"
+  },
   "deviceTransferFiio": "M3U8 playlists in the selected folder and cover.jpg in each album folder",
-  "@deviceTransferFiio": {"description": "FiiO X5 II external playlist and cover locations"},
+  "@deviceTransferFiio": {
+    "description": "FiiO X5 II external playlist and cover locations"
+  },
   "deviceTransferGeneric": "M3U8 playlists in Music without separate cover files",
-  "@deviceTransferGeneric": {"description": "What the general portable player preset does"},
+  "@deviceTransferGeneric": {
+    "description": "What the general portable player preset does"
+  },
   "deviceTransferFormat": "Audio format",
-  "@deviceTransferFormat": {"description": "Format used for copies on the player"},
+  "@deviceTransferFormat": {
+    "description": "Format used for copies on the player"
+  },
   "deviceTransferOriginal": "Original files",
-  "@deviceTransferOriginal": {"description": "Copy audio files without re-encoding"},
+  "@deviceTransferOriginal": {
+    "description": "Copy audio files without re-encoding"
+  },
   "deviceTransferPlaylist": "Save {format} playlist",
-  "@deviceTransferPlaylist": {"description": "Include a relative playlist with the copied files", "placeholders": {"format": {"type": "String"}}},
-  "deviceTransferRefresh": "Updates the playlist created here by Mornye. Songs are never removed.",
-  "@deviceTransferRefresh": {"description": "Only an earlier export of this collection can be replaced"},
+  "@deviceTransferPlaylist": {
+    "description": "Include a relative playlist with the copied files",
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
+  "deviceTransferRefresh": "Updates the playlist created here by Scrap. Songs are never removed.",
+  "@deviceTransferRefresh": {
+    "description": "Only an earlier export of this collection can be replaced"
+  },
   "deviceTransferSpace": "{space} available",
-  "@deviceTransferSpace": {"description": "Free space on the target player", "placeholders": {"space": {"type": "String"}}},
+  "@deviceTransferSpace": {
+    "description": "Free space on the target player",
+    "placeholders": {
+      "space": {
+        "type": "String"
+      }
+    }
+  },
   "deviceTransferSpaceUnknown": "Available space unknown",
-  "@deviceTransferSpaceUnknown": {"description": "The folder provider did not report storage capacity"},
+  "@deviceTransferSpaceUnknown": {
+    "description": "The folder provider did not report storage capacity"
+  },
   "deviceTransferUnavailable": "{count} unavailable or online only",
-  "@deviceTransferUnavailable": {"description": "Number of tracks that cannot be copied", "placeholders": {"count": {"type": "int"}}},
+  "@deviceTransferUnavailable": {
+    "description": "Number of tracks that cannot be copied",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "deviceTransferStart": "Transfer",
-  "@deviceTransferStart": {"description": "Start transferring the selected songs"},
+  "@deviceTransferStart": {
+    "description": "Start transferring the selected songs"
+  },
   "deviceTransferEmpty": "Download the songs first. Only local audio files can be transferred.",
-  "@deviceTransferEmpty": {"description": "No local files to copy"},
+  "@deviceTransferEmpty": {
+    "description": "No local files to copy"
+  },
   "deviceTransferError": "Could not access the player. Check the connection, folder permissions and free space.",
-  "@deviceTransferError": {"description": "The device transfer could not start or complete"},
+  "@deviceTransferError": {
+    "description": "The device transfer could not start or complete"
+  },
   "deviceTransferResult": "Copied {copied}, already there {skipped}, failed {failed}",
-  "@deviceTransferResult": {"description": "Summary of portable player transfer", "placeholders": {"copied": {"type": "int"}, "skipped": {"type": "int"}, "failed": {"type": "int"}}},
+  "@deviceTransferResult": {
+    "description": "Summary of portable player transfer",
+    "placeholders": {
+      "copied": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
+    }
+  },
   "deviceTransferStopped": "Transfer stopped. Completed copies were kept.",
-  "@deviceTransferStopped": {"description": "Portable player transfer cancelled"},
+  "@deviceTransferStopped": {
+    "description": "Portable player transfer cancelled"
+  },
   "deviceTransferListFailed": "Playlist not updated.",
-  "@deviceTransferListFailed": {"description": "Skipped playlist update after a partial or failed transfer"},
+  "@deviceTransferListFailed": {
+    "description": "Skipped playlist update after a partial or failed transfer"
+  },
   "deviceTransferArtFailed": "Some album covers could not be saved.",
-  "@deviceTransferArtFailed": {"description": "One or more separate cover images failed to transfer"},
+  "@deviceTransferArtFailed": {
+    "description": "One or more separate cover images failed to transfer"
+  },
   "folderPlaylistMissing": "{count} unavailable",
-  "@folderPlaylistMissing": {"placeholders": {"count": {"type": "int"}}},
+  "@folderPlaylistMissing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "folderPlaylistAmbiguous": "{count} with multiple matches",
-  "@folderPlaylistAmbiguous": {"placeholders": {"count": {"type": "int"}}},
+  "@folderPlaylistAmbiguous": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "folderPlaylistSave": "Save as playlist",
   "@folderPlaylistSave": {
     "description": "Menu action of a playlist file found in a Library folder: copy its songs into a playlist of the app. Also the title of the name prompt"
@@ -88,11 +174,23 @@
   "precisePlayerVolumeHint": "Adjust app volume in 1% steps. Your phone buttons still control system volume. Direct USB uses the DAC's volume control.",
   "precisePlayerVolumeReset": "Turning this off restores app volume to 100%. Your system volume stays at its current level.",
   "usbVolumeResolution": "{step} dB per step",
-  "@usbVolumeResolution": {"placeholders": {"step": {"type": "String"}}},
+  "@usbVolumeResolution": {
+    "placeholders": {
+      "step": {
+        "type": "String"
+      }
+    }
+  },
   "audioInfoUnityGain": "No gain adjustment (0 dB)",
   "libraryLyricsSearchDescription": "Search lyrics saved in your songs. The first search may take a while; you can switch filters to stop it.",
   "libraryLyricsIndexing": "Preparing lyrics search: {count} songs checked",
-  "@libraryLyricsIndexing": {"placeholders": {"count": {"type": "int"}}},
+  "@libraryLyricsIndexing": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "libraryLyricsSearchIncomplete": "Some songs could not be read. Results may be incomplete.",
   "libraryLyricsRefresh": "Refresh lyrics search",
   "networkErrorListing": "The server responded, but its folder listing could not be read. For WebDAV, use the WebDAV endpoint. For HTTP, use a directory listing or direct audio URL.",
@@ -105,27 +203,37 @@
   "extensionsStorageStartOver": "Start over",
   "extensionsStorageRecoveredTitle": "Extension sign-ins were reset",
   "extensionsStorageRecoveredMessage": "This device lost the key that protects extension settings and sign-ins, so they could not be read. Your extensions are still installed. Set them up and sign in again.",
-  "extensionsStorageKeyConflict":"The local and system keyring keys differ. Storage was not changed and both keys were preserved.",
+  "extensionsStorageKeyConflict": "The local and system keyring keys differ. Storage was not changed and both keys were preserved.",
   "extensionsStorageKeyringUnavailable": "The system keyring is unavailable or locked. Start or unlock it before switching to secure storage. Your local key has been preserved.",
   "linkFileActionOn": "{action} on {name}",
   "@linkFileActionOn": {
     "description": "File operation on a named linked computer",
     "placeholders": {
-      "action": {"type": "String"},
-      "name": {"type": "String"}
+      "action": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
     }
   },
   "linkFileActionsDescription": "Changes apply to music files on {name}. Accepted work continues if this phone disconnects.",
   "@linkFileActionsDescription": {
     "placeholders": {
-      "name": {"type": "String"}
+      "name": {
+        "type": "String"
+      }
     }
   },
   "linkFileDeleteConfirm": "Delete {count} {count, plural, =1{music file} other{music files}} from {name}? This removes the files from that computer's storage.",
   "@linkFileDeleteConfirm": {
     "placeholders": {
-      "count": {"type": "int"},
-      "name": {"type": "String"}
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
     }
   },
   "linkFileJobs": "File changes",
@@ -135,7 +243,9 @@
   "linkFileJobsSubtitle": "Edits, conversions and deletions on {name}",
   "@linkFileJobsSubtitle": {
     "placeholders": {
-      "name": {"type": "String"}
+      "name": {
+        "type": "String"
+      }
     }
   },
   "linkFileJobsEmpty": "No file changes yet",
@@ -150,20 +260,24 @@
   "@linkForgotten": {
     "description": "Link page: message after a paired device is forgotten",
     "placeholders": {
-      "name": {"type": "String"}
+      "name": {
+        "type": "String"
+      }
     }
   },
   "linkFileJobRequestedBy": "From {name}",
   "@linkFileJobRequestedBy": {
     "placeholders": {
-      "name": {"type": "String"}
+      "name": {
+        "type": "String"
+      }
     }
   },
   "linkFileJobsView": "View",
   "@linkFileJobsView": {
     "description": "Snackbar action that opens the file changes list to see which songs failed"
   },
-  "linkFileJobsUnsupported": "Update Mornye on your computer to manage its music files from this phone.",
+  "linkFileJobsUnsupported": "Update Scrap on your computer to manage its music files from this phone.",
   "linkFileSelectionOneDevice": "Select songs from one linked computer at a time (up to 100 songs).",
   "linkFileChangesUnavailable": "Songs on {name} cannot be changed from this phone.",
   "@linkFileChangesUnavailable": {
@@ -177,21 +291,31 @@
   "linkFileJobProgress": "{finished} of {total} {total, plural, =1{song} other{songs}}",
   "@linkFileJobProgress": {
     "placeholders": {
-      "finished": {"type": "int"},
-      "total": {"type": "int"}
+      "finished": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "linkFileJobFailedCount": "{count} failed",
   "@linkFileJobFailedCount": {
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "linkFileJobFinished": "{action} finished on {name}",
   "@linkFileJobFinished": {
     "placeholders": {
-      "action": {"type": "String"},
-      "name": {"type": "String"}
+      "action": {
+        "type": "String"
+      },
+      "name": {
+        "type": "String"
+      }
     }
   },
   "linkFileDeleting": "Deleting...",
@@ -297,9 +421,15 @@
   "@networkUploadResult": {
     "description": "Snackbar after uploading Library songs to network storage",
     "placeholders": {
-      "saved": {"type": "int"},
-      "skipped": {"type": "int"},
-      "failed": {"type": "int"}
+      "saved": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
     }
   },
   "networkUploadCancelled": "Upload stopped",
@@ -366,7 +496,7 @@
   "@networkErrorPermission": {
     "description": "Network access error when the server denies account permissions for a shared folder; distinct from the device's local network permission"
   },
-  "networkErrorLocalPermission": "Local network access is not allowed. Allow Nearby devices for Mornye in Android app settings, then try again.",
+  "networkErrorLocalPermission": "Local network access is not allowed. Allow Nearby devices for Scrap in Android app settings, then try again.",
   "@networkErrorLocalPermission": {
     "description": "Network access error when Android denies local network permission; Nearby devices is the Android app permission setting"
   },
@@ -686,7 +816,7 @@
   "usbBitPerfectDescription": "Preserve source precision on compatible outputs. Choose direct USB or AAudio exclusive below; otherwise Android USB output requires Android 14 or later. Applies from the next track, without AutoMix or normalization. System volume may not control direct USB.",
   "usbHardwareVolume": "DAC hardware volume",
   "usbVolumeWarningTitle": "Check your listening volume",
-  "usbVolumeWarning": "Direct USB audio can be much louder than normal playback, and phone volume buttons may not control it. Lower your DAC or amplifier volume before starting. When supported, Mornye sets the DAC to at most −40 dB on connection; this does not guarantee a safe listening level on every amplifier or headphone.",
+  "usbVolumeWarning": "Direct USB audio can be much louder than normal playback, and phone volume buttons may not control it. Lower your DAC or amplifier volume before starting. When supported, Scrap sets the DAC to at most −40 dB on connection; this does not guarantee a safe listening level on every amplifier or headphone.",
   "usbVolumeAccept": "I understand",
   "usbVolumeUnavailable": "Playback is paused because this DAC has no verified hardware volume control. Lower the DAC or amplifier volume, then enable fixed-volume output if needed and select the track again.",
   "usbFixedVolume": "Allow fixed-volume USB output",
@@ -698,12 +828,12 @@
   "exclusiveOutputWindows": "WASAPI exclusive mode",
   "exclusiveOutputMacos": "Exclusive access (hog mode)",
   "exclusiveOutputLinux": "Direct ALSA output",
-  "exclusiveOutputDescriptionWindows": "Bypass the Windows mixer so the output follows each track's sample rate and bit depth. Other apps cannot play sound while Mornye holds the device. The Windows volume still works: where the mixer would set it, Mornye does. AutoMix and previews are off in this mode. For bit-perfect output, keep Mornye's and Windows' volume at 100% with the equalizer and normalization off.",
-  "exclusiveOutputDescriptionMacos": "Hold the output device for Mornye alone and switch it to each track's sample rate and bit depth, so Core Audio does not resample. Other apps cannot play sound while Mornye holds the device. AutoMix and previews are off in this mode. For bit-perfect output, keep the volume at 100% with the equalizer and normalization off.",
+  "exclusiveOutputDescriptionWindows": "Bypass the Windows mixer so the output follows each track's sample rate and bit depth. Other apps cannot play sound while Scrap holds the device. The Windows volume still works: where the mixer would set it, Scrap does. AutoMix and previews are off in this mode. For bit-perfect output, keep Scrap's and Windows' volume at 100% with the equalizer and normalization off.",
+  "exclusiveOutputDescriptionMacos": "Hold the output device for Scrap alone and switch it to each track's sample rate and bit depth, so Core Audio does not resample. Other apps cannot play sound while Scrap holds the device. AutoMix and previews are off in this mode. For bit-perfect output, keep the volume at 100% with the equalizer and normalization off.",
   "exclusiveOutputDescriptionLinux": "Play straight to an ALSA hardware device, bypassing PipeWire or PulseAudio, so the output follows each track's sample rate and bit depth. The device must be free: the sound server releases an idle card after a few seconds, or set its profile to Off. AutoMix and previews are off in this mode.",
   "exclusiveOutputPending": "Takes the device when a track plays.",
   "exclusiveOutputActive": "Playing in exclusive mode.",
-  "exclusiveOutputUnavailableWindows": "This device refused exclusive access or played nothing in it, so songs play through the Windows mixer on it. Mornye tries again when another output device takes over. Bluetooth headphones may refuse it; for other devices, close apps using the device, allow exclusive control in its Windows sound properties, or turn off its spatial audio.",
+  "exclusiveOutputUnavailableWindows": "This device refused exclusive access or played nothing in it, so songs play through the Windows mixer on it. Scrap tries again when another output device takes over. Bluetooth headphones may refuse it; for other devices, close apps using the device, allow exclusive control in its Windows sound properties, or turn off its spatial audio.",
   "exclusiveOutputUnavailableMacos": "Another app holds the output device, so this track plays through the system mixer.",
   "exclusiveOutputUnavailableLinux": "The ALSA device is busy, usually held by the sound server, so this track plays through it. Set the card's profile to Off in the sound settings, or choose another device.",
   "exclusiveOutputDevice": "Output device",
@@ -717,7 +847,7 @@
   "@windowsDolbyEngineDescription": {
     "description": "Subtitle of the Dolby Atmos through Windows switch"
   },
-  "windowsDolbyEngineExclusive": "Exclusive output is on: other songs play in exclusive mode, and Mornye lets go of the device while a Dolby song plays through Windows with Atmos.",
+  "windowsDolbyEngineExclusive": "Exclusive output is on: other songs play in exclusive mode, and Scrap lets go of the device while a Dolby song plays through Windows with Atmos.",
   "windowsDolbyEac3Supported": "E-AC-3: supported on this PC.",
   "@windowsDolbyEac3Supported": {
     "description": "Status under the Dolby Atmos through Windows switch: Windows has a Dolby Digital Plus (E-AC-3) decoder"
@@ -765,7 +895,7 @@
   "@windowsDolbyLoudnessHomeTheaterDescription": {
     "description": "Description of the Dolby loudness choice while Home theater is selected"
   },
-  "windowsDolbyLoudnessNormalized": "With volume normalization on, Mornye measures each Dolby song once as Windows plays it and turns it down to the normalization target, like songs with ReplayGain tags.",
+  "windowsDolbyLoudnessNormalized": "With volume normalization on, Scrap measures each Dolby song once as Windows plays it and turns it down to the normalization target, like songs with ReplayGain tags.",
   "@windowsDolbyLoudnessNormalized": {
     "description": "Added to the Dolby loudness description while volume normalization is on and Like my music is selected"
   },
@@ -786,7 +916,7 @@
   },
   "usbDitherPlainDescription": "Used when a song's sample rate is converted for a 16-bit output. Plain TPDF spreads the added noise evenly across all frequencies. Applies from the next track.",
   "usbDitherHighPassDescription": "Used when a song's sample rate is converted for a 16-bit output. High-pass TPDF moves the added noise to high frequencies where it is harder to hear. Applies from the next track.",
-  "usbDsdUnsupported":"This DSD format or connected DAC is not supported. Playback stopped.",
+  "usbDsdUnsupported": "This DSD format or connected DAC is not supported. Playback stopped.",
   "usbPermissionDenied": "USB permission was not granted. Using normal playback.",
   "usbPermissionDeclined": "USB access was declined. Turn the Direct USB driver off and on, or plug the DAC in again, to be asked again. Using normal playback.",
   "usbBitPerfectPending": "Waiting for the next track and a compatible USB output.",
@@ -799,32 +929,71 @@
   "usbFormatUnsupported": "This song's format ({format}) cannot be sent directly to the DAC yet. Using normal playback.",
   "@usbFormatUnsupported": {
     "description": "Format is a codec with an optional bit depth, such as ALAC 24-bit",
-    "placeholders": {"format": {"type": "String"}}
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
   },
   "usbFormatUnsupportedGeneric": "This song's format cannot be sent directly to the DAC yet. Using normal playback.",
   "usbDecoderUnavailable": "This phone has no {codec} decoder for direct DAC output. Using normal playback.",
-  "@usbDecoderUnavailable": {"placeholders": {"codec": {"type": "String"}}},
+  "@usbDecoderUnavailable": {
+    "placeholders": {
+      "codec": {
+        "type": "String"
+      }
+    }
+  },
   "usbChannelsUnsupported": "This song has {channels} channels. Direct DAC output plays mono and stereo only. Using normal playback.",
-  "@usbChannelsUnsupported": {"placeholders": {"channels": {"type": "int"}}},
+  "@usbChannelsUnsupported": {
+    "placeholders": {
+      "channels": {
+        "type": "int"
+      }
+    }
+  },
   "usbDacFormatRejected": "The DAC refused {format}. Using normal playback.",
   "@usbDacFormatRejected": {
     "description": "Format is a bit depth and sample rate, such as 32-bit 384 kHz",
-    "placeholders": {"format": {"type": "String"}}
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
   },
   "usbDacFormatRejectedGeneric": "The DAC refused this song's format. Using normal playback.",
   "usbFormatMono": "mono {format}",
-  "@usbFormatMono": {"placeholders": {"format": {"type": "String"}}},
+  "@usbFormatMono": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      }
+    }
+  },
   "usbDacUnsupported": "This DAC does not work with the direct USB driver yet. Using normal playback.",
   "usbDacOpenFailed": "Could not open the DAC. Another app may be using it. Using normal playback.",
   "usbPrepareTimeout": "The song took too long to start on the DAC. Using normal playback.",
   "usbDecodeFailed": "This song stopped decoding during direct playback. Playback paused; select a track to continue.",
   "usbAndroidVersion": "Bit-perfect USB output needs Android 14 or later. Try the direct USB driver. Using normal playback.",
   "usbOutputLossySource": "{codec}, lossy source",
-  "@usbOutputLossySource": {"placeholders": {"codec": {"type": "String"}}},
+  "@usbOutputLossySource": {
+    "placeholders": {
+      "codec": {
+        "type": "String"
+      }
+    }
+  },
   "usbOutputResampled": "{rate}, resampled to {output}",
   "@usbOutputResampled": {
     "description": "USB output status: the DAC refused the song's sample rate, so the song is converted. Both values are rates such as 96.0 kHz",
-    "placeholders": {"rate": {"type": "String"}, "output": {"type": "String"}}
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "output": {
+        "type": "String"
+      }
+    }
   },
   "upgradeIntroContinue": "Continue",
   "cacheMotionArtwork": "Offline motion covers",
@@ -849,8 +1018,8 @@
   "appearanceFullLiquidGlass": "Full Liquid Glass",
   "appearanceFullLiquidGlassSubtitle": "Refract the backdrop behind the navigation bar and mini player on supported renderers.",
   "appearanceGlassOutlines": "Glass outlines",
-  "appearanceGlassOutlinesSubtitle": "Show decorative edges around Mornye glass. Turning this off keeps blur and refraction.",
-  "appearanceGlassClaritySubtitle": "Adjust transparency in Mornye menus and navigation. Text contrast is preserved.",
+  "appearanceGlassOutlinesSubtitle": "Show decorative edges around Scrap glass. Turning this off keeps blur and refraction.",
+  "appearanceGlassClaritySubtitle": "Adjust transparency in Scrap menus and navigation. Text contrast is preserved.",
   "appearanceGlassTinted": "Tinted",
   "appearanceGlassClear": "Clear",
   "appearanceGlassClearPerformance": "Very clear glass may use more power and feel less smooth on older devices. Lower clarity if needed.",
@@ -879,7 +1048,7 @@
   },
   "@@locale": "en",
   "@@last_modified": "2026-04-28",
-  "appName": "Mornye",
+  "appName": "Scrap",
   "@appName": {
     "description": "App name - DO NOT TRANSLATE"
   },
@@ -957,16 +1126,34 @@
   },
   "libraryRecentlyAdded": "Recently Added",
   "libraryAddedThisMonth": "This Month",
-  "@libraryAddedThisMonth": { "description": "Recently Added heading over the albums added in the past month" },
+  "@libraryAddedThisMonth": {
+    "description": "Recently Added heading over the albums added in the past month"
+  },
   "libraryAddedLastMonths": "Last {months} Months",
-  "@libraryAddedLastMonths": { "description": "Recently Added heading over the albums added in the past few months, such as Last 3 Months", "placeholders": { "months": { "type": "int" } } },
+  "@libraryAddedLastMonths": {
+    "description": "Recently Added heading over the albums added in the past few months, such as Last 3 Months",
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
   "libraryDownloads": "Downloads",
   "libraryNoActiveDownloads": "No active downloads",
   "librarySearchHint": "Search your library",
   "libraryFindIn": "Find in {section}",
-  "@libraryFindIn": { "description": "Placeholder of the search field in the toolbar of a Library page on a computer, such as Find in Albums", "placeholders": { "section": { "type": "String" } } },
+  "@libraryFindIn": {
+    "description": "Placeholder of the search field in the toolbar of a Library page on a computer, such as Find in Albums",
+    "placeholders": {
+      "section": {
+        "type": "String"
+      }
+    }
+  },
   "collectionFindInList": "Find in this list",
-  "@collectionFindInList": { "description": "Row of the More menu, or tooltip of the search button, of an opened playlist, Loved, Wishlist or folder on a phone; opens a field that narrows the page's songs to the ones that match" },
+  "@collectionFindInList": {
+    "description": "Row of the More menu, or tooltip of the search button, of an opened playlist, Loved, Wishlist or folder on a phone; opens a field that narrows the page's songs to the ones that match"
+  },
   "libraryEditSections": "Edit Library",
   "@libraryEditSections": {
     "description": "Tooltip of the Library header button that lets the person choose which Library sections show and drag them into another order"
@@ -1111,7 +1298,7 @@
   "@settingsPodcastFolder": {
     "description": "Settings row that picks the folder downloaded podcast episodes are saved to"
   },
-  "settingsPodcastFolderApp": "Inside the app, where only Mornye plays them",
+  "settingsPodcastFolderApp": "Inside the app, where only Scrap plays them",
   "@settingsPodcastFolderApp": {
     "description": "Episode folder row when no folder is chosen and downloads stay in the app's private storage"
   },
@@ -1628,7 +1815,7 @@
   "@optionsStartupTab": {
     "description": "App setting for the tab selected when the app starts"
   },
-  "optionsStartupTabSubtitle": "Choose which tab opens when you launch Mornye.",
+  "optionsStartupTabSubtitle": "Choose which tab opens when you launch Scrap.",
   "@optionsStartupTabSubtitle": {
     "description": "Explains when the startup tab preference takes effect"
   },
@@ -2152,7 +2339,7 @@
   "@setupStorageRequired": {
     "description": "Title when storage permission needed"
   },
-  "setupStorageDescription": "Mornye needs storage permission to save your downloaded music files.",
+  "setupStorageDescription": "Scrap needs storage permission to save your downloaded music files.",
   "@setupStorageDescription": {
     "description": "Explanation for storage permission"
   },
@@ -2208,7 +2395,7 @@
   "@setupNearbyEnable": {
     "description": "Setup step title and button for the Android Nearby devices permission; Nearby devices is the Android permission name"
   },
-  "setupNearbyDescription": "Mornye Link uses it to find your other devices on the same network, and network storage needs it to reach a server at home.",
+  "setupNearbyDescription": "Scrap Link uses it to find your other devices on the same network, and network storage needs it to reach a server at home.",
   "@setupNearbyDescription": {
     "description": "Setup step explaining why Android's Nearby devices permission is needed"
   },
@@ -2457,11 +2644,11 @@
   "@duplicatesKeep": {
     "description": "Label above the file paths the duplicate review will keep"
   },
-  "duplicatesVerificationNote": "Deletion is permanent. Mornye skips a copy if it can’t confirm the match and play the audio in a remaining file.",
+  "duplicatesVerificationNote": "Deletion is permanent. Scrap skips a copy if it can’t confirm the match and play the audio in a remaining file.",
   "@duplicatesVerificationNote": {
     "description": "Safety notice above the list of files to keep and delete"
   },
-  "duplicatesVerificationFailed": "Some files were left in place because Mornye couldn’t verify the match or read the remaining audio. Check folder access and try Find Moved Downloads.",
+  "duplicatesVerificationFailed": "Some files were left in place because Scrap couldn’t verify the match or read the remaining audio. Check folder access and try Find Moved Downloads.",
   "@duplicatesVerificationFailed": {
     "description": "Shown when the duplicate check cannot establish a safe remaining copy"
   },
@@ -2469,8 +2656,12 @@
   "@duplicatesChecking": {
     "description": "Progress while verifying duplicate tracks",
     "placeholders": {
-      "current": { "type": "int" },
-      "total": { "type": "int" }
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "duplicatesEmpty": "No duplicate tracks found.",
@@ -3175,15 +3366,15 @@
   "@updateStartingInstaller": {
     "description": "Update status on Windows - the downloaded installer is starting and the app will close"
   },
-  "updateMacInstallHint": "The disk image is open in Finder. Quit Mornye, then drag Mornye from the disk image to Applications and replace the old copy.",
+  "updateMacInstallHint": "The disk image is open in Finder. Quit Scrap, then drag Scrap from the disk image to Applications and replace the old copy.",
   "@updateMacInstallHint": {
     "description": "Update instructions on macOS after the downloaded disk image opens"
   },
-  "updateQuitApp": "Quit Mornye",
+  "updateQuitApp": "Quit Scrap",
   "@updateQuitApp": {
     "description": "Update button on macOS - quit the app so the new version can replace it"
   },
-  "updateReadyToRestart": "The update is installed. Restart Mornye to use it.",
+  "updateReadyToRestart": "The update is installed. Restart Scrap to use it.",
   "@updateReadyToRestart": {
     "description": "Update status on Linux after the AppImage was replaced"
   },
@@ -3364,7 +3555,7 @@
   "@lyricsLockScreenSubtitle": {
     "description": "Subtitle of the Lyrics on lock screen switch on Android"
   },
-  "lyricsLockScreenSubtitleIos": "Show the line being sung in place of the song title while Mornye is in the background. Cars and watches show it too.",
+  "lyricsLockScreenSubtitleIos": "Show the line being sung in place of the song title while Scrap is in the background. Cars and watches show it too.",
   "@lyricsLockScreenSubtitleIos": {
     "description": "Subtitle of the Lyrics on lock screen switch on iOS, where it also shows in Control Center. Keep 'Mornye' as is: it is the app name"
   },
@@ -3863,7 +4054,9 @@
   "@storeRemoveRepoMessage": {
     "description": "Confirmation message before removing an extension repository",
     "placeholders": {
-      "name": {"type": "String"}
+      "name": {
+        "type": "String"
+      }
     }
   },
   "storeRepoAlreadyAdded": "This repository is already added",
@@ -3916,8 +4109,12 @@
   "@storeRepositoryChanged": {
     "description": "Snackbar after moving an installed extension to another repository",
     "placeholders": {
-      "name": {"type": "String"},
-      "repository": {"type": "String"}
+      "name": {
+        "type": "String"
+      },
+      "repository": {
+        "type": "String"
+      }
     }
   },
   "storeRepoDialogTitle": "Extension Repository",
@@ -4940,9 +5137,15 @@
   "@librarySourceScanCount": {
     "description": "Live progress for one library folder scan",
     "placeholders": {
-      "scanned": {"type": "int"},
-      "total": {"type": "int"},
-      "progress": {"type": "String"}
+      "scanned": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "progress": {
+        "type": "String"
+      }
     }
   },
   "libraryExternalStorage": "External storage",
@@ -4953,7 +5156,7 @@
   "@libraryRemoveFolder": {
     "description": "Action to remove one indexed library source"
   },
-  "libraryRemoveFolderMessage": "Remove this folder and its indexed tracks from Mornye? Audio files on the storage will not be deleted.",
+  "libraryRemoveFolderMessage": "Remove this folder and its indexed tracks from Scrap? Audio files on the storage will not be deleted.",
   "@libraryRemoveFolderMessage": {
     "description": "Confirmation shown before removing a library source"
   },
@@ -5234,7 +5437,7 @@
   "@libraryStorageAccessRequired": {
     "description": "Dialog title for storage permission"
   },
-  "libraryStorageAccessMessage": "Mornye needs storage access to scan your music library. Please grant permission in settings.",
+  "libraryStorageAccessMessage": "Scrap needs storage access to scan your music library. Please grant permission in settings.",
   "@libraryStorageAccessMessage": {
     "description": "Dialog message for storage permission"
   },
@@ -5513,7 +5716,7 @@
       }
     }
   },
-  "tutorialWelcomeTitle": "Welcome to Mornye!",
+  "tutorialWelcomeTitle": "Welcome to Scrap!",
   "@tutorialWelcomeTitle": {
     "description": "Tutorial welcome page title"
   },
@@ -5691,8 +5894,12 @@
   "cacheRepairArtworkResult": "Artwork restored in {downloads, plural, =1{1 download} other{{downloads} downloads}} and {entries, plural, =1{1 playlist entry} other{{entries} playlist entries}}.",
   "@cacheRepairArtworkResult": {
     "placeholders": {
-      "downloads": {"type": "int"},
-      "entries": {"type": "int"}
+      "downloads": {
+        "type": "int"
+      },
+      "entries": {
+        "type": "int"
+      }
     }
   },
   "cacheAppDirectory": "App cache directory",
@@ -5927,7 +6134,7 @@
   "@playbackOffWhileExclusiveOutput": {
     "description": "Playback setting subtitle line: why AutoMix is greyed out while desktop exclusive output is on"
   },
-  "playbackNotUsedByMornyeStyle": "Not used by the Mornye style.",
+  "playbackNotUsedByMornyeStyle": "Not used by the Scrap style.",
   "@playbackNotUsedByMornyeStyle": {
     "description": "Playback setting subtitle line: why a Material-only player option is greyed out in the Mornye style"
   },
@@ -6152,8 +6359,12 @@
   "@trackReEnrichReviewSubtitle": {
     "description": "Summary shown above proposed batch metadata changes",
     "placeholders": {
-      "changeCount": {"type": "int"},
-      "trackCount": {"type": "int"}
+      "changeCount": {
+        "type": "int"
+      },
+      "trackCount": {
+        "type": "int"
+      }
     }
   },
   "trackReEnrichNoChanges": "No metadata changes were found for the selected tracks.",
@@ -6168,8 +6379,12 @@
   "@trackReEnrichReviewSelected": {
     "description": "Summary above the changes of one song in the re-enrich review, where each change has its own switch",
     "placeholders": {
-      "selected": {"type": "int"},
-      "total": {"type": "int"}
+      "selected": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "trackReEnrichAlreadyMatches": "This result matches the song's current metadata, so there is nothing to change.",
@@ -6216,8 +6431,12 @@
   "@trackReEnrichUndoAllDone": {
     "description": "Result after undoing the re-enrich of several songs",
     "placeholders": {
-      "count": {"type": "int"},
-      "total": {"type": "int"}
+      "count": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
     }
   },
   "trackReEnrichUndoCoverKept": "The cover re-enrich added stays, because a cover cannot be removed from a song that had none.",
@@ -6240,7 +6459,9 @@
   "@reEnrichShowOtherResults": {
     "description": "Row that unfolds the online results that do not fit the song well",
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "reEnrichMatchExact": "Same ISRC",
@@ -7114,7 +7335,7 @@
   "@safMigrationTitle": {
     "description": "Title of SAF migration dialog"
   },
-  "safMigrationMessage1": "Mornye now uses Android Storage Access Framework (SAF) for downloads. This fixes \"permission denied\" errors on Android 10+.",
+  "safMigrationMessage1": "Scrap now uses Android Storage Access Framework (SAF) for downloads. This fixes \"permission denied\" errors on Android 10+.",
   "@safMigrationMessage1": {
     "description": "First paragraph of SAF migration dialog"
   },
@@ -7194,7 +7415,7 @@
   "@backupRestoreFailed": {
     "description": "Snackbar when restore fails"
   },
-  "backupInvalidFile": "This file is not a valid Mornye backup",
+  "backupInvalidFile": "This file is not a valid Scrap backup",
   "@backupInvalidFile": {
     "description": "Snackbar when the chosen file is not a valid backup"
   },
@@ -7388,9 +7609,9 @@
     "description": "Subtitle shown in the download location picker sheet"
   },
   "storageAutomaticFolder": "Automatic folder",
-  "storageAutomaticDownloadFolder": "Uses Download/Mornye when writable, otherwise app storage",
+  "storageAutomaticDownloadFolder": "Uses Download/Scrap when writable, otherwise app storage",
   "storageSafRecommended": "Choose folder (Recommended)",
-  "storageDownloadFolderHint": "In the Android folder picker, open Download and select Mornye. If it does not exist, create it using New folder, then tap Use this folder to grant access.",
+  "storageDownloadFolderHint": "In the Android folder picker, open Download and select Scrap. If it does not exist, create it using New folder, then tap Use this folder to grant access.",
   "downloadFolderAccessLostTitle": "Download folder access lost",
   "@downloadFolderAccessLostTitle": {
     "description": "Title of the warning banner shown in Files settings when the saved SAF folder grant is no longer valid"
@@ -8811,7 +9032,7 @@
       }
     }
   },
-  "notifDownloadingUpdate": "Downloading Mornye v{version}",
+  "notifDownloadingUpdate": "Downloading Scrap v{version}",
   "@notifDownloadingUpdate": {
     "description": "Notification title while downloading an app update",
     "placeholders": {
@@ -8839,7 +9060,7 @@
   "@notifUpdateReady": {
     "description": "Notification title when app update download is complete"
   },
-  "notifUpdateReadyBody": "Mornye v{version} downloaded. Tap to install.",
+  "notifUpdateReadyBody": "Scrap v{version} downloaded. Tap to install.",
   "@notifUpdateReadyBody": {
     "description": "Notification body when app update is ready to install",
     "placeholders": {
@@ -9440,8 +9661,8 @@
     "description": "Why a feed could not be read: it is larger than the app reads"
   },
   "podcastFeedErrorNotAFeed": "This link doesn't lead to a podcast feed.",
-  "podcastNoPublicFeed": "Mornye couldn't find a public RSS feed for this show. You can open the show's website to listen.",
-  "podcastEpisodeNotFound": "Mornye couldn't match this episode to a single entry in the public RSS feed. You can listen on the episode page.",
+  "podcastNoPublicFeed": "Scrap couldn't find a public RSS feed for this show. You can open the show's website to listen.",
+  "podcastEpisodeNotFound": "Scrap couldn't match this episode to a single entry in the public RSS feed. You can listen on the episode page.",
   "@podcastFeedErrorNotAFeed": {
     "description": "Why a feed could not be read: the page is not a feed"
   },
@@ -10262,7 +10483,7 @@
   "@extensionCustomUrlHandlingSubtitle": {
     "description": "Extension detail subtitle for custom URL handling"
   },
-  "extensionCustomUrlHandlingShareHint": "Share links from these sites to Mornye and this extension will handle them.",
+  "extensionCustomUrlHandlingShareHint": "Share links from these sites to Scrap and this extension will handle them.",
   "@extensionCustomUrlHandlingShareHint": {
     "description": "Extension detail hint explaining share-to-app URL handling"
   },
@@ -10492,7 +10713,7 @@
   "@libraryBuiltInPreviewPlayer": {
     "description": "Setting option to use the built-in preview player"
   },
-  "libraryBuiltInPreviewPlayerSubtitle": "Play your music right inside Mornye",
+  "libraryBuiltInPreviewPlayerSubtitle": "Play your music right inside Scrap",
   "@libraryBuiltInPreviewPlayerSubtitle": {
     "description": "Subtitle for built-in preview player option"
   },
@@ -10511,9 +10732,21 @@
   "nowPlayingUpNext": "Up next",
   "nowPlayingAudioOutput": "Audio Output",
   "nowPlayingWrittenBy": "Written by: {writers}",
-  "@nowPlayingWrittenBy": {"placeholders": {"writers": {"type": "String"}}},
+  "@nowPlayingWrittenBy": {
+    "placeholders": {
+      "writers": {
+        "type": "String"
+      }
+    }
+  },
   "nowPlayingLyricsProvider": "Lyrics: {provider}",
-  "@nowPlayingLyricsProvider": {"placeholders": {"provider": {"type": "String"}}},
+  "@nowPlayingLyricsProvider": {
+    "placeholders": {
+      "provider": {
+        "type": "String"
+      }
+    }
+  },
   "concertGetTickets": "Get Tickets",
   "concertSetList": "Concert Set List",
   "filenameFormatInvalid": "Enter a filename using the tags below, spelled exactly as shown.",
@@ -11502,7 +11735,7 @@
       }
     }
   },
-  "linkDeviceMoveRefused": "{name} doesn't allow this. It can be allowed in Mornye Link on {name}.",
+  "linkDeviceMoveRefused": "{name} doesn't allow this. It can be allowed in Scrap Link on {name}.",
   "@linkDeviceMoveRefused": {
     "description": "Mornye Link: message when the device playback was moving to does not let it",
     "placeholders": {
@@ -11511,7 +11744,7 @@
       }
     }
   },
-  "linkDeviceMoveSourceRefused": "{name} doesn't let its music move. It can be allowed in Mornye Link on {name}.",
+  "linkDeviceMoveSourceRefused": "{name} doesn't let its music move. It can be allowed in Scrap Link on {name}.",
   "@linkDeviceMoveSourceRefused": {
     "description": "Mornye Link: message when the device that plays does not let its music move; name is that device",
     "placeholders": {
@@ -11623,7 +11856,7 @@
       }
     }
   },
-  "linkPlayTogetherNeedsUpdate": "Update Mornye on {name} to play together",
+  "linkPlayTogetherNeedsUpdate": "Update Scrap on {name} to play together",
   "@linkPlayTogetherNeedsUpdate": {
     "description": "Mornye Link: the paired desktop runs a version without Play together",
     "placeholders": {
@@ -11706,7 +11939,7 @@
       }
     }
   },
-  "linkRefusedPlayer": "{name} does not allow this device to control its player. You can allow it in Mornye Link on {name}.",
+  "linkRefusedPlayer": "{name} does not allow this device to control its player. You can allow it in Scrap Link on {name}.",
   "@linkRefusedPlayer": {
     "description": "Mornye Link: the other device's owner has not allowed player control for this device",
     "placeholders": {
@@ -11715,7 +11948,7 @@
       }
     }
   },
-  "linkRefusedCatalog": "{name} does not allow this device to browse its Library. You can allow it in Mornye Link on {name}.",
+  "linkRefusedCatalog": "{name} does not allow this device to browse its Library. You can allow it in Scrap Link on {name}.",
   "@linkRefusedCatalog": {
     "description": "Mornye Link: the other device's owner has not allowed browsing its Library",
     "placeholders": {
@@ -11724,7 +11957,7 @@
       }
     }
   },
-  "linkRefusedStream": "{name} does not allow this device to play its songs. You can allow it in Mornye Link on {name}.",
+  "linkRefusedStream": "{name} does not allow this device to play its songs. You can allow it in Scrap Link on {name}.",
   "@linkRefusedStream": {
     "description": "Mornye Link: the other device's owner has not allowed playing its songs",
     "placeholders": {
@@ -11733,7 +11966,7 @@
       }
     }
   },
-  "linkRefusedTransfers": "{name} does not allow this device to copy songs. You can allow it in Mornye Link on {name}.",
+  "linkRefusedTransfers": "{name} does not allow this device to copy songs. You can allow it in Scrap Link on {name}.",
   "@linkRefusedTransfers": {
     "description": "Mornye Link: the other device's owner has not allowed copying songs between the devices",
     "placeholders": {
@@ -11742,7 +11975,7 @@
       }
     }
   },
-  "linkRefusedCollections": "{name} does not allow this device to sync playlists, Loved songs and history. You can allow it in Mornye Link on {name}.",
+  "linkRefusedCollections": "{name} does not allow this device to sync playlists, Loved songs and history. You can allow it in Scrap Link on {name}.",
   "@linkRefusedCollections": {
     "description": "Mornye Link: the other device's owner has not allowed syncing playlists, Loved songs and history",
     "placeholders": {
@@ -11751,7 +11984,7 @@
       }
     }
   },
-  "linkRefusedSettings": "{name} does not allow this device to sync settings. You can allow it in Mornye Link on {name}.",
+  "linkRefusedSettings": "{name} does not allow this device to sync settings. You can allow it in Scrap Link on {name}.",
   "@linkRefusedSettings": {
     "description": "Mornye Link: the other device's owner has not allowed syncing the profile and settings",
     "placeholders": {
@@ -11760,7 +11993,7 @@
       }
     }
   },
-  "linkRefusedFiles": "{name} does not allow this device to change or delete its files. You can allow it in Mornye Link on {name}.",
+  "linkRefusedFiles": "{name} does not allow this device to change or delete its files. You can allow it in Scrap Link on {name}.",
   "@linkRefusedFiles": {
     "description": "Mornye Link: the other device's owner has not allowed changing or deleting its files",
     "placeholders": {
@@ -11769,7 +12002,7 @@
       }
     }
   },
-  "linkRefusedOther": "{name} does not allow this device to do that. You can allow it in Mornye Link on {name}.",
+  "linkRefusedOther": "{name} does not allow this device to do that. You can allow it in Scrap Link on {name}.",
   "@linkRefusedOther": {
     "description": "Mornye Link: the other device's owner has not allowed this request",
     "placeholders": {
@@ -11778,7 +12011,7 @@
       }
     }
   },
-  "linkRefusedHereTransfers": "This device does not allow {name} to copy songs here. You can allow it in Mornye Link, on the page of {name}.",
+  "linkRefusedHereTransfers": "This device does not allow {name} to copy songs here. You can allow it in Scrap Link, on the page of {name}.",
   "@linkRefusedHereTransfers": {
     "description": "Mornye Link on a computer: a phone could not send its song because this computer's own setting for that phone refused it; name is the phone",
     "placeholders": {
@@ -11787,7 +12020,7 @@
       }
     }
   },
-  "linkRefusedHereOther": "This device does not allow {name} to do that. You can allow it in Mornye Link, on the page of {name}.",
+  "linkRefusedHereOther": "This device does not allow {name} to do that. You can allow it in Scrap Link, on the page of {name}.",
   "@linkRefusedHereOther": {
     "description": "Mornye Link on a computer: this computer's own setting for a phone refused what the phone was sending; name is the phone",
     "placeholders": {
@@ -12429,11 +12662,11 @@
   "@extensionVerificationHelpTitleWaiting": {
     "description": "Dialog title when verification is taking longer than expected"
   },
-  "extensionVerificationHelpMessageManual": "Mornye could not open the browser automatically. Open this link in your browser, or copy it manually.",
+  "extensionVerificationHelpMessageManual": "Scrap could not open the browser automatically. Open this link in your browser, or copy it manually.",
   "@extensionVerificationHelpMessageManual": {
     "description": "Dialog message when automatic browser launch for verification fails"
   },
-  "extensionVerificationHelpMessageWaiting": "If the browser did not open, or verification finished but did not return to Mornye, open this link again or copy it manually.",
+  "extensionVerificationHelpMessageWaiting": "If the browser did not open, or verification finished but did not return to Scrap, open this link again or copy it manually.",
   "@extensionVerificationHelpMessageWaiting": {
     "description": "Dialog message when verification may need manual browser help"
   },
@@ -12778,7 +13011,7 @@
   "@motionArtworkHint": {
     "description": "One-line subtitle of the Animated artwork switch on a phone"
   },
-  "gaplessPlaybackDescription":"Start the next song the moment one ends, without silence between them. AutoMix replaces it while on.",
+  "gaplessPlaybackDescription": "Start the next song the moment one ends, without silence between them. AutoMix replaces it while on.",
   "@gaplessPlaybackDescription": {
     "description": "Subtitle of the Gapless playback switch"
   },
@@ -12830,7 +13063,7 @@
   "@playerCoverStyleFullScreen": {
     "description": "Cover art style: artwork fills the top of the player"
   },
-  "playerCoverStyleFullScreenDescription": "Artwork fills the top of the player and fades into a blur. Motion artwork is always full screen in Mornye",
+  "playerCoverStyleFullScreenDescription": "Artwork fills the top of the player and fades into a blur. Motion artwork is always full screen in Scrap",
   "@playerCoverStyleFullScreenDescription": {
     "description": "Subtitle of the full screen cover art style"
   },
@@ -13549,7 +13782,11 @@
   "homeFromSource": "From {source}",
   "@homeFromSource": {
     "description": "Top Picks page: header of the shelf of playlists and albums from the Home feed extension, named by its display name",
-    "placeholders": {"source": {"type": "String"}}
+    "placeholders": {
+      "source": {
+        "type": "String"
+      }
+    }
   },
   "homeRecommendedFromLibrary": "Based on your Library",
   "@homeRecommendedFromLibrary": {
@@ -14448,19 +14685,51 @@
   "listeningStatsDescription": "Stored only on this device, starting now. Records the built-in player only; pauses, buffering and seeking add no listening time. A play counts after 30 seconds.",
   "listeningStatsEmpty": "Play music with the built-in player to start your listening recap. Earlier listening cannot be recovered.",
   "listeningStatsRecordingOff": "Record listening is off, so nothing you play is added here. Turn it on above to start your listening recap.",
-  "@listeningStatsRecordingOff": {"description": "Listening statistics period with no listening while Record listening is off"},
+  "@listeningStatsRecordingOff": {
+    "description": "Listening statistics period with no listening while Record listening is off"
+  },
   "lyricsEditNotPlaying": "This song is no longer playing, so Set time and playback are off until it plays again.",
-  "@lyricsEditNotPlaying": {"description": "Lyrics editor note after the player moved to another song"},
+  "@lyricsEditNotPlaying": {
+    "description": "Lyrics editor note after the player moved to another song"
+  },
   "lyricsTranslationEditNotPlaying": "This song is no longer playing, so the translation can't be saved until it plays again.",
-  "@lyricsTranslationEditNotPlaying": {"description": "Translation editor note: Save is off after the player moved to another song"},
+  "@lyricsTranslationEditNotPlaying": {
+    "description": "Translation editor note: Save is off after the player moved to another song"
+  },
   "listeningRewindRecordingOff": "Not enough listening in this period yet, and Record listening is off, so nothing new is added. Turn it on in Listening statistics.",
-  "@listeningRewindRecordingOff": {"description": "Empty Rewind while Record listening is off"},
+  "@listeningRewindRecordingOff": {
+    "description": "Empty Rewind while Record listening is off"
+  },
   "listeningStatsDays": "{days} days",
-  "@listeningStatsDays": { "placeholders": { "days": { "type": "int" } } },
+  "@listeningStatsDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "listeningStatsMinutes": "{minutes} min",
-  "@listeningStatsMinutes": { "placeholders": { "minutes": { "type": "int" } } },
+  "@listeningStatsMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "listeningStatsTotals": "{plays, plural, =1{1 play} other{{plays} plays}} · {tracks, plural, =1{1 track} other{{tracks} tracks}} · {days, plural, =1{1 active day} other{{days} active days}}",
-  "@listeningStatsTotals": { "placeholders": { "plays": { "type": "int" }, "tracks": { "type": "int" }, "days": { "type": "int" } } },
+  "@listeningStatsTotals": {
+    "placeholders": {
+      "plays": {
+        "type": "int"
+      },
+      "tracks": {
+        "type": "int"
+      },
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "listeningStatsPreviousYear": "Previous year",
   "listeningStatsNextYear": "Next year",
   "listeningStatsActivity": "Recent listening days · minutes",
@@ -14475,51 +14744,144 @@
   "listeningRewindDescription": "Relive the highlights of your recent weeks and months",
   "listeningRewindChoosePeriod": "Choose a period",
   "listeningRewindLastWeeks": "Last {weeks} weeks",
-  "@listeningRewindLastWeeks": { "placeholders": { "weeks": { "type": "int" } } },
+  "@listeningRewindLastWeeks": {
+    "placeholders": {
+      "weeks": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindLastMonths": "Last {months} months",
-  "@listeningRewindLastMonths": { "placeholders": { "months": { "type": "int" } } },
+  "@listeningRewindLastMonths": {
+    "placeholders": {
+      "months": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindThisYear": "{year} so far",
-  "@listeningRewindThisYear": { "placeholders": { "year": { "type": "int" } } },
+  "@listeningRewindThisYear": {
+    "placeholders": {
+      "year": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindIntroTitle": "Your Rewind",
   "listeningRewindIntroBody": "A look back at what you played from {start} to {end}.",
-  "@listeningRewindIntroBody": { "placeholders": { "start": { "type": "String" }, "end": { "type": "String" } } },
+  "@listeningRewindIntroBody": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
   "listeningRewindMinutesTitle": "You listened for",
   "listeningRewindMinutesUnit": "{minutes, plural, =1{minute} other{minutes}}",
-  "@listeningRewindMinutesUnit": { "placeholders": { "minutes": { "type": "int" } } },
+  "@listeningRewindMinutesUnit": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindHours": "{hours, plural, =1{That's about 1 hour of music} other{That's about {hours} hours of music}}",
-  "@listeningRewindHours": { "placeholders": { "hours": { "type": "int" } } },
+  "@listeningRewindHours": {
+    "placeholders": {
+      "hours": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindMore": "{percent}% more than the period before",
-  "@listeningRewindMore": { "placeholders": { "percent": { "type": "int" } } },
+  "@listeningRewindMore": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindLess": "{percent}% less than the period before",
-  "@listeningRewindLess": { "placeholders": { "percent": { "type": "int" } } },
+  "@listeningRewindLess": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindSame": "About the same as the period before",
   "listeningRewindTopArtistTitle": "Your top artist",
   "listeningRewindArtistShare": "{percent}% of your listening time",
-  "@listeningRewindArtistShare": { "placeholders": { "percent": { "type": "int" } } },
+  "@listeningRewindArtistShare": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindArtistsTitle": "Artists on rotation",
   "listeningRewindTopTrackTitle": "Your top song",
   "listeningRewindPlays": "{plays, plural, =1{1 play} other{{plays} plays}}",
-  "@listeningRewindPlays": { "placeholders": { "plays": { "type": "int" } } },
+  "@listeningRewindPlays": {
+    "placeholders": {
+      "plays": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindTracksTitle": "Songs on repeat",
   "listeningRewindTopAlbumTitle": "The album you kept coming back to",
   "listeningRewindNewArtistsTitle": "New discoveries",
   "listeningRewindNewArtistsBody": "{count, plural, =1{You found 1 new artist} other{You found {count} new artists}}",
-  "@listeningRewindNewArtistsBody": { "placeholders": { "count": { "type": "int" } } },
+  "@listeningRewindNewArtistsBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindRhythmTitle": "Your listening rhythm",
   "listeningRewindPeakDay": "Biggest day",
   "listeningRewindFavoriteDay": "Favorite day",
   "listeningRewindStreak": "Longest streak",
   "listeningRewindStreakDays": "{days, plural, =1{1 day} other{{days} days in a row}}",
-  "@listeningRewindStreakDays": { "placeholders": { "days": { "type": "int" } } },
+  "@listeningRewindStreakDays": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindReplayTitle": "Couldn't stop playing",
   "listeningRewindReplayBody": "You played it {plays} times on {date}",
-  "@listeningRewindReplayBody": { "placeholders": { "plays": { "type": "int" }, "date": { "type": "String" } } },
+  "@listeningRewindReplayBody": {
+    "placeholders": {
+      "plays": {
+        "type": "int"
+      },
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "listeningRewindOutroTitle": "That's your Rewind",
   "listeningRewindOutroBody": "Keep listening. Your next Rewind is already taking shape.",
   "listeningRewindEmpty": "Not enough listening in this period yet. Play some music with the built-in player and come back later.",
   "listeningRewindLoadError": "Could not load your Rewind",
   "listeningRewindSlide": "Slide {index} of {count}",
-  "@listeningRewindSlide": { "placeholders": { "index": { "type": "int" }, "count": { "type": "int" } } },
+  "@listeningRewindSlide": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindShare": "Share",
   "listeningRewindShareCard": "Share summary card",
   "listeningRewindShareSlide": "Share this slide",
@@ -14528,7 +14890,13 @@
   "listeningRewindPrevious": "Previous",
   "listeningRewindMonthlyReady": "Your last 4 weeks are ready to replay",
   "listeningRewindYearTitle": "Your {year} in Music",
-  "@listeningRewindYearTitle": { "placeholders": { "year": { "type": "String" } } },
+  "@listeningRewindYearTitle": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "listeningRewindYearEyebrow": "Year-end Rewind",
   "listeningRewindYearBanner": "Your top artists, songs and moments of the year",
   "listeningRewindYearIntroBody": "Everything you played this year, from your first song to your biggest month.",
@@ -14538,20 +14906,50 @@
   "listeningRewindAlbumsLabel": "Albums",
   "listeningRewindDaysLabel": "Days with music",
   "listeningRewindDaysShare": "Music on {percent}% of your days",
-  "@listeningRewindDaysShare": { "placeholders": { "percent": { "type": "int" } } },
+  "@listeningRewindDaysShare": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindMonthsTitle": "Month by month",
   "listeningRewindBiggestMonthLabel": "Biggest month",
   "listeningRewindBiggestMonth": "Your biggest month was {month}",
-  "@listeningRewindBiggestMonth": { "placeholders": { "month": { "type": "String" } } },
+  "@listeningRewindBiggestMonth": {
+    "placeholders": {
+      "month": {
+        "type": "String"
+      }
+    }
+  },
   "listeningRewindMonthlyArtistsTitle": "Artist of the month",
   "listeningRewindLoyalTitle": "Always by your side",
   "listeningRewindLoyalBody": "{days, plural, =1{With you on 1 day} other{With you on {days} different days}}",
-  "@listeningRewindLoyalBody": { "placeholders": { "days": { "type": "int" } } },
+  "@listeningRewindLoyalBody": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
   "listeningRewindFirstSongTitle": "Where your year began",
   "listeningRewindFirstSongBody": "Your most-played song on your first listening day, {date}",
-  "@listeningRewindFirstSongBody": { "placeholders": { "date": { "type": "String" } } },
+  "@listeningRewindFirstSongBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
   "listeningRewindYearOutroTitle": "That was your {year}",
-  "@listeningRewindYearOutroTitle": { "placeholders": { "year": { "type": "String" } } },
+  "@listeningRewindYearOutroTitle": {
+    "placeholders": {
+      "year": {
+        "type": "String"
+      }
+    }
+  },
   "listeningRewindYearOutroBody": "Here's to another year of great music.",
   "weeklyReleases": "New releases",
   "weeklyReleasesDescription": "Recent albums and singles from your favorite artists, supplied by installed metadata extensions.",
@@ -14644,14 +15042,18 @@
   "@snackbarPlaybackFormatUnsupported": {
     "description": "Shown when the player cannot decode a song and stops on it. format is a file format name such as APE or WavPack.",
     "placeholders": {
-      "format": {"type": "String"}
+      "format": {
+        "type": "String"
+      }
     }
   },
   "snackbarPlaybackFormatUnsupportedSkipped": "This format can't be played on this device: {format}. Playing the next song.",
   "@snackbarPlaybackFormatUnsupportedSkipped": {
     "description": "Shown when the player cannot decode a song and continues with the next one in the queue. format is a file format name such as APE or WavPack.",
     "placeholders": {
-      "format": {"type": "String"}
+      "format": {
+        "type": "String"
+      }
     }
   },
   "playbackPauseOnMuteDescription": "Pause at zero media volume and resume when raised. Manual pauses stay paused. Standard audio output only.",
@@ -14693,7 +15095,7 @@
   "@playbackStopWhenCleared": {
     "description": "Android switch in Settings > Playback > Automatic playback: swiping the app away in the recent apps screen stops playback"
   },
-  "playbackStopWhenClearedDescription": "Clearing Mornye from recent apps stops playback and removes the player notification, whether a song is playing or paused. When off, music keeps playing. Built-in player only.",
+  "playbackStopWhenClearedDescription": "Clearing Scrap from recent apps stops playback and removes the player notification, whether a song is playing or paused. When off, music keeps playing. Built-in player only.",
   "@playbackStopWhenClearedDescription": {
     "description": "Description of the Stop when cleared from recent apps switch; 'recent apps' is Android's app switcher"
   },
@@ -14782,7 +15184,7 @@
   "equalizerPresetName": "Preset name",
   "equalizerImport": "Import preset",
   "equalizerExport": "Share preset",
-  "equalizerImportInvalid": "Choose a Mornye equalizer preset (JSON) or a filter list (text), up to 64 KB.",
+  "equalizerImportInvalid": "Choose a Scrap equalizer preset (JSON) or a filter list (text), up to 64 KB.",
   "equalizerSaved": "Preset saved",
   "equalizerResetTitle": "Reset equalizer?",
   "equalizerResetDescription": "Restore a flat curve, default tone and dynamics settings. Saved presets are kept.",
@@ -14994,7 +15396,7 @@
   "audioInfoLocationLocal": "Device storage",
   "audioInfoLocationShared": "Shared folder",
   "audioInfoLocationNetwork": "Network storage",
-  "audioInfoLocationLink": "{device} via Mornye Link",
+  "audioInfoLocationLink": "{device} via Scrap Link",
   "@audioInfoLocationLink": {
     "description": "Audio info location of a song played from a paired computer or phone over Mornye Link; device is that device's name",
     "placeholders": {
@@ -15031,7 +15433,7 @@
   "audioInfoOff": "Off",
   "audioInfoBypassed": "Bypassed by direct output",
   "audioInfoPlayer": "Player",
-  "audioInfoPlayerValue": "Mornye built-in player",
+  "audioInfoPlayerValue": "Scrap built-in player",
   "audioInfoSignalPath": "Signal path",
   "audioInfoPathSystem": "System mixer",
   "audioInfoPathDirect": "Direct USB, bypasses the system mixer",
@@ -15081,7 +15483,7 @@
   },
   "audioInfoAndroidNotReported": "Not reported by Android",
   "audioInfoBluetoothUnavailable": "Unavailable to this app",
-  "audioInfoBluetoothUnavailableHint": "Android may show the active codec in Bluetooth settings without making it available to Mornye. This is separate from the song's file format.",
+  "audioInfoBluetoothUnavailableHint": "Android may show the active codec in Bluetooth settings without making it available to Scrap. This is separate from the song's file format.",
   "audioAnalysisFileBitrate": "Average file bitrate",
   "audioAnalysisFileBitrateHint": "Includes tags and container overhead. It can differ from the audio stream bitrate and is not the Bluetooth bitrate.",
   "audioCompareAction": "Compare with another file",
@@ -15331,7 +15733,7 @@
   "@lyricsLockScreenShort": {
     "description": "Short Android phone description under Lyrics on lock screen: the line being sung takes the song title's place, and cars and watches show it too"
   },
-  "lyricsLockScreenShortIos": "Replaces the song title while Mornye is in the background",
+  "lyricsLockScreenShortIos": "Replaces the song title while Scrap is in the background",
   "@lyricsLockScreenShortIos": {
     "description": "Short iPhone description under Lyrics on lock screen: the line being sung takes the song title's place while the app runs in the background"
   },
@@ -15465,8 +15867,12 @@
   "@desktopShortcutTooltip": {
     "description": "Desktop tooltip that names an action and its keyboard shortcut, for example 'Next track (Ctrl+Right)'",
     "placeholders": {
-      "action": {"type": "String"},
-      "shortcut": {"type": "String"}
+      "action": {
+        "type": "String"
+      },
+      "shortcut": {
+        "type": "String"
+      }
     }
   },
   "desktopPlayerIdle": "Not playing",
@@ -15481,14 +15887,18 @@
   "@desktopTableSortedAscending": {
     "description": "Screen reader label of a song table column header that sorts the table A to Z",
     "placeholders": {
-      "column": {"type": "String"}
+      "column": {
+        "type": "String"
+      }
     }
   },
   "desktopTableSortedDescending": "{column}, sorted descending",
   "@desktopTableSortedDescending": {
     "description": "Screen reader label of a song table column header that sorts the table Z to A",
     "placeholders": {
-      "column": {"type": "String"}
+      "column": {
+        "type": "String"
+      }
     }
   },
   "desktopMenuOpen": "Open",
@@ -15507,7 +15917,9 @@
   "@desktopDropImported": {
     "description": "Snackbar after dropping music onto the desktop window; the folders are scanned into the library",
     "placeholders": {
-      "count": {"type": "int"}
+      "count": {
+        "type": "int"
+      }
     }
   },
   "desktopDropNothingToImport": "Drop music files or folders to add them to your library",
@@ -15527,15 +15939,25 @@
   "desktopMenuView": "View",
   "desktopWindowMode": "Window mode",
   "desktopCloseBehavior": "When closing the window",
-  "@desktopCloseBehavior": {"description": "Desktop setting for the window close button"},
-  "desktopCloseHint": "Use the tray or menu bar icon to reopen Mornye or quit.",
-  "@desktopCloseHint": {"description": "Where to find the app when it stays in the background"},
+  "@desktopCloseBehavior": {
+    "description": "Desktop setting for the window close button"
+  },
+  "desktopCloseHint": "Use the tray or menu bar icon to reopen Scrap or quit.",
+  "@desktopCloseHint": {
+    "description": "Where to find the app when it stays in the background"
+  },
   "desktopCloseWhileActive": "Keep playing or downloading",
-  "@desktopCloseWhileActive": {"description": "Stay in the background only if playback or downloads are active when the window closes"},
+  "@desktopCloseWhileActive": {
+    "description": "Stay in the background only if playback or downloads are active when the window closes"
+  },
   "desktopCloseAlways": "Always run in background",
-  "@desktopCloseAlways": {"description": "Closing the window always keeps the app running"},
-  "desktopShowMornye": "Show Mornye",
-  "@desktopShowMornye": {"description": "Restore the main window from the tray or menu bar"},
+  "@desktopCloseAlways": {
+    "description": "Closing the window always keeps the app running"
+  },
+  "desktopShowMornye": "Show Scrap",
+  "@desktopShowMornye": {
+    "description": "Restore the main window from the tray or menu bar"
+  },
   "desktopWindowed": "Windowed",
   "desktopWindowFullscreen": "Full screen",
   "desktopWindowBorderless": "Borderless",
@@ -15580,7 +16002,7 @@
   "@desktopDownloadsCancel": {
     "description": "Tooltip of the button that cancels one download in the desktop downloads popover"
   },
-  "linkDesktopSettingsTitle": "Mornye on your phone",
+  "linkDesktopSettingsTitle": "Scrap on your phone",
   "@linkDesktopSettingsTitle": {
     "description": "Desktop Settings page that shares this computer's library with the Mornye phone app over the local network"
   },
@@ -15588,7 +16010,7 @@
   "@linkDesktopSettingsSubtitle": {
     "description": "Subtitle of the Mornye on your phone entry in desktop Settings"
   },
-  "linkDesktopEnableTitle": "Share with Mornye on your phone",
+  "linkDesktopEnableTitle": "Share with Scrap on your phone",
   "@linkDesktopEnableTitle": {
     "description": "Switch that turns on the local server phones connect to"
   },
@@ -15618,7 +16040,7 @@
       }
     }
   },
-  "linkDesktopFirewallHint": "Your computer may ask whether Mornye can accept incoming network connections. Allow it so your phone can connect.",
+  "linkDesktopFirewallHint": "Your computer may ask whether Scrap can accept incoming network connections. Allow it so your phone can connect.",
   "@linkDesktopFirewallHint": {
     "description": "Hint shown while the phone link server is on, about the operating system firewall prompt"
   },
@@ -15722,7 +16144,7 @@
   "@linkPermissionsLimited": {
     "description": "Mornye Link: added to a paired device's row when some of its permissions are off"
   },
-  "linkPermissionsSubsonicOnly": "A Subsonic app reaches only the music here. Controlling the player, copying songs and sync stay with the Mornye app.",
+  "linkPermissionsSubsonicOnly": "A Subsonic app reaches only the music here. Controlling the player, copying songs and sync stay with the Scrap app.",
   "@linkPermissionsSubsonicOnly": {
     "description": "Mornye Link: note on a Subsonic app key's page"
   },
@@ -15844,7 +16266,7 @@
   "@linkComputerPermissionsSubtitle": {
     "description": "Mornye Link on a phone: under the row that opens what a paired computer may do on this phone"
   },
-  "linkComputerPermissionsIntro": "What {name} may do on this phone. A change applies at once, also while it is connected. The switches on the Mornye Link page still apply.",
+  "linkComputerPermissionsIntro": "What {name} may do on this phone. A change applies at once, also while it is connected. The switches on the Scrap Link page still apply.",
   "@linkComputerPermissionsIntro": {
     "description": "Mornye Link on a phone: note at the top of a paired computer's permissions page; name is the computer",
     "placeholders": {
@@ -16038,7 +16460,7 @@
       }
     }
   },
-  "linkDesktopPairInstructions": "Open Mornye on your phone, choose this computer and enter this code.",
+  "linkDesktopPairInstructions": "Open Scrap on your phone, choose this computer and enter this code.",
   "@linkDesktopPairInstructions": {
     "description": "Instructions in the pairing dialog above the code"
   },
@@ -16051,7 +16473,7 @@
       }
     }
   },
-  "linkDesktopPairScan": "Or tap \"Scan code\" in Mornye Link on the phone you want to pair.",
+  "linkDesktopPairScan": "Or tap \"Scan code\" in Scrap Link on the phone you want to pair.",
   "@linkDesktopPairScan": {
     "description": "Line above the QR code in the pairing dialog. \"Scan code\" is the title of the row on the phone (linkScanCode)"
   },
@@ -16302,13 +16724,13 @@
   },
   "settingsKeyboardShortcutsSubtitle": "Keyboard shortcuts, global hotkeys and Stream Deck",
   "desktopRepeat": "Cycle repeat mode",
-  "desktopLocalKeys": "In Mornye",
+  "desktopLocalKeys": "In Scrap",
   "desktopGlobalKeys": "Global hotkeys",
-  "desktopGlobalHint": "Control playback even when Mornye is minimized. Choose an unused key combination or a function key.",
+  "desktopGlobalHint": "Control playback even when Scrap is minimized. Choose an unused key combination or a function key.",
   "desktopRecordKey": "Press a new shortcut. Press Esc to cancel.",
   "desktopUnassigned": "Unassigned",
   "desktopKeyReserved": "Use a different shortcut. For global hotkeys, include Ctrl, Alt or Command, or use a function key.",
-  "desktopKeyConflict": "Mornye already uses this shortcut. Clear it first or choose another.",
+  "desktopKeyConflict": "Scrap already uses this shortcut. Clear it first or choose another.",
   "desktopKeyUnavailable": "The system could not register this shortcut. Check system settings or try another combination.",
   "desktopPlayerApi": "Local player API",
   "desktopPlayerApiHint": "Let tools on this computer read the current song and control playback using a token.",
@@ -16336,7 +16758,7 @@
   "@desktopShortcutToggleSidebar": {
     "description": "Keyboard Shortcuts row for the shortcut that collapses or expands the desktop sidebar"
   },
-  "linkSettingsTitle": "Mornye on other devices",
+  "linkSettingsTitle": "Scrap on other devices",
   "@linkSettingsTitle": {
     "description": "Phone Settings entry that pairs the phone with Mornye on a computer or on another phone on the local network"
   },
@@ -16348,7 +16770,7 @@
   "@linkPageTitle": {
     "description": "Title of the page listing computers and phones running Mornye that the phone can pair with; kept short for the large title"
   },
-  "linkPageDescription": "Pair with Mornye on a computer or another phone to play its library on this phone and control what it plays. Both devices need to be on the same network.",
+  "linkPageDescription": "Pair with Scrap on a computer or another phone to play its library on this phone and control what it plays. Both devices need to be on the same network.",
   "@linkPageDescription": {
     "description": "Introduction at the top of the page listing computers and phones the phone can pair with"
   },
@@ -16380,7 +16802,7 @@
   "@linkShowComputerSongsTitle": {
     "description": "Switch title: songs from paired computers and phones appear in this phone's Library"
   },
-  "linkShowComputerSongsSubtitle": "Hide songs from paired devices without disconnecting Mornye Link. Songs saved to this phone stay in Library.",
+  "linkShowComputerSongsSubtitle": "Hide songs from paired devices without disconnecting Scrap Link. Songs saved to this phone stay in Library.",
   "@linkShowComputerSongsSubtitle": {
     "description": "Switch subtitle: hiding a paired device's songs preserves the Link connection and songs saved on the phone"
   },
@@ -16444,7 +16866,7 @@
   "@linkNoneFoundTitle": {
     "description": "Row shown when the phone is not searching and found no computer or phone"
   },
-  "linkNoneFound": "Open Mornye on your computer and turn on Share with Mornye on your phone in its settings, or turn on Share with other phones on another phone.",
+  "linkNoneFound": "Open Scrap on your computer and turn on Share with Scrap on your phone in its settings, or turn on Share with other phones on another phone.",
   "@linkNoneFound": {
     "description": "Hint under the search row when nothing was found yet; Share with Mornye on your phone is the name of the desktop setting, Share with other phones the name of the phone setting"
   },
@@ -16460,7 +16882,7 @@
   "@linkManualPort": {
     "description": "Field label for the network port Mornye shares on, on the computer or phone to pair with"
   },
-  "linkManualMessage": "Mornye on the other device shows its address and port where you turn on sharing.",
+  "linkManualMessage": "Scrap on the other device shows its address and port where you turn on sharing.",
   "@linkManualMessage": {
     "description": "Explains where to find the address and port to type"
   },
@@ -16527,7 +16949,7 @@
       }
     }
   },
-  "linkPinNotOpen": "Pairing is not open yet. Start pairing in Mornye on the other device to show a PIN.",
+  "linkPinNotOpen": "Pairing is not open yet. Start pairing in Scrap on the other device to show a PIN.",
   "@linkPinNotOpen": {
     "description": "Note in the PIN dialog when the computer reports that no pairing window is open"
   },
@@ -16883,11 +17305,11 @@
   "@linkErrorCertificate": {
     "description": "Warning shown when the certificate seen during the connection differs from the computer's reported fingerprint"
   },
-  "linkErrorIncompatible": "That device runs a Mornye version that cannot pair with this phone. Update Mornye on both devices.",
+  "linkErrorIncompatible": "That device runs a Scrap version that cannot pair with this phone. Update Scrap on both devices.",
   "@linkErrorIncompatible": {
     "description": "Pairing error when the computer is not a compatible Mornye desktop"
   },
-  "linkErrorHostOutdated": "The other device needs the current version of Mornye to pair. Update it there, then try again.",
+  "linkErrorHostOutdated": "The other device needs the current version of Scrap to pair. Update it there, then try again.",
   "@linkErrorHostOutdated": {
     "description": "Shown when the computer or phone to pair with runs a Mornye version from before the current way of pairing"
   },
@@ -16903,15 +17325,15 @@
   "@linkScanCodeSubtitle": {
     "description": "Subtitle of the Scan code row"
   },
-  "linkScanHint": "Point the camera at the code Mornye shows on the other device",
+  "linkScanHint": "Point the camera at the code Scrap shows on the other device",
   "@linkScanHint": {
     "description": "Text over the camera picture while scanning a pairing code on an iPhone or iPad"
   },
-  "linkScanUnknown": "This is not a pairing code, or it comes from another version of Mornye.",
+  "linkScanUnknown": "This is not a pairing code, or it comes from another version of Scrap.",
   "@linkScanUnknown": {
     "description": "Shown when the scanned QR code is something else"
   },
-  "linkScanPermission": "Mornye may not use the camera. Allow it in the system settings, or pair with the PIN.",
+  "linkScanPermission": "Scrap may not use the camera. Allow it in the system settings, or pair with the PIN.",
   "@linkScanPermission": {
     "description": "Shown when the camera permission was refused"
   },
@@ -16919,7 +17341,7 @@
   "@linkScanFailed": {
     "description": "Shown when the camera or the system's code scanner could not start"
   },
-  "linkErrorUnreachable": "The device could not be reached. Check that Mornye is open on it and that both devices are on the same network.",
+  "linkErrorUnreachable": "The device could not be reached. Check that Scrap is open on it and that both devices are on the same network.",
   "@linkErrorUnreachable": {
     "description": "Pairing error when the computer cannot be reached"
   },
@@ -16939,7 +17361,7 @@
   "@linkLocalNetworkTitle": {
     "description": "Title of the notice shown when the phone is not allowed to use the local network"
   },
-  "linkLocalNetworkMessage": "Mornye needs local network access to find your other devices and connect to them.",
+  "linkLocalNetworkMessage": "Scrap needs local network access to find your other devices and connect to them.",
   "@linkLocalNetworkMessage": {
     "description": "Explains why local network access is needed"
   },
@@ -16964,7 +17386,7 @@
       }
     }
   },
-  "linkIssueCertificate": "{name} presented a different security certificate. Pair again only if you reinstalled or reset Mornye on that device.",
+  "linkIssueCertificate": "{name} presented a different security certificate. Pair again only if you reinstalled or reset Scrap on that device.",
   "@linkIssueCertificate": {
     "description": "Warning when a paired computer's certificate changed",
     "placeholders": {
@@ -16973,7 +17395,7 @@
       }
     }
   },
-  "linkIssueIncompatible": "Update Mornye on this phone and on {name} to connect.",
+  "linkIssueIncompatible": "Update Scrap on this phone and on {name} to connect.",
   "@linkIssueIncompatible": {
     "description": "Notice when the paired computer speaks another protocol version",
     "placeholders": {
@@ -16983,23 +17405,41 @@
     }
   },
   "dlnaLinkSubtitle": "Connect to a computer or phone, or share downloads with a TV",
-  "@dlnaLinkSubtitle": {"description": "Android Settings subtitle for Mornye on other devices"},
+  "@dlnaLinkSubtitle": {
+    "description": "Android Settings subtitle for Mornye on other devices"
+  },
   "dlnaSection": "TVs and speakers",
-  "@dlnaSection": {"description": "Settings section for sharing downloads with media players on the local network"},
+  "@dlnaSection": {
+    "description": "Settings section for sharing downloads with media players on the local network"
+  },
   "dlnaTitle": "DLNA / UPnP media server",
-  "@dlnaTitle": {"description": "Android switch that lets a TV browse downloads"},
+  "@dlnaTitle": {
+    "description": "Android switch that lets a TV browse downloads"
+  },
   "dlnaPrivacy": "Anyone on this Wi-Fi can browse and copy downloaded songs without a password while sharing is on. Use a trusted network.",
-  "@dlnaPrivacy": {"description": "Who can reach the optional media server"},
-  "dlnaActive": "Open Local Network in VLC on your TV and choose Mornye. Sharing stops when you leave this Wi-Fi.",
-  "@dlnaActive": {"description": "How to find a running media server on the TV"},
+  "@dlnaPrivacy": {
+    "description": "Who can reach the optional media server"
+  },
+  "dlnaActive": "Open Local Network in VLC on your TV and choose Scrap. Sharing stops when you leave this Wi-Fi.",
+  "@dlnaActive": {
+    "description": "How to find a running media server on the TV"
+  },
   "dlnaNotification": "Sharing downloaded music on this Wi-Fi",
-  "@dlnaNotification": {"description": "Ongoing Android notification while the server runs"},
+  "@dlnaNotification": {
+    "description": "Ongoing Android notification while the server runs"
+  },
   "dlnaWifi": "Connect to Wi-Fi with an IPv4 address and try again.",
-  "@dlnaWifi": {"description": "No supported Wi-Fi network is available"},
+  "@dlnaWifi": {
+    "description": "No supported Wi-Fi network is available"
+  },
   "dlnaFailed": "Could not share downloads. Check your Wi-Fi connection and try again.",
-  "@dlnaFailed": {"description": "The DLNA server could not start"},
+  "@dlnaFailed": {
+    "description": "The DLNA server could not start"
+  },
   "dlnaEmpty": "Download a song to share it with your TV.",
-  "@dlnaEmpty": {"description": "The active server has no local download entries"},
+  "@dlnaEmpty": {
+    "description": "The active server has no local download entries"
+  },
   "linkPhoneHostSection": "Share this phone",
   "@linkPhoneHostSection": {
     "description": "Section header on the phone's Mornye Link page for letting other phones use this phone's songs"
@@ -17008,7 +17448,7 @@
   "@linkPhoneHostTitle": {
     "description": "Switch that lets other phones running Mornye pair with this phone and play its songs"
   },
-  "linkPhoneHostSubtitle": "Other phones can browse and play your songs while Mornye is open or playing",
+  "linkPhoneHostSubtitle": "Other phones can browse and play your songs while Scrap is open or playing",
   "@linkPhoneHostSubtitle": {
     "description": "Subtitle of the Share with other phones switch while it is off"
   },
@@ -17024,7 +17464,7 @@
   "@linkPhoneHostPairSubtitle": {
     "description": "Subtitle of Pair a phone on a phone shared with other phones"
   },
-  "linkPhoneHostPairInstructions": "Open Mornye on the other phone, choose this phone and enter this code.",
+  "linkPhoneHostPairInstructions": "Open Scrap on the other phone, choose this phone and enter this code.",
   "@linkPhoneHostPairInstructions": {
     "description": "Instruction in the pairing dialog of a phone shared with other phones"
   },
@@ -17584,7 +18024,7 @@
   "@recognizePermissionTitle": {
     "description": "Title when microphone permission was denied"
   },
-  "recognizePermissionMessage": "Mornye uses the microphone only while you identify a song.",
+  "recognizePermissionMessage": "Scrap uses the microphone only while you identify a song.",
   "@recognizePermissionMessage": {
     "description": "Explanation when microphone permission was denied"
   },
@@ -17592,11 +18032,11 @@
   "@recognizePermissionAllow": {
     "description": "Button that asks for microphone permission again"
   },
-  "recognizePlay": "Play in Mornye",
+  "recognizePlay": "Play in Scrap",
   "@recognizePlay": {
     "description": "Button that plays the identified song from the downloads or library"
   },
-  "recognizeSearch": "Search in Mornye",
+  "recognizeSearch": "Search in Scrap",
   "@recognizeSearch": {
     "description": "Button that searches for the identified song when it is not in the library"
   },
@@ -17657,7 +18097,7 @@
   "lastfmConnect": "Connect Last.fm",
   "lastfmConnecting": "Connecting to Last.fm...",
   "lastfmFinishConnection": "Finish connecting",
-  "lastfmAuthorizeHelp": "Approve access in your browser, then come back to Mornye. If it does not connect on its own, choose Finish connecting.",
+  "lastfmAuthorizeHelp": "Approve access in your browser, then come back to Scrap. If it does not connect on its own, choose Finish connecting.",
   "lastfmScrobbling": "Scrobbling",
   "lastfmScrobblingDescription": "Send songs you listen to in the built-in player to Last.fm.",
   "lastfmNowPlaying": "Show Now Playing",
@@ -17665,7 +18105,7 @@
   "lastfmDisconnect": "Disconnect Last.fm",
   "lastfmConnectionError": "Last.fm could not be reached. Saved scrobbles will be retried automatically.",
   "lastfmStorageError": "Last.fm settings could not be saved. Check access to this device's secure storage and try again.",
-  "lastfmAuthorizationPending": "Access has not been approved yet. Finish authorizing Mornye in your browser.",
+  "lastfmAuthorizationPending": "Access has not been approved yet. Finish authorizing Scrap in your browser.",
   "lastfmAuthorizationExpired": "This connection request expired. Connect again to continue.",
   "lastfmReauthenticate": "Your Last.fm connection expired. Connect again to resume scrobbling.",
   "lastfmUnavailable": "Last.fm is unavailable in this build.",
@@ -17674,74 +18114,109 @@
   "@lastfmPending": {
     "description": "Number of saved Last.fm scrobbles awaiting submission",
     "placeholders": {
-      "count": { "type": "int" }
+      "count": {
+        "type": "int"
+      }
     }
   },
   "scrobbleServiceDescription": "Track your listening and show what is playing on {service}.",
   "@scrobbleServiceDescription": {
     "description": "Settings row subtitle of a scrobbling service such as Libre.fm or ListenBrainz",
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceConnect": "Connect {service}",
   "@scrobbleServiceConnect": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceConnecting": "Connecting to {service}...",
   "@scrobbleServiceConnecting": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceScrobblingDescription": "Send songs you listen to in the built-in player to {service}.",
   "@scrobbleServiceScrobblingDescription": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceNowPlayingDescription": "Show the current song on your {service} profile.",
   "@scrobbleServiceNowPlayingDescription": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceDisconnect": "Disconnect {service}",
   "@scrobbleServiceDisconnect": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceConnectionError": "{service} could not be reached. Saved scrobbles will be retried automatically.",
   "@scrobbleServiceConnectionError": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceStorageError": "{service} settings could not be saved. Check access to this device's secure storage and try again.",
   "@scrobbleServiceStorageError": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceReauthenticate": "Your {service} connection expired. Connect again to resume scrobbling.",
   "@scrobbleServiceReauthenticate": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
-  "scrobbleServiceUnavailable": "{service} is not accepting scrobbles from Mornye right now.",
+  "scrobbleServiceUnavailable": "{service} is not accepting scrobbles from Scrap right now.",
   "@scrobbleServiceUnavailable": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "scrobbleServiceRejected": "{service} rejected a scrobble. Check the song's title and artist tags.",
   "@scrobbleServiceRejected": {
     "placeholders": {
-      "service": { "type": "String", "example": "Libre.fm" }
+      "service": {
+        "type": "String",
+        "example": "Libre.fm"
+      }
     }
   },
   "listenBrainzConnectHelp": "Paste the user token from your ListenBrainz settings page.",
@@ -17764,7 +18239,10 @@
   "@listenBrainzServerSubtitle": {
     "description": "Subtitle of the connected ListenBrainz account when it uses a self-hosted server",
     "placeholders": {
-      "server": { "type": "String", "example": "https://music.example.com" }
+      "server": {
+        "type": "String",
+        "example": "https://music.example.com"
+      }
     }
   },
   "listenBrainzInvalidToken": "This token was not accepted. Check it and try again.",
@@ -17860,7 +18338,7 @@
   "@reorganizeLibraryNothingTitle": {
     "description": "Dialog title when every downloaded file already follows the rules"
   },
-  "reorganizeLibraryNothingMessage": "{count, plural, =0{There are no tracks in your download folder to reorganize. Files Mornye did not download are included once the folder is added and scanned in Local Library.} =1{The track in your download folder already follows the current rules.} other{All {count} tracks in your download folder already follow the current rules.}}",
+  "reorganizeLibraryNothingMessage": "{count, plural, =0{There are no tracks in your download folder to reorganize. Files Scrap did not download are included once the folder is added and scanned in Local Library.} =1{The track in your download folder already follows the current rules.} other{All {count} tracks in your download folder already follow the current rules.}}",
   "@reorganizeLibraryNothingMessage": {
     "description": "Dialog message when there is nothing to move",
     "placeholders": {
@@ -17931,15 +18409,15 @@
       }
     }
   },
-  "reorganizeLibraryScanHint": "Files Mornye did not download are only included after their folder is added and scanned in Local Library.",
+  "reorganizeLibraryScanHint": "Files Scrap did not download are only included after their folder is added and scanned in Local Library.",
   "@reorganizeLibraryScanHint": {
     "description": "Hint in the reorganize confirmation dialog about which files are covered"
   },
-  "reorganizeLibraryKeepsPlaylistFolders": "Your folder rule uses the playlist name, which Mornye doesn't keep for past downloads, so files stay in their current folder and are only renamed.",
+  "reorganizeLibraryKeepsPlaylistFolders": "Your folder rule uses the playlist name, which Scrap doesn't keep for past downloads, so files stay in their current folder and are only renamed.",
   "@reorganizeLibraryKeepsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when the folder rule depends on the playlist"
   },
-  "reorganizeLibraryDropsPlaylistFolders": "Mornye doesn't keep which playlist a past download came from, so tracks inside playlist folders will be moved out of them.",
+  "reorganizeLibraryDropsPlaylistFolders": "Scrap doesn't keep which playlist a past download came from, so tracks inside playlist folders will be moved out of them.",
   "@reorganizeLibraryDropsPlaylistFolders": {
     "description": "Warning in the reorganize confirmation dialog when playlist folders are enabled"
   },
@@ -18006,9 +18484,15 @@
   "offlineResult": "Saved {saved}, already available {skipped}, failed {failed}",
   "@offlineResult": {
     "placeholders": {
-      "saved": {"type": "int"},
-      "skipped": {"type": "int"},
-      "failed": {"type": "int"}
+      "saved": {
+        "type": "int"
+      },
+      "skipped": {
+        "type": "int"
+      },
+      "failed": {
+        "type": "int"
+      }
     }
   },
   "offlineFailed": "Couldn't save the offline copy. Check the server connection and download folder access.",
@@ -18016,7 +18500,13 @@
   "offlineCopyUnavailable": "The offline copy is unavailable. Save it again before deleting the server copy.",
   "offlinePlayingLocal": "Playing from this device",
   "offlineStreaming": "Streaming from {server}",
-  "@offlineStreaming": {"placeholders": {"server": {"type": "String"}}},
+  "@offlineStreaming": {
+    "placeholders": {
+      "server": {
+        "type": "String"
+      }
+    }
+  },
   "openAudio": "Open audio",
   "openAudioFiles": "Open audio files",
   "openAudioFolder": "Play folder",
@@ -18030,22 +18520,40 @@
     }
   },
   "lyricsEditTitle": "Edit lyrics",
-  "@lyricsEditTitle": {"description": "Lyrics menu action and title of the lyrics editor, which edits lines and their times"},
+  "@lyricsEditTitle": {
+    "description": "Lyrics menu action and title of the lyrics editor, which edits lines and their times"
+  },
   "lyricsEditWrite": "Write lyrics",
-  "@lyricsEditWrite": {"description": "Button under 'No lyrics' in the player that opens the lyrics editor with an empty line"},
+  "@lyricsEditWrite": {
+    "description": "Button under 'No lyrics' in the player that opens the lyrics editor with an empty line"
+  },
   "lyricsEditSetTime": "Set time",
-  "@lyricsEditSetTime": {"description": "Lyrics editor button that gives the selected line the current playback position, then selects the next line"},
+  "@lyricsEditSetTime": {
+    "description": "Lyrics editor button that gives the selected line the current playback position, then selects the next line"
+  },
   "lyricsEditSetTimeTooltip": "Give the selected line the current position",
   "lyricsEditEarlier": "−0.1",
-  "@lyricsEditEarlier": {"description": "Short label of the button that moves the selected line's time 0.1 seconds earlier"},
+  "@lyricsEditEarlier": {
+    "description": "Short label of the button that moves the selected line's time 0.1 seconds earlier"
+  },
   "lyricsEditLater": "+0.1",
-  "@lyricsEditLater": {"description": "Short label of the button that moves the selected line's time 0.1 seconds later"},
+  "@lyricsEditLater": {
+    "description": "Short label of the button that moves the selected line's time 0.1 seconds later"
+  },
   "lyricsEditEarlierTooltip": "Move 0.1 s earlier",
   "lyricsEditLaterTooltip": "Move 0.1 s later",
   "lyricsEditNoTime": "No time",
-  "@lyricsEditNoTime": {"description": "Shown for a lyric line that has no time yet"},
+  "@lyricsEditNoTime": {
+    "description": "Shown for a lyric line that has no time yet"
+  },
   "lyricsEditPlayFrom": "Play from {time}",
-  "@lyricsEditPlayFrom": {"placeholders": {"time": {"type": "String"}}},
+  "@lyricsEditPlayFrom": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
   "lyricsEditOutOfOrder": "Earlier than the line before it",
   "lyricsEditLineHint": "Lyric line",
   "lyricsEditAddLine": "Add line",
@@ -18057,75 +18565,223 @@
   "lyricsEditSaveFailed": "Couldn't save the lyrics to this file",
   "lyricsEditReadOnly": "Lyrics can't be saved to this song's file",
   "linkMetadataUpdateTitle": "Update metadata",
-  "@linkMetadataUpdateTitle": {"description": "Mornye Link settings row and page title: brings tag changes made on a connected device to the songs this phone saved from it"},
+  "@linkMetadataUpdateTitle": {
+    "description": "Mornye Link settings row and page title: brings tag changes made on a connected device to the songs this phone saved from it"
+  },
   "linkKeepComputerDownloads": "Save downloads from {name}",
-  "@linkKeepComputerDownloads": {"description": "Opt in to automatic copies from one paired computer", "placeholders": {"name": {"type": "String"}}},
+  "@linkKeepComputerDownloads": {
+    "description": "Opt in to automatic copies from one paired computer",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkKeepComputerDownloadsSubtitle": "Copy all missing downloads to this phone now and each time you connect. This can use a lot of storage. Turning it off keeps saved songs.",
-  "@linkKeepComputerDownloadsSubtitle": {"description": "What happens when automatic download transfers are enabled or disabled"},
+  "@linkKeepComputerDownloadsSubtitle": {
+    "description": "What happens when automatic download transfers are enabled or disabled"
+  },
   "linkCompareLyrics": "Compare embedded lyrics too",
-  "@linkCompareLyrics": {"description": "Include lyrics when reviewing tag changes for saved songs"},
+  "@linkCompareLyrics": {
+    "description": "Include lyrics when reviewing tag changes for saved songs"
+  },
   "linkMetadataUpdateSubtitle": "Bring tag and lyric changes from {name} to the songs saved from it",
-  "@linkMetadataUpdateSubtitle": {"description": "Subtitle of the Update metadata row on the Mornye Link page; name is the connected device", "placeholders": {"name": {"type": "String"}}},
+  "@linkMetadataUpdateSubtitle": {
+    "description": "Subtitle of the Update metadata row on the Mornye Link page; name is the connected device",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateDescription": "Songs saved on this phone whose details are different on {name}. Choose what to bring over. Nothing changes until you update.",
-  "@linkMetadataUpdateDescription": {"description": "Text under the title of the Update metadata page", "placeholders": {"name": {"type": "String"}}},
+  "@linkMetadataUpdateDescription": {
+    "description": "Text under the title of the Update metadata page",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateComparing": "Comparing with {name}…",
-  "@linkMetadataUpdateComparing": {"description": "Shown while the phone reads the connected device's songs to compare them with the saved copies", "placeholders": {"name": {"type": "String"}}},
+  "@linkMetadataUpdateComparing": {
+    "description": "Shown while the phone reads the connected device's songs to compare them with the saved copies",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateFailedTitle": "Couldn't compare with {name}",
-  "@linkMetadataUpdateFailedTitle": {"placeholders": {"name": {"type": "String"}}},
+  "@linkMetadataUpdateFailedTitle": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateFailedMessage": "Check that {name} is still connected, then try again.",
-  "@linkMetadataUpdateFailedMessage": {"placeholders": {"name": {"type": "String"}}},
+  "@linkMetadataUpdateFailedMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateNoneTitle": "Everything matches",
-  "@linkMetadataUpdateNoneTitle": {"description": "Update metadata page when no saved song differs from the connected device"},
+  "@linkMetadataUpdateNoneTitle": {
+    "description": "Update metadata page when no saved song differs from the connected device"
+  },
   "linkMetadataUpdateNoneMessage": "The songs saved from {name} have the same details as on {name}.",
-  "@linkMetadataUpdateNoneMessage": {"placeholders": {"name": {"type": "String"}}},
+  "@linkMetadataUpdateNoneMessage": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateDiffers": "{count, plural, =1{1 detail differs} other{{count} details differ}}",
-  "@linkMetadataUpdateDiffers": {"description": "How many tags of a saved song differ from the connected device", "placeholders": {"count": {"type": "int"}}},
+  "@linkMetadataUpdateDiffers": {
+    "description": "How many tags of a saved song differ from the connected device",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkMetadataUpdateChosen": "{chosen} of {count} chosen",
-  "@linkMetadataUpdateChosen": {"description": "Shown after the difference count when only some of a song's differences will be updated", "placeholders": {"chosen": {"type": "int"}, "count": {"type": "int"}}},
+  "@linkMetadataUpdateChosen": {
+    "description": "Shown after the difference count when only some of a song's differences will be updated",
+    "placeholders": {
+      "chosen": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkMetadataUpdateApply": "{count, plural, =1{Update 1 song} other{Update {count} songs}}",
-  "@linkMetadataUpdateApply": {"description": "Button that writes the chosen tags into the saved songs", "placeholders": {"count": {"type": "int"}}},
+  "@linkMetadataUpdateApply": {
+    "description": "Button that writes the chosen tags into the saved songs",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkMetadataUpdateUpdating": "Updating {done} of {total}…",
-  "@linkMetadataUpdateUpdating": {"placeholders": {"done": {"type": "int"}, "total": {"type": "int"}}},
+  "@linkMetadataUpdateUpdating": {
+    "placeholders": {
+      "done": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
   "linkMetadataUpdateResult": "{count, plural, =0{No songs were updated} =1{Updated 1 song} other{Updated {count} songs}}",
-  "@linkMetadataUpdateResult": {"description": "Message after updating saved songs", "placeholders": {"count": {"type": "int"}}},
+  "@linkMetadataUpdateResult": {
+    "description": "Message after updating saved songs",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkMetadataUpdateResultFailed": "{count, plural, =1{1 song couldn't be updated} other{{count} songs couldn't be updated}}",
-  "@linkMetadataUpdateResultFailed": {"description": "Added to the result message when some songs failed", "placeholders": {"count": {"type": "int"}}},
+  "@linkMetadataUpdateResultFailed": {
+    "description": "Added to the result message when some songs failed",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "linkMetadataUpdateSelectAll": "Select all",
   "linkMetadataUpdateSelectNone": "Select none",
   "linkMetadataUpdateOnPhone": "On this phone: {value}",
-  "@linkMetadataUpdateOnPhone": {"description": "A saved song's current value of one tag", "placeholders": {"value": {"type": "String"}}},
+  "@linkMetadataUpdateOnPhone": {
+    "description": "A saved song's current value of one tag",
+    "placeholders": {
+      "value": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateOnHost": "On {name}: {value}",
-  "@linkMetadataUpdateOnHost": {"description": "The connected device's value of one tag, which updating writes", "placeholders": {"name": {"type": "String"}, "value": {"type": "String"}}},
+  "@linkMetadataUpdateOnHost": {
+    "description": "The connected device's value of one tag, which updating writes",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
   "linkMetadataUpdateEmpty": "Empty",
-  "@linkMetadataUpdateEmpty": {"description": "Shown for a tag the saved song does not have"},
+  "@linkMetadataUpdateEmpty": {
+    "description": "Shown for a tag the saved song does not have"
+  },
   "linkMetadataFieldYear": "Year",
-  "@linkMetadataFieldYear": {"description": "Tag name: release year"},
+  "@linkMetadataFieldYear": {
+    "description": "Tag name: release year"
+  },
   "audiobookTitle": "Audiobooks",
-  "@audiobookTitle": {"description": "Title of the audiobooks page and its Library section"},
+  "@audiobookTitle": {
+    "description": "Title of the audiobooks page and its Library section"
+  },
   "audiobookEmptyTitle": "Add your audiobooks",
-  "@audiobookEmptyTitle": {"description": "Title of the audiobooks page before any audiobook folder was added"},
+  "@audiobookEmptyTitle": {
+    "description": "Title of the audiobooks page before any audiobook folder was added"
+  },
   "audiobookEmptyMessage": "Pick a folder where each sub-folder, or each single file, is one book. Audiobooks stay apart from your music Library.",
-  "@audiobookEmptyMessage": {"description": "Explains what an audiobook folder is, on the audiobooks page before any folder was added"},
+  "@audiobookEmptyMessage": {
+    "description": "Explains what an audiobook folder is, on the audiobooks page before any folder was added"
+  },
   "audiobookAddFolder": "Add a folder",
-  "@audiobookAddFolder": {"description": "Button and sheet title: add a folder that holds audiobooks"},
+  "@audiobookAddFolder": {
+    "description": "Button and sheet title: add a folder that holds audiobooks"
+  },
   "audiobookAddFolderOnDevice": "On this device",
-  "@audiobookAddFolderOnDevice": {"description": "Choice when adding an audiobook folder: a folder in the device's own storage"},
+  "@audiobookAddFolderOnDevice": {
+    "description": "Choice when adding an audiobook folder: a folder in the device's own storage"
+  },
   "audiobookAddFolderOnDeviceSubtitle": "A folder in this device's storage",
-  "@audiobookAddFolderOnDeviceSubtitle": {"description": "Explains the On this device choice when adding an audiobook folder"},
+  "@audiobookAddFolderOnDeviceSubtitle": {
+    "description": "Explains the On this device choice when adding an audiobook folder"
+  },
   "audiobookAddFolderOnNetwork": "On network storage",
-  "@audiobookAddFolderOnNetwork": {"description": "Choice when adding an audiobook folder: a folder on a saved network storage server"},
+  "@audiobookAddFolderOnNetwork": {
+    "description": "Choice when adding an audiobook folder: a folder on a saved network storage server"
+  },
   "audiobookAddFolderOnNetworkSubtitle": "A folder on a server saved under Network storage",
-  "@audiobookAddFolderOnNetworkSubtitle": {"description": "Explains the On network storage choice when adding an audiobook folder"},
+  "@audiobookAddFolderOnNetworkSubtitle": {
+    "description": "Explains the On network storage choice when adding an audiobook folder"
+  },
   "audiobookAddFolderFailed": "This folder could not be added",
-  "@audiobookAddFolderFailed": {"description": "Message when adding an audiobook folder failed"},
+  "@audiobookAddFolderFailed": {
+    "description": "Message when adding an audiobook folder failed"
+  },
   "audiobookNoBooksTitle": "No books found",
-  "@audiobookNoBooksTitle": {"description": "Title when the audiobook folders hold no books"},
+  "@audiobookNoBooksTitle": {
+    "description": "Title when the audiobook folders hold no books"
+  },
   "audiobookNoBooksMessage": "Each sub-folder or single audio file in your audiobook folders becomes a book. Check the folders, then rescan.",
-  "@audiobookNoBooksMessage": {"description": "Explains why no audiobooks were found and what to do"},
+  "@audiobookNoBooksMessage": {
+    "description": "Explains why no audiobooks were found and what to do"
+  },
   "audiobookContinueShelf": "Continue",
-  "@audiobookContinueShelf": {"description": "Section title: audiobooks started and not finished"},
+  "@audiobookContinueShelf": {
+    "description": "Section title: audiobooks started and not finished"
+  },
   "audiobookAllBooks": "All books",
-  "@audiobookAllBooks": {"description": "Section title: every audiobook"},
+  "@audiobookAllBooks": {
+    "description": "Section title: every audiobook"
+  },
   "audiobookTimeLeft": "{time} left",
   "@audiobookTimeLeft": {
     "description": "Listening time left in an audiobook or one of its files; time is an already formatted length such as 3 h 12 min",
@@ -18136,7 +18792,9 @@
     }
   },
   "audiobookFinished": "Finished",
-  "@audiobookFinished": {"description": "Marks an audiobook that was heard to the end"},
+  "@audiobookFinished": {
+    "description": "Marks an audiobook that was heard to the end"
+  },
   "audiobookListened": "{percent}% listened",
   "@audiobookListened": {
     "description": "Screen reader label of an audiobook's progress line",
@@ -18147,19 +18805,33 @@
     }
   },
   "audiobookSearchHint": "Search audiobooks",
-  "@audiobookSearchHint": {"description": "Placeholder of the search field that filters audiobooks by title and author"},
+  "@audiobookSearchHint": {
+    "description": "Placeholder of the search field that filters audiobooks by title and author"
+  },
   "audiobookSearchEmpty": "No books match your search",
-  "@audiobookSearchEmpty": {"description": "Shown when no audiobook matches the search text"},
+  "@audiobookSearchEmpty": {
+    "description": "Shown when no audiobook matches the search text"
+  },
   "audiobookSort": "Sort",
-  "@audiobookSort": {"description": "Menu row that opens the audiobook sort choices"},
+  "@audiobookSort": {
+    "description": "Menu row that opens the audiobook sort choices"
+  },
   "audiobookSortRecent": "Recently added",
-  "@audiobookSortRecent": {"description": "Sort choice: audiobooks added last first"},
+  "@audiobookSortRecent": {
+    "description": "Sort choice: audiobooks added last first"
+  },
   "audiobookSortTitle": "Title",
-  "@audiobookSortTitle": {"description": "Sort choice: audiobooks by title"},
+  "@audiobookSortTitle": {
+    "description": "Sort choice: audiobooks by title"
+  },
   "audiobookSortAuthor": "Author",
-  "@audiobookSortAuthor": {"description": "Sort choice: audiobooks by author"},
+  "@audiobookSortAuthor": {
+    "description": "Sort choice: audiobooks by author"
+  },
   "audiobookScanLooking": "Looking for books",
-  "@audiobookScanLooking": {"description": "Shown while the audiobook folders are being searched for books"},
+  "@audiobookScanLooking": {
+    "description": "Shown while the audiobook folders are being searched for books"
+  },
   "audiobookScanReading": "Reading {read} of {total}",
   "@audiobookScanReading": {
     "description": "Shown while the audiobook files are being read for their length and tags",
@@ -18182,9 +18854,13 @@
     }
   },
   "audiobookRescan": "Rescan",
-  "@audiobookRescan": {"description": "Action: look through the audiobook folders again"},
+  "@audiobookRescan": {
+    "description": "Action: look through the audiobook folders again"
+  },
   "audiobookFolders": "Audiobook folders",
-  "@audiobookFolders": {"description": "Title of the page that lists the audiobook folders, and the menu row that opens it"},
+  "@audiobookFolders": {
+    "description": "Title of the page that lists the audiobook folders, and the menu row that opens it"
+  },
   "audiobookBookCount": "{count, plural, =0{No books} =1{1 book} other{{count} books}}",
   "@audiobookBookCount": {
     "description": "Number of audiobooks in an audiobook folder",
@@ -18195,37 +18871,69 @@
     }
   },
   "audiobookFolderRemoveTitle": "Remove this folder?",
-  "@audiobookFolderRemoveTitle": {"description": "Title of the confirmation before an audiobook folder is removed"},
+  "@audiobookFolderRemoveTitle": {
+    "description": "Title of the confirmation before an audiobook folder is removed"
+  },
   "audiobookFolderRemoveMessage": "Its books leave Audiobooks, with their bookmarks and progress. The files themselves are not deleted.",
-  "@audiobookFolderRemoveMessage": {"description": "Confirmation before an audiobook folder is removed; says the files stay"},
+  "@audiobookFolderRemoveMessage": {
+    "description": "Confirmation before an audiobook folder is removed; says the files stay"
+  },
   "audiobookFolderUnavailable": "Can't be read right now. Check that the storage is connected and still shared with the app.",
-  "@audiobookFolderUnavailable": {"description": "Shown under an audiobook folder that could not be read: unplugged, offline or access lost"},
+  "@audiobookFolderUnavailable": {
+    "description": "Shown under an audiobook folder that could not be read: unplugged, offline or access lost"
+  },
   "audiobookFolderFailed": "The last scan of this folder stopped with an error.",
-  "@audiobookFolderFailed": {"description": "Shown under an audiobook folder whose last scan failed for another reason"},
+  "@audiobookFolderFailed": {
+    "description": "Shown under an audiobook folder whose last scan failed for another reason"
+  },
   "audiobookFolderChooseAgain": "Choose again",
-  "@audiobookFolderChooseAgain": {"description": "Action under an unreadable audiobook folder: pick the folder again to give the app access"},
+  "@audiobookFolderChooseAgain": {
+    "description": "Action under an unreadable audiobook folder: pick the folder again to give the app access"
+  },
   "audiobookFolderAddAnother": "Add another folder",
-  "@audiobookFolderAddAnother": {"description": "Row on the audiobook folders page that adds one more folder"},
+  "@audiobookFolderAddAnother": {
+    "description": "Row on the audiobook folders page that adds one more folder"
+  },
   "audiobookNetworkNoConnectionsTitle": "No network storage yet",
-  "@audiobookNetworkNoConnectionsTitle": {"description": "Title when no network storage server is saved, while choosing an audiobook folder"},
+  "@audiobookNetworkNoConnectionsTitle": {
+    "description": "Title when no network storage server is saved, while choosing an audiobook folder"
+  },
   "audiobookNetworkNoConnectionsMessage": "Add a server under Network storage, then come back to choose its folder.",
-  "@audiobookNetworkNoConnectionsMessage": {"description": "Explains how to choose an audiobook folder on a server when none is saved"},
+  "@audiobookNetworkNoConnectionsMessage": {
+    "description": "Explains how to choose an audiobook folder on a server when none is saved"
+  },
   "audiobookNetworkOpen": "Open Network storage",
-  "@audiobookNetworkOpen": {"description": "Button that opens the network storage page to add a server"},
+  "@audiobookNetworkOpen": {
+    "description": "Button that opens the network storage page to add a server"
+  },
   "audiobookNetworkUseFolder": "Use this folder",
-  "@audiobookNetworkUseFolder": {"description": "Button that picks the open network folder as an audiobook folder"},
+  "@audiobookNetworkUseFolder": {
+    "description": "Button that picks the open network folder as an audiobook folder"
+  },
   "audiobookNetworkNoFolders": "No folders inside",
-  "@audiobookNetworkNoFolders": {"description": "Shown when a network folder holds no folders, while choosing an audiobook folder"},
+  "@audiobookNetworkNoFolders": {
+    "description": "Shown when a network folder holds no folders, while choosing an audiobook folder"
+  },
   "audiobookNetworkLoadFailed": "This folder could not be opened",
-  "@audiobookNetworkLoadFailed": {"description": "Shown when a network folder could not be listed, while choosing an audiobook folder"},
+  "@audiobookNetworkLoadFailed": {
+    "description": "Shown when a network folder could not be listed, while choosing an audiobook folder"
+  },
   "audiobookNetworkServersFailed": "Your saved servers could not be read",
-  "@audiobookNetworkServersFailed": {"description": "Shown with a Retry button when the saved network storage servers could not be read, while choosing an audiobook folder"},
+  "@audiobookNetworkServersFailed": {
+    "description": "Shown with a Retry button when the saved network storage servers could not be read, while choosing an audiobook folder"
+  },
   "audiobookStart": "Start",
-  "@audiobookStart": {"description": "Button that starts an audiobook not heard yet"},
+  "@audiobookStart": {
+    "description": "Button that starts an audiobook not heard yet"
+  },
   "audiobookResume": "Continue",
-  "@audiobookResume": {"description": "Button that goes on with an audiobook from where listening stopped"},
+  "@audiobookResume": {
+    "description": "Button that goes on with an audiobook from where listening stopped"
+  },
   "audiobookListenAgain": "Listen again",
-  "@audiobookListenAgain": {"description": "Button that plays a finished audiobook again"},
+  "@audiobookListenAgain": {
+    "description": "Button that plays a finished audiobook again"
+  },
   "audiobookReadBy": "Read by {name}",
   "@audiobookReadBy": {
     "description": "The narrator of an audiobook",
@@ -18236,7 +18944,9 @@
     }
   },
   "audiobookChapters": "Chapters",
-  "@audiobookChapters": {"description": "Section title: the chapters of an audiobook"},
+  "@audiobookChapters": {
+    "description": "Section title: the chapters of an audiobook"
+  },
   "audiobookChapterNumber": "Chapter {number}",
   "@audiobookChapterNumber": {
     "description": "Name of an audiobook chapter that has no title of its own",
@@ -18247,45 +18957,85 @@
     }
   },
   "audiobookPlayed": "Played",
-  "@audiobookPlayed": {"description": "Marks an audiobook chapter that was heard to the end"},
+  "@audiobookPlayed": {
+    "description": "Marks an audiobook chapter that was heard to the end"
+  },
   "audiobookStoppedHere": "You stopped here",
-  "@audiobookStoppedHere": {"description": "Marks the audiobook chapter where listening goes on"},
+  "@audiobookStoppedHere": {
+    "description": "Marks the audiobook chapter where listening goes on"
+  },
   "audiobookFileMissing": "File missing",
-  "@audiobookFileMissing": {"description": "Shown on an audiobook chapter whose file can no longer be found"},
+  "@audiobookFileMissing": {
+    "description": "Shown on an audiobook chapter whose file can no longer be found"
+  },
   "audiobookFilesMissing": "Some files of this book can't be found. Rescan to bring the book up to date.",
-  "@audiobookFilesMissing": {"description": "Notice on an audiobook page when some of its files are gone"},
+  "@audiobookFilesMissing": {
+    "description": "Notice on an audiobook page when some of its files are gone"
+  },
   "audiobookBookmarks": "Bookmarks",
-  "@audiobookBookmarks": {"description": "Section title: the places in an audiobook the listener marked"},
+  "@audiobookBookmarks": {
+    "description": "Section title: the places in an audiobook the listener marked"
+  },
   "audiobookBookmarksEmpty": "No bookmarks yet. While this book plays, add one to come back to a moment.",
-  "@audiobookBookmarksEmpty": {"description": "Shown when an audiobook has no bookmarks"},
+  "@audiobookBookmarksEmpty": {
+    "description": "Shown when an audiobook has no bookmarks"
+  },
   "audiobookAddBookmark": "Add bookmark",
-  "@audiobookAddBookmark": {"description": "Action: mark the place playing now in the audiobook"},
+  "@audiobookAddBookmark": {
+    "description": "Action: mark the place playing now in the audiobook"
+  },
   "audiobookBookmarkAdded": "Bookmark added",
-  "@audiobookBookmarkAdded": {"description": "Confirms that a bookmark was added to an audiobook"},
+  "@audiobookBookmarkAdded": {
+    "description": "Confirms that a bookmark was added to an audiobook"
+  },
   "audiobookEditNote": "Edit note",
-  "@audiobookEditNote": {"description": "Action and dialog title: change the note of an audiobook bookmark"},
+  "@audiobookEditNote": {
+    "description": "Action and dialog title: change the note of an audiobook bookmark"
+  },
   "audiobookNote": "Note",
-  "@audiobookNote": {"description": "Label of the note field of an audiobook bookmark"},
+  "@audiobookNote": {
+    "description": "Label of the note field of an audiobook bookmark"
+  },
   "audiobookNoteHint": "What happens here",
-  "@audiobookNoteHint": {"description": "Hint in the note field of an audiobook bookmark"},
+  "@audiobookNoteHint": {
+    "description": "Hint in the note field of an audiobook bookmark"
+  },
   "audiobookDeleteBookmark": "Delete bookmark",
-  "@audiobookDeleteBookmark": {"description": "Action: delete an audiobook bookmark"},
+  "@audiobookDeleteBookmark": {
+    "description": "Action: delete an audiobook bookmark"
+  },
   "audiobookBookmarkDeleted": "Bookmark deleted",
-  "@audiobookBookmarkDeleted": {"description": "Confirms that an audiobook bookmark was deleted"},
+  "@audiobookBookmarkDeleted": {
+    "description": "Confirms that an audiobook bookmark was deleted"
+  },
   "audiobookMarkFinished": "Mark as finished",
-  "@audiobookMarkFinished": {"description": "Action: mark a whole audiobook as heard"},
+  "@audiobookMarkFinished": {
+    "description": "Action: mark a whole audiobook as heard"
+  },
   "audiobookMarkNotFinished": "Mark as not finished",
-  "@audiobookMarkNotFinished": {"description": "Action: mark a whole audiobook as not heard"},
+  "@audiobookMarkNotFinished": {
+    "description": "Action: mark a whole audiobook as not heard"
+  },
   "audiobookStartOver": "Start over",
-  "@audiobookStartOver": {"description": "Action and confirm button: forget where listening stopped and play an audiobook from the beginning"},
+  "@audiobookStartOver": {
+    "description": "Action and confirm button: forget where listening stopped and play an audiobook from the beginning"
+  },
   "audiobookStartOverTitle": "Start this book over?",
-  "@audiobookStartOverTitle": {"description": "Title of the confirmation before an audiobook starts over"},
+  "@audiobookStartOverTitle": {
+    "description": "Title of the confirmation before an audiobook starts over"
+  },
   "audiobookStartOverMessage": "Where you stopped and the played marks are cleared. Bookmarks stay.",
-  "@audiobookStartOverMessage": {"description": "Confirmation before an audiobook starts over"},
+  "@audiobookStartOverMessage": {
+    "description": "Confirmation before an audiobook starts over"
+  },
   "audiobookBookGone": "This book is no longer in your audiobook folders",
-  "@audiobookBookGone": {"description": "Shown when an audiobook page opens for a book that was removed"},
+  "@audiobookBookGone": {
+    "description": "Shown when an audiobook page opens for a book that was removed"
+  },
   "audiobookOpenBook": "Open book",
-  "@audiobookOpenBook": {"description": "Menu action: open an audiobook's page"},
+  "@audiobookOpenBook": {
+    "description": "Menu action: open an audiobook's page"
+  },
   "audiobookHoursMinutes": "{hours} h {minutes} min",
   "@audiobookHoursMinutes": {
     "description": "A length of hours and minutes, such as 3 h 12 min",
@@ -18336,7 +19086,7 @@
   "@linkPublicIdentityTitle": {
     "description": "Mornye Link settings: title of the notice shown when the saved public address answers as a different device"
   },
-  "linkPublicIdentityMessage": "{name}'s public address now answers as a different device, so Mornye uses your home network. Change or remove the address.",
+  "linkPublicIdentityMessage": "{name}'s public address now answers as a different device, so Scrap uses your home network. Change or remove the address.",
   "@linkPublicIdentityMessage": {
     "description": "Mornye Link settings: notice shown when the saved public address answers as a different device; Mornye keeps using the home network until the address is changed. {name} is the paired device's name",
     "placeholders": {
@@ -18672,7 +19422,7 @@
   "@appearanceHolidayIcon": {
     "description": "Toggle in Appearance on a computer, shown 15 to 31 December: the app icon wears a Santa hat while the app is open"
   },
-  "appearanceHolidayIconSubtitle": "A Santa hat on the icon while Mornye is open, 15 to 31 December",
+  "appearanceHolidayIconSubtitle": "A Santa hat on the icon while Scrap is open, 15 to 31 December",
   "@appearanceHolidayIconSubtitle": {
     "description": "Subtitle of the Christmas app icon toggle on a computer; the icon in the Dock or taskbar changes, the installed one does not"
   },
@@ -18692,7 +19442,7 @@
   "@appActionRecognize": {
     "description": "Action in the menu of the app's icon, in Quick Settings and in Siri: listens to music nearby and names the song"
   },
-  "liveActivityWaiting": "Open Mornye to go on",
+  "liveActivityWaiting": "Open Scrap to go on",
   "@liveActivityWaiting": {
     "description": "Live Activity on the iPhone's Lock Screen: iOS put the app to sleep, so downloads, an action on many songs or a transfer wait until the app is opened"
   }

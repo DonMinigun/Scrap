@@ -223,13 +223,12 @@ class AppIconTile extends StatelessWidget {
             dimension: size,
             child: icon == AppIconVariant.holiday
                 ? Image.asset(_holiday, filterQuality: FilterQuality.medium)
-                : Center(
-                    child: Image.asset(
-                      _mark,
-                      height: markHeight,
-                      color: icon.mark,
-                      filterQuality: FilterQuality.medium,
-                    ),
+                : Image.asset(
+                    _mark,
+                    width: size,
+                    height: size,
+                    fit: BoxFit.cover,
+                    filterQuality: FilterQuality.medium,
                   ),
           ),
         ),

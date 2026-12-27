@@ -27,7 +27,7 @@ class DlnaSection extends ConsumerWidget {
               subtitle: switch (sharing.phase) {
                 DlnaPhase.starting => l10n.queueDownloadStarting,
                 DlnaPhase.sharing =>
-                  'Mornye · ${l10n.tracksCount(sharing.count)}',
+                  'Scrap · ${l10n.tracksCount(sharing.count)}',
                 DlnaPhase.off => l10n.dlnaPrivacy,
                 DlnaPhase.stopping => l10n.libraryFindArtworkStopping,
               },

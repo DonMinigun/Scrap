@@ -205,7 +205,7 @@ class AppearanceSettingsPage extends ConsumerWidget {
                   // Settings row.
                   SettingsItem(
                     title: style == AppThemeStyle.mornye
-                        ? 'Mornye'
+                        ? 'Scrap'
                         : 'Material',
                     titleTrailing: style == AppThemeStyle.mornye
                         ? const BetaBadge()
@@ -528,7 +528,7 @@ class _AppearancePhonePageState extends ConsumerState<_AppearancePhonePage> {
           children: [
             for (final style in AppThemeStyle.values)
               SettingsItem(
-                title: style == AppThemeStyle.mornye ? 'Mornye' : 'Material',
+                title: style == AppThemeStyle.mornye ? 'Scrap' : 'Material',
                 titleTrailing: style == AppThemeStyle.mornye
                     ? const BetaBadge()
                     : null,
